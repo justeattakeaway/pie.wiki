@@ -1,0 +1,195 @@
+# PIE Design Changelog
+
+The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
+and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html)
+
+This CHANGELOG documents all the global component and design token changes that have been
+made to the PIE Design System language and are now represented in Figma.
+
+
+v1.1.0
+------------------------------
+*August 12, 2022*
+
+### Changed
+- **[Tokens: Type]**  –We’ve updated the naming convention for paragraph spacing tokens to provide more clarity.
+  `$paragraph-01` → `$paragraph-spacing-01`
+  `$paragraph-02` → `$paragraph-spacing-02`
+  `$paragraph-03` → `$paragraph-spacing-03`
+- **[Component: Popover]** – Spacing updated to allow enough room for the internal List Item’s focus ring to be displayed. (4px all around (no title), 16px for top with title)
+- **[Component: Accordion]** – Updated expanded content spacing to 4px top, 16px below. This was updated to create alignment across different instances of the Accordion being used.
+- **[Component: Data Visualisation]** – We've updated the visual look, some of its functionalities and incorporated a new Horizontal Bar Chart variation.
+
+### Added
+- **[Component: Carousel Indicator]** – Allows the user to navigate through a set of related content within a Carousel.
+- **[Component: StampCard Logos]** – We've added new StampCard logos to our global library in both horizontal and vertical variants.
+
+
+v1.0.0
+------------------------------
+*August 12, 2022*
+
+- Added Changelog, with versions for previous entries added from design updates doc. Releasing as `v1.0.0` so that we can track updates to our tokens and component libraries against design version releases.
+
+
+v0.10.0
+------------------------------
+*July 29, 2022*
+
+### Added
+- **[Tokens: Colour]** – We’ve updated the palettes used for all grey swatches in our products. We’ve divided these into two different palettes called Mozzarella and Charcoal (which are consistent with our brand colours).
+  These are non-breaking changes, as only Global Tokens have been updated, which means the Alias Tokens you use in Figma remain the same with updated HEX values.
+- **[Tokens: Type]** – We’ve added a new Global Type Token `font-size-19` to account for the 19px font size variation.
+
+### Changed
+- **[Tokens: Type]** – We’ve updated the naming convention used for our Global Type Tokens, which now use numbers rather than letters to indicate the sizes available (for example, `font-size-a` has now become `font-size-12`).
+- **[Tokens: Type]** – The `$interactive-M` Type Alias token now uses the new `$font-size-19` Global Type token.
+- **[Component: Modal]** – 4px added underneath the heading section to ensure enough space when an interactive component is placed first with the body section.
+
+
+### Removed
+- **[Tokens: Colour]** – We’ve deprecated our Grey palette in favour of the new Mozzarella & Charcoal palettes. These are non-breaking changes, as only Global Tokens have been updated, which means the Alias Tokens you use in Figma remain the same with updated HEX values.
+
+
+v0.9.0
+------------------------------
+*July 15, 2022*
+
+### Added
+- **[Tokens]** – Updated the drop shadow colour to use `$colour-black`. This helps make the shadows more visible on our Inverse backgrounds and Dark Theme backgrounds. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F-%F0%9F%A7%8APIE-2.0--Foundations---Light-%F0%9F%A7%8A-%E2%9A%A1%EF%B8%8F?node-id=2%3A832)
+
+
+### Changed
+- **[Icons]** – The two existing Liferando logos have been combined into a single identity logo. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=6442%3A28730)
+- **[Component: Chip]** – The outline variation’s selected state has been reverted to match the default variation’s selected state. A new ghost variation has also been added. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=1274%3A13214)
+- **[Component: Banner]** – ‘Neutral’ and ‘Neutral - Alternative’ variations are now available without a supporting icon, if one isn’t required. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=18915%3A131210)
+- **[Component: Notification]** – ‘Neutral’ and ‘Neutral - Alternative’ variations are now available without a supporting icon, if one isn’t required. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=18921%3A130487)
+- **[Component: Modal]** – Sticky header & footer visuals updated. Narrow left & right padding reduced to 16px. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=1098%3A1144)
+
+
+v0.8.0
+------------------------------
+*June 17, 2022*
+
+### Added
+- **[Tokens]** – New `$disabled-01-inverse` token to apply disabled state to inverse UI components. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F-%F0%9F%A7%8APIE-2.0--Foundations---Light-%F0%9F%A7%8A-%E2%9A%A1%EF%B8%8F?node-id=4409%3A22485)
+
+
+### Changed
+- **[Component: Pagination]** – New narrow compact variation with simpler pagination controls specifically for small screens. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=2373%3A13285)
+- **[Component: Card]** – New disabled state has been added to all Card variations to fulfil the requirement. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=742%3A326)
+
+
+v0.7.0
+------------------------------
+*June 6, 2022*
+
+### Added
+- **[Component: List item - interactive]** – Interactive variation of the List Item component. The List Item - Interactive allows users to interact with the entire component through interactive states, and a selected state also available. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=14779%3A121656)
+- **[Component: Stepper]** – Enables users to increase or decrease the numeric value. Available in an additional ‘high emphasis’ version for use-cases that require the value to be more prominent. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=14431%3A107468)
+
+
+
+### Changed
+- **[Component: Dropdown]** – Icon was updated from a caret to a chevron and the icon size updated to 20px. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=876%3A1329)
+- **[Component: Button List item]** – Thumbnail size updated to 40px and a 8px corner radius added. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=742%3A318)
+- **[Component: Input Stepper]** – Moved location from within Text Input to Stepper. Enables users to enter numeric values and controls for increasing or decreasing the value. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=14431%3A107468)
+- **[Component: Input Stepper - Form]** – Moved location from within Text Input to Stepper. Enables users to enter numeric values and controls for increasing or decreasing the value within a form setting. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=14431%3A107468)
+- **[Component: Button]** – Labels in our primary instances of the button now use the `$content-interactive-primary` colour token. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=9033%3A53502)
+
+
+v0.6.0
+------------------------------
+*May 20, 2022*
+
+### Added
+- **[Component: Show more/less]** – Used to hide or reveal content, via either the block; sits underneath content, or inline variant. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=14115%3A101942)
+
+### Changed
+- **[Component: Breadcrumb]** – All links updated to utilise the Link component. Wide variant’s icon decreased in size to 12px. Narrow styling changed from icon button to Link with leading icon. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=2425%3A1312)
+- **[Component: Accordion]** – All interactive states added. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=876%3A1410)
+- **[Component: Data Table]** – Strong column header variant added for pages that require more visual interest. Note, only one style of column header can be used per page. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=2308%3A0)
+
+
+
+
+### Removed
+- **[Component: Bottom Sheet]** – The second phase of Bottom Sheet deprecation has been implemented - a pattern has been overlaid to visually point out the Bottom Sheets that have been deprecated. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.-0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=876%3A1447)
+
+
+
+v0.5.0
+------------------------------
+*May 6, 2022*
+
+### Changed
+- **[Component: Bottom Sheet]** – Deprecating the original Bottom Sheet component, and replacing it with the new proposal. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.-0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=9832%3A49773)
+- **[Component: Button - Third Party]** – Disabled and loading states have been added into the component. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=727%3A0)
+- **[Component: Button - Small button variant]** – Added a new variant for our Small buttons which use our Interactive Orange colour. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.-0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=727%3A0)
+- **[Component: Chip]** – Outline variant’s selected state has been updated to create hierarchy between the outline & default variants - as previously both selected states matched. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=733%3A1358)
+- **[Component: Progress Bar]** – Addition of Label Details and Assistive Tex for both the default and indeterminate variants. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=2420%3A13282)
+- **[Component: Banner]** – 2.0 icons added (2.0 theme) and nested icon button. New alternative neutral and compact variants added. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.-0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=11339%3A136452)
+- **[Component: Notification]** – 2.0 icons added (2.0 theme) and nested icon button. New alternative neutral and compact variants added. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.-0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=782%3A1302)
+- **[Component: Modal]** – Narrow versions of the Modal component now use our redefined small Buttons (which use interactive orange). [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.-0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=5681%3A30520)
+
+### Removed
+- **[Component: Spinner]** – The tertiary colour variant of spinner is no longer required in PIE 2.0 due to it’s similarity to the secondary variant. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=742%3A329)
+
+
+v0.4.0
+------------------------------
+*April 22, 2022*
+
+### Added
+- **[Tokens]** – Addition of four new alias colour tokens (`$hover-01-dark`, `$active-01-dark`, `$hover-02-light`, `$active-02-light`). All tokens retain their original colour when converted to dark theme, unlike the original hover and active tokens which invert. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F-%F0%9F%A7%8APIE-2.0--Foundations---Light-%F0%9F%A7%8A-%E2%9A%A1%EF%B8%8F?node-id=4448%3A19525)
+- **[Tokens]** – Added two new Global Tokens for system purples (`$color-system-purple` & `$color-system-purple-10`), used for visited links. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F-%F0%9F%A7%8APIE-2.0--Foundations---Light-%F0%9F%A7%8A-%E2%9A%A1%EF%B8%8F?node-id=4447%3A18559)
+- **[Component: Button - Third Party]** – New Button variant which allows for third party logins - Apple, Google, Facebook & Microsoft. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=727%3A0)
+
+
+### Changed
+- **[Component: Radio & Checkbox]** – Addition of selected error states. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=882%3A3263)
+- **[Component: Link]** – Updated and re-defined links, adding new inline and standalone variants. Written new documentation. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=882%3A3263)
+- **[Component: Textarea]** – Addition of a Web specific variant with a user controlled resize behaviour. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=972%3A5408)
+- **[Component: Toggle]** – Addition of a Web specific variant with check icon on selected states to provide additional visual confirmation. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=882%3A3264)
+
+
+
+v0.3.0
+------------------------------
+*April 8, 2022*
+
+### Changed
+- **[Component: Assistive Text]** – Icon updated to utilise the outline style along with the addition of documentation. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=981%3A5354)
+- **[Component: Dropdown]** – Updated to include all states for Dropdown types with placeholder text as well as user selections, along with the addition of documentation. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=876%3A1329)
+- **[Component: Form Label]** – New documentation to support the Form Label component. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=981%3A5350)
+- **[Component: Text Input]** – Updated to include all states for Text Input types with placeholder text as well as user selections, along with the addition of documentation. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=742%3A323)
+
+
+
+v0.2.0
+------------------------------
+*March 25, 2022*
+
+### Added
+- **[Tokens]** – Addition of a hover state for the ‘Heading S’ typography tokens to allow for an underline hover state. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F-%F0%9F%A7%8APIE-2.0--Foundations---Light-%F0%9F%A7%8A-%E2%9A%A1%EF%B8%8F?node-id=4663%3A19599)
+
+
+### Changed
+- **[Component: Text input & Text area]** – Updated the elements sitting outside of the form container within the disabled state to pass accessibility rather than utilising the disabled token [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=972%3A5408)
+- **[Component: Popover]** – The Popover component now has new variants for its popover item elements. These include a toggle for the selected/unselected state, as well as hover, active, focus and disabled variants. Documentation has been updated to reflect these changes. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.-0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=876%3A1484)
+
+
+
+
+v0.1.0
+------------------------------
+*March 11, 2022*
+
+### Added
+- Dark theme added to PIE Foundations, including dark mode design tokens. [Figma link](https://www.figma.com/file/tLBccBhdDbOyxE9yb9YWdB/%E2%9A%A1%EF%B8%8F-%F0%9F%A7%8APIE-2.0--Foundations---Dark-%F0%9F%A7%8A-%E2%9A%A1%EF%B8%8F?node-id=0%3A1)
+- **[Tokens]** – Interactive Medium Type token added, and now used on small buttons. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F-%F0%9F%A7%8APIE-2.0--Foundations---Light-%F0%9F%A7%8A-%E2%9A%A1%EF%B8%8F?node-id=2184%3A1732)
+- **[Component: Data Table]** – New component that allows sets of data across rows and columns. Available in three variants and many customisable options. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=2308%3A0)
+- **[Component: Button]** – New variant of Primary S button added in product orange (Small-Alt). For specific use cases where an orange small button is needed. To make this button accessible we have added a new type token interactive-medium and applied this to both S buttons. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.-0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=991%3A5466)
+
+### Changed
+- **[Component: Tag]** – Neutral-subtle container was updated from `$container-subtle` to `$container-strong` to solve a background conflict in Customer: Pre-order. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=742%3A328)
