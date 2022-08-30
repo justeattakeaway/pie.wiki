@@ -5,22 +5,34 @@ This CHANGELOG documents all the global component and design token changes that 
 made to the PIE Design System language and are now represented in Figma.
 
 
+v1.2.0
+------------------------------
+*August 26, 2022*
+
+### Added
+- **[Icons]** – We’ve recently added a batch of new icons to the 2.0 icon library. These include Grocery, Convenience and Food tracking. [Figma link](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%E2%9A%A1%EF%B8%8FPIE-2.0-Icons?node-id=1%3A52)
+
+### Changed
+- **[Component: Popover]** – Spacing updated to 8px for all variants, with 16px on top for variants with title for consistency & to create space for focus ring. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=876%3A1484)
+
+
+
 v1.1.0
 ------------------------------
 *August 12, 2022*
 
 ### Changed
-- **[Tokens: Type]**  –We’ve updated the naming convention for paragraph spacing tokens to provide more clarity.
+- **[Tokens: Type]**  – We’ve updated the naming convention for paragraph spacing tokens to provide more clarity. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Foundations-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=4663%3A19196)
   `$paragraph-01` → `$paragraph-spacing-01`
   `$paragraph-02` → `$paragraph-spacing-02`
   `$paragraph-03` → `$paragraph-spacing-03`
-- **[Component: Popover]** – Spacing updated to allow enough room for the internal List Item’s focus ring to be displayed. (4px all around (no title), 16px for top with title)
-- **[Component: Accordion]** – Updated expanded content spacing to 4px top, 16px below. This was updated to create alignment across different instances of the Accordion being used.
-- **[Component: Data Visualisation]** – We've updated the visual look, some of its functionalities and incorporated a new Horizontal Bar Chart variation.
+- **[Component: Popover]** – Spacing updated to allow enough room for the internal List Item’s focus ring to be displayed. (4px all around (no title), 16px for top with title). [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=876%3A1484)
+- **[Component: Accordion]** – Updated expanded content spacing to 4px top, 16px below. This was updated to create alignment across different instances of the Accordion being used. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=876%3A1410)
+- **[Component: Data Visualisation]** – We've updated the visual look, some of its functionalities and incorporated a new Horizontal Bar Chart variation. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=3118%3A15992)
 
 ### Added
-- **[Component: Carousel Indicator]** – Allows the user to navigate through a set of related content within a Carousel.
-- **[Component: StampCard Logos]** – We've added new StampCard logos to our global library in both horizontal and vertical variants.
+- **[Component: Carousel Indicator]** – Allows the user to navigate through a set of related content within a Carousel. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=21877%3A137791)
+- **[Component: StampCard Logos]** – We've added new StampCard logos to our global library in both horizontal and vertical variants. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=20959%3A135802)
 
 
 v1.0.0
@@ -36,13 +48,13 @@ v0.10.0
 
 ### Added
 - **[Tokens: Colour]** – We’ve updated the palettes used for all grey swatches in our products. We’ve divided these into two different palettes called Mozzarella and Charcoal (which are consistent with our brand colours).
-  These are non-breaking changes, as only Global Tokens have been updated, which means the Alias Tokens you use in Figma remain the same with updated HEX values.
-- **[Tokens: Type]** – We’ve added a new Global Type Token `font-size-19` to account for the 19px font size variation.
+  These are non-breaking changes, as only Global Tokens have been updated, which means the Alias Tokens you use in Figma remain the same with updated HEX values. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F-%F0%9F%A7%8APIE-2.0--Foundations---Light-%F0%9F%A7%8A-%E2%9A%A1%EF%B8%8F?node-id=4447%3A18482)
+- **[Tokens: Type]** – We’ve added a new Global Type Token `font-size-19` to account for the 19px font size variation. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F-%F0%9F%A7%8APIE-2.0--Foundations---Light-%F0%9F%A7%8A-%E2%9A%A1%EF%B8%8F?node-id=4663%3A19174)
 
 ### Changed
-- **[Tokens: Type]** – We’ve updated the naming convention used for our Global Type Tokens, which now use numbers rather than letters to indicate the sizes available (for example, `font-size-a` has now become `font-size-12`).
-- **[Tokens: Type]** – The `$interactive-M` Type Alias token now uses the new `$font-size-19` Global Type token.
-- **[Component: Modal]** – 4px added underneath the heading section to ensure enough space when an interactive component is placed first with the body section.
+- **[Tokens: Type]** – We’ve updated the naming convention used for our Global Type Tokens, which now use numbers rather than letters to indicate the sizes available (for example, `font-size-a` has now become `font-size-12`). [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F-%F0%9F%A7%8APIE-2.0--Foundations---Light-%F0%9F%A7%8A-%E2%9A%A1%EF%B8%8F?node-id=4409%3A35586)
+- **[Tokens: Type]** – The `$interactive-M` Type Alias token now uses the new `$font-size-19` Global Type token. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F-%F0%9F%A7%8APIE-2.0--Foundations---Light-%F0%9F%A7%8A-%E2%9A%A1%EF%B8%8F?node-id=4663%3A21538)
+- **[Component: Modal]** – 4px added underneath the heading section to ensure enough space when an interactive component is placed first with the body section. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=1098%3A1144)
 
 
 ### Removed
@@ -83,7 +95,7 @@ v0.7.0
 *June 6, 2022*
 
 ### Added
-- **[Component: List item - interactive]** – Interactive variation of the List Item component. The List Item - Interactive allows users to interact with the entire component through interactive states, and a selected state also available. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=14779%3A121656)
+- **[Component: List item - interactive]** – Interactive variation of the List Item component. The List Item - Interactive allows users to interact with the entire component through interactive states, and a selected state is also available. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=14779%3A121656)
 - **[Component: Stepper]** – Enables users to increase or decrease the numeric value. Available in an additional ‘high emphasis’ version for use-cases that require the value to be more prominent. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=14431%3A107468)
 
 
@@ -131,7 +143,7 @@ v0.5.0
 - **[Component: Modal]** – Narrow versions of the Modal component now use our redefined small Buttons (which use interactive orange). [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A--PIE-2.-0-Global---Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=5681%3A30520)
 
 ### Removed
-- **[Component: Spinner]** – The tertiary colour variant of spinner is no longer required in PIE 2.0 due to it’s similarity to the secondary variant. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=742%3A329)
+- **[Component: Spinner]** – The tertiary colour variant of spinner is no longer required in PIE 2.0 due to its similarity to the secondary variant. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=742%3A329)
 
 
 v0.4.0
@@ -141,14 +153,14 @@ v0.4.0
 ### Added
 - **[Tokens]** – Addition of four new alias colour tokens (`$hover-01-dark`, `$active-01-dark`, `$hover-02-light`, `$active-02-light`). All tokens retain their original colour when converted to dark theme, unlike the original hover and active tokens which invert. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F-%F0%9F%A7%8APIE-2.0--Foundations---Light-%F0%9F%A7%8A-%E2%9A%A1%EF%B8%8F?node-id=4448%3A19525)
 - **[Tokens]** – Added two new Global Tokens for system purples (`$color-system-purple` & `$color-system-purple-10`), used for visited links. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F-%F0%9F%A7%8APIE-2.0--Foundations---Light-%F0%9F%A7%8A-%E2%9A%A1%EF%B8%8F?node-id=4447%3A18559)
-- **[Component: Button - Third Party]** – New Button variant which allows for third party logins - Apple, Google, Facebook & Microsoft. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=727%3A0)
+- **[Component: Button - Third Party]** – New Button variant which allows for third-party logins - Apple, Google, Facebook & Microsoft. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=727%3A0)
 
 
 ### Changed
 - **[Component: Radio & Checkbox]** – Addition of selected error states. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=882%3A3263)
 - **[Component: Link]** – Updated and re-defined links, adding new inline and standalone variants. Written new documentation. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=882%3A3263)
-- **[Component: Textarea]** – Addition of a Web specific variant with a user controlled resize behaviour. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=972%3A5408)
-- **[Component: Toggle]** – Addition of a Web specific variant with check icon on selected states to provide additional visual confirmation. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=882%3A3264)
+- **[Component: Textarea]** – Addition of a Web-specific variant with a user-controlled resize behaviour. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=972%3A5408)
+- **[Component: Toggle]** – Addition of a Web-specific variant with check icon on selected states to provide additional visual confirmation. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/?node-id=882%3A3264)
 
 
 
