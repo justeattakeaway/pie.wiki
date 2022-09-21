@@ -4,6 +4,20 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the global component and design token changes that have been
 made to the PIE Design System language and are now represented in Figma.
 
+v1.3.0
+------------------------------
+*September 9, 2022*
+
+### Added
+- **[Tokens]** – Added a new Alias Colour Token called `$skeleton-03`. This has been added to solve a visibility problem for the Skeleton component, which was invisible in certain backgrounds. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Foundations-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=5409%3A20679)
+
+### Changed
+- **[Tokens]** – We’ve modified the Global Tokens assigned to our `$skeleton` Alias Tokens. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Foundations-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=4448%3A19558)
+  - `$skeleton-01` uses `$color-mozzarella-10`
+  - `$skeleton-02` uses `$color-mozzarella-20`
+  - `$skeleton-03` uses `$color-white`
+- **[Component: Skeleton]** – `v1` of the Skeleton component has been deprecated, with `v2` making them easier to use [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=24738%3A228607)
+  
 
 v1.2.0
 ------------------------------
