@@ -37,9 +37,9 @@ v1.1.0
 
 ### Changed
 - **[Tokens: Type]**  – We’ve updated the naming convention for paragraph spacing tokens to provide more clarity. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Foundations-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=4663%3A19196)
-  `$paragraph-01` → `$paragraph-spacing-01`
-  `$paragraph-02` → `$paragraph-spacing-02`
-  `$paragraph-03` → `$paragraph-spacing-03`
+  - `$paragraph-01` → `$paragraph-spacing-01`
+  - `$paragraph-02` → `$paragraph-spacing-02`
+  - `$paragraph-03` → `$paragraph-spacing-03`
 - **[Component: Popover]** – Spacing updated to allow enough room for the internal List Item’s focus ring to be displayed. (4px all around (no title), 16px for top with title). [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=876%3A1484)
 - **[Component: Accordion]** – Updated expanded content spacing to 4px top, 16px below. This was updated to create alignment across different instances of the Accordion being used. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=876%3A1410)
 - **[Component: Data Visualisation]** – We've updated the visual look, some of its functionalities and incorporated a new Horizontal Bar Chart variation. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=3118%3A15992)
