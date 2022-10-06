@@ -4,6 +4,20 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the global component and design token changes that have been
 made to the PIE Design System language and are now represented in Figma.
 
+
+v1.4.0
+------------------------------
+*September 23, 2022*
+
+### Added
+- **[Icons]** – More icons have been added to the library, including  filled versions of our voucher and skip circle icons, android icon, various icons relating to policy and documents, orderpad tutorial and a flowers icon. [Figma link](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%E2%9A%A1%EF%B8%8FPIE-2.0-Icons?node-id=1%3A52)
+
+### Changed
+- **[Component: Button]** – We’ve added a new Small-16px variant to our global button component. This is so that pillars that use a lot of small text in certain areas of their product (such as areas with a lot of forms) can use buttons that fit in proportionately with the other elements in the UI. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=727%3A0)
+- **[Component: Data Visualisation]** – The Data Visualization component has now been updated with the new design to align with PIE 2.0. The only difference for Skip is the colour tokens used. [Figma link](https://www.figma.com/file/GV6yN4JeXnH4Hx3feyAlbz/PIE-Global---Skip-Light?node-id=999%3A24013)
+- **[Component: Logo]** – The Pyszne logo variation has been added. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=6442%3A28730)
+
+
 v1.3.0
 ------------------------------
 *September 9, 2022*
