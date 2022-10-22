@@ -4,6 +4,26 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the global component and design token changes that have been
 made to the PIE Design System language and are now represented in Figma.
 
+v1.6.0
+------------------------------
+*October 21, 2022*
+
+### Changed
+- **[Foundations: Icons]** – The icons have been renamed with a new naming convention, following the format of ‘user-circle-large’. Lower case, dashes to separate and the small set noted as default. The file has also been reorganised for easier navigation. [Figma link](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%E2%9A%A1%EF%B8%8FPIE-2.0-Icons?node-id=1%3A52)
+- **[Component: Data Table]** – Replaced the placeholder icon used in the 'icon+string' cell, which was using the instance of the icon from our Icons 1.0 library instead of the Icons 2.0 library. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=7446%3A39601)
+
+### Added
+- **[Foundations: Icons]** – New icons including Pet Supplies, Pharmacy, and High Contrast theme. We’ve also updated the social icons and the T&Cs icon and added a small version of our Hi Vis jacket icon. [Figma link](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%E2%9A%A1%EF%B8%8FPIE-2.0-Icons?node-id=1%3A52)
+
+
+v1.5.0
+------------------------------
+*October 10, 2022*
+
+### Changed
+- **[Component: Breadcrumb]** – We’ve updated our Breadcrumb component adding a new variant called ‘Overflow’. Use this when there are too many links to fit within the screen or container. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=13605%3A73400)
+- **[Component: Logo]** – We’ve added a version of the logo component which only features the icon. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PI[…]0%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=6442%3A28868)
+
 
 v1.4.0
 ------------------------------
