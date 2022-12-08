@@ -4,6 +4,39 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the global component and design token changes that have been
 made to the PIE Design System language and are now represented in Figma.
 
+v1.9.0
+------------------------------
+*December 2, 2022*
+
+### Added
+- **[Tokens: Colour]** – `$content-interactive-subdued` has been added, which is a new interactive token to support a new design challenge for the Customer pillar. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Foundations-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=6628%3A19428&t=amOUHzg9us8MEKiH-4)
+
+### Changed
+- **[Tokens: Colour]** – Our global token `$colour-orange` has changed from `#FB6100` to `#F36805`, updating our `$interactive-brand` token and it is now visible across all our products. [Figma link](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Foundations-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=4447%3A18396&t=6UTTr0rApcSQQuDz-4)
+- **[Tokens: Colour]** – We’ve updated the `$container-dark` token so it stays dark when switching to our Dark Theme. [Figma link](https://www.figma.com/file/tLBccBhdDbOyxE9yb9YWdB/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Foundations-%E2%80%93-Dark-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=1544%3A10795&t=Q08yswrovVLqcBR7-4)
+
+
+v1.8.0
+------------------------------
+*November 16, 2022*
+
+### Added
+- **[Tokens: Colour]** – We’ve added two High Contrast themes (Light & Dark). These include colour token mappings which ensure most of our components and patterns become AAA compliant. They are purely for mapping purposes and have not been integrated as Libraries in Figma. Figma links: [HC Light](https://www.figma.com/file/kGIzQVVBYCqhLf5vDbncoz/PIE-2.0-High-Contrast-Theme---Light?t=L2w0YL12CP3oSr7u-1) & [HC Dark](https://www.figma.com/file/HHYxvubOIuAYkUdRVwr2Ao/PIE-2.0-High-Contrast-Theme---Dark?t=L2w0YL12CP3oSr7u-1)
+- **[Foundations: Icons]** – New small scale illustrations added to the illustration library - signed off and ready to use! These can be used in places that have less space to work with. [Figma link](https://www.figma.com/file/vU0z8Jgaxm5SRDqnk6xY0j/PIE-Illustrations?node-id=1019%3A2&t=419kLIUoBbivZaTW-1)
+
+### Changed
+- **[Component: Thumbnail]** – Component created to support changes of the restaurant logo (2px padding) and images. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Core-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=15875%3A125982)
+
+
+v1.7.0
+------------------------------
+*November 4, 2022*
+
+### Changed
+- **[Foundations: Icons]** –  Icons that could be identified by multiple naming options can now be searched through multiple terms in Figma. Key words have been added as tags to certain icons to make them as searchable as possible. [Figma link](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%E2%9A%A1%EF%B8%8FPIE-2.0-Icons?node-id=1%3A52)
+- **[Component: Tags]** – A new strong variation has been added to highlight offers inline with the new Lightening designs. [Figma link](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%E2%9A%A1%EF%B8%8F%F0%9F%A7%8A-PIE-2.0-Global-%E2%80%93-Light-%F0%9F%A7%8A%E2%9A%A1%EF%B8%8F?node-id=29247%3A225040)
+
+
 v1.6.0
 ------------------------------
 *October 21, 2022*
