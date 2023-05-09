@@ -4,6 +4,14 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the global component and design token changes that have been
 made to the PIE Design System language and are now represented in Figma.
 
+v1.11.0
+------------------------------
+*May 9, 2023*
+
+### Added
+- **[Component: Badge]** - New component added as a visual indicator used to display a numerical value. Available in Brand, Primary, Secondary, and Inverse; as well as sizes, Small, Medium, Large, and XLarge. <br/>
+[Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?node-id=38419%3A73358) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?node-id=11947-68170)
+
 v1.10.0
 ------------------------------
 *April 21, 2023*
