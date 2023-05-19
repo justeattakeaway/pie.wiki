@@ -11,7 +11,7 @@ v1.12.0
 ### Changed
 - **[Component: Segmented Control]** - Selected disabled segment background updated to $interactive-light <br/> - Now allow individual segments to be disabled <br/>
 [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=742-319) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=742-319)
-- **[Component: Dropdown]** - Changed the name to 'Select Input. <br/>
+- **[Component: Dropdown]** - Changed the components name from 'Dropdown' to 'Select Input'. <br/>
 [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=876-1329) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=876-1329)
 - **[Foundations: Illustrations]** - Two illustrations have been updated and need replacing (Stampcard - Large, and Stampcard - Small) to order to be more in line with the stampcard initiative. <br/>
 [Google Drive](https://drive.google.com/drive/folders/1n0Xhvo7t4uI3U2KBDse9NPGgHOoVxB2v)
