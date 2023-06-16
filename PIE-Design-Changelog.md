@@ -4,6 +4,16 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the global component and design token changes that have been
 made to the PIE Design System language and are now represented in Figma.
 
+v2.00.0
+------------------------------
+*June 16 2023*
+
+### Added
+- **[Component: Dropdown]** - Published the new component with two variants (Default & Search Dropdown). <br/> [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=41132-65796) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=12209-72985)
+
+### Changed
+- **[Component: Modal]** <br/> **Wide & Narrow** <br/> - Back Button functionality added to allow for multi-step Modals. <br/> - Close Button spacing has been reduced. <br/> - 4px spacing added between body content and footer to account for focus states. <br/> <br/> **Narrow** <br/> - Decreased header height to 56px. <br/> - Icon Buttons changed from Medium to Small size. <br/> [Figma - Light theme](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Booleans-testing?type=design&node-id=45-9885)
+
 v1.12.0
 ------------------------------
 *May 19, 2023*
