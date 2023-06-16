@@ -10,9 +10,12 @@ v2.00.0
 
 ### Added
 - **[Component: Dropdown]** - Published the new component with two variants (Default & Search Dropdown). <br/> [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=41132-65796) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=12209-72985)
+- **[Foundations: Colour]** <br/> - New `$feedback-error-inverse` token (Global token used: `$colour-red-20`). <br/> - New `$feedback-warning-inverse` token (Global token used: `$colour-turmeric-30`). <br/> - New `$brand-02-subtle` token (Global token used: `$colour-cupcake-10`). <br/> - New `$brand-03-subtle` token (Global token used: `$colour-berry-10`). <br/> - New `$brand-04-subtle` token (Global token used: `$colour-turmeric-05`). <br/> - New `$brand-05-subtle` token (Global token used: `$color-aubergine-10`). <br/> - New `$brand-06-subtle` token (Global token used: `$colour-tomato-5`).
 
 ### Changed
-- **[Component: Modal]** <br/> **Wide & Narrow** <br/> - Back Button functionality added to allow for multi-step Modals. <br/> - Close Button spacing has been reduced. <br/> - 4px spacing added between body content and footer to account for focus states. <br/> <br/> **Narrow** <br/> - Decreased header height to 56px. <br/> - Icon Buttons changed from Medium to Small size. <br/> [Figma - Light theme](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Booleans-testing?type=design&node-id=45-9885)
+- **[Component: Modal]** <br/> _Wide & Narrow_ <br/> - Back Button functionality added to allow for multi-step Modals. <br/> - Close Button spacing has been reduced. <br/> - 4px spacing added between body content and footer to account for focus states. <br/> _Narrow_ <br/> - Decreased header height to 56px. <br/> - Icon Buttons changed from Medium to Small size. <br/> [Figma - Light theme](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Booleans-testing?type=design&node-id=45-9885)
+- **[Button]** - Both leading and trailing icons are now allowed simultaneously due to new requirements. <br/> [Figma - Light theme](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Booleans-testing?type=design&node-id=151-18109&t=XUTAvCWqYLG0gcFf-4)
+- **[Icon Button]** - Ghost Tertiary name changed to Ghost Secondary to create more consistent naming conventions. <br/> [Figma - Light theme](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Booleans-testing?type=design&node-id=235-32588)
 
 v1.12.0
 ------------------------------
