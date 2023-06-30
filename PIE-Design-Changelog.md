@@ -16,6 +16,11 @@ v1.14.0
 - **[Foundations: Illustrations]** <br/> - New illustrations added to the library. (bakery, breakfast, burger, burrito, chicken, cold-drinks, convenience, curry-rice, fish-chips, generic, generic-sweet, groceries, hot-drinks, ice-cream, kebab, noodles, pizza, salad, sub-sandwich, sushi) <br/>
 [Figma](https://www.figma.com/file/vU0z8Jgaxm5SRDqnk6xY0j/%5BCore%5D-Illustrations-%5BPIE-2.0%5D?type=design&node-id=8089%3A105&mode=design&t=mGlrY2zEwM4PEmT9-1) | [Google Drive](https://drive.google.com/drive/folders/1n0Xhvo7t4uI3U2KBDse9NPGgHOoVxB2v)
 
+- **[Component: Avatar]** <br/> - New component with two variants, Initials and User Icon. <br/> [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=44260-73621&mode=design&t=qJGAG1B3GrpGQLpw-4) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=12314-76346&mode=design&t=mdKsTLwJDs2JFFwJ-4)
+
+### Changed
+- **[Foundations: Icons]** - Icon updated to a different look. (cash)
+
 v1.13.0
 ------------------------------
 *June 16 2023*
