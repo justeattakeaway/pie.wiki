@@ -14,6 +14,7 @@ v1.14.0
 - **[Foundations: Icons]** <br/> - New icons added to the library for both default and large sizes. <br/> (**Dietary:** lupin, soybeans, fish, celery, sesame-seeds, crustaceans, sulphites) <br/> (**Restaurant:** prepare-bag, management, collect) <br/> (**Misc:** gifts, shops, fresh-foods, bakery, beauty, toys-games, diy, stationary, books, clothing, cleaning, electronic-accessories) <br/> (**Functionality:** image-flip-horizontal, image-flip-vertical) <br/> [Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=1%3A52&mode=design&t=nVuxc80Xdy1hsdlw-1) | [Google Drive](https://drive.google.com/drive/folders/1sGm33Mw8VdLk9R94MARhZ4R2OWImKDIC)
 
 - **[Foundations: Illustrations]** <br/> - New illustrations added to the library. (bakery, breakfast, burger, burrito, chicken, cold-drinks, convenience, curry-rice, fish-chips, generic, generic-sweet, groceries, hot-drinks, ice-cream, kebab, noodles, pizza, salad, sub-sandwich, sushi) <br/>
+[Figma](https://www.figma.com/file/vU0z8Jgaxm5SRDqnk6xY0j/%5BCore%5D-Illustrations-%5BPIE-2.0%5D?type=design&node-id=8089%3A105&mode=design&t=mGlrY2zEwM4PEmT9-1) | [Google Drive](https://drive.google.com/drive/folders/1n0Xhvo7t4uI3U2KBDse9NPGgHOoVxB2v)
 
 v1.13.0
 ------------------------------
