@@ -19,7 +19,8 @@ v1.14.0
 - **[Component: Avatar]** <br/> - New component with two variants, Initials and User Icon. <br/> [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=44260-73621&mode=design&t=qJGAG1B3GrpGQLpw-4) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=12314-76346&mode=design&t=mdKsTLwJDs2JFFwJ-4)
 
 ### Changed
-- **[Foundations: Icons]** - Icon updated to a different look. (cash)
+- **[Foundations: Icons]** - Icon updated to a different look. (cash) <br/>
+[Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=1%3A52&mode=design&t=nVuxc80Xdy1hsdlw-1) | [Google Drive](https://drive.google.com/drive/folders/1fvg5fwF_N3XaGdmVXwZdj2E7mjhDKwOg)
 
 v1.13.0
 ------------------------------
