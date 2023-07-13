@@ -1,7 +1,7 @@
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
-and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html)
+and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
-This CHANGELOG documents all the global component and design token changes that have been
+This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
 v1.14.0
