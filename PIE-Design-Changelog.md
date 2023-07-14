@@ -4,6 +4,19 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+v1.15.0
+------------------------------
+*July 14 2023*
+
+### Changed
+- **[Foundations: Icons]** - Icon updated to a different look. (cash-filled) <br/>
+[Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=1%3A52&mode=design&t=nVuxc80Xdy1hsdlw-1) | [Google Drive](https://drive.google.com/drive/folders/1fvg5fwF_N3XaGdmVXwZdj2E7mjhDKwOg)
+
+- **[Patterns: Cookie Banner]** <br/>
+  _Default variation_ <br/> - 'Accept all' Button updated to Primary and Small - Expressive.<br/> - 'Reject all' Button updated to custom Outline and Small - Expressive.<br/> - 'Manage preferences' Button updated to Standalone Link.<br/>
+  _Legal compliance_ <br/> - Secondary variation added with 'Reject all' Button as Primary Small - Expressive. <br/> [Figma](https://www.figma.com/file/Rqz8KHogVsGCS4j0nDueNo/%5BCore%5D-Patterns-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=1561-41237&mode=design&t=J9l1Pl6GxhJsz0IF-4)
+
+
 v1.14.0
 ------------------------------
 *June 30 2023*
