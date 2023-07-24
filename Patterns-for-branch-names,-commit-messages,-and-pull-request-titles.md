@@ -1,5 +1,3 @@
-# Patterns for branch names, commit messages and pull request titles
-
 We follow a few patterns for branch names, commit messages, and GitHub pull request titles. This helps us to keep references to the context provided by Jira tickets.
 
 The patterns are validated by Git hooks and Github actions and are described below.
