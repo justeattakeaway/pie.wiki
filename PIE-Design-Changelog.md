@@ -4,6 +4,28 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+v1.16.0
+------------------------------
+*July 28 2023*
+
+### Added
+- **[WEB Components: Divider]** <br/> - Audit finalised and component enhanced, vertical and horizontal dividers merged together. <br/>
+[Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=341-24442&mode=design)
+
+- **[WEB Components: Link]** <br/> - Audit finished and no changes made from the existing link component. <br/> [Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=364-29974&mode=design)
+
+### Changed
+- **[WEB Components: Button]** <br/> - New Destructive and Destructive Ghost variations added to cover use cases for permanent deletion. <br/>
+[Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=1-925&mode=design)
+
+- **[Components: Stepper]** <br/> - Changed component name to _'Numeric Stepper'_. <br/> [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=14431-107468&mode=design) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=10121-117965&mode=design)
+
+- **[Components: Stepper - Input]** <br/> - Changed component name to _'Numeric Stepper - Input'_. <br> [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=14431-107468&mode=design) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=10121-117965&mode=design)
+
+- **[Components: Stepper - Input Form]** <br/> - Changed component name to _'Numeric Stepper - Form'_. <br> [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=14431-107468&mode=design) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=10121-117965&mode=design)
+
+- **[Components: Stepper - Simple]** <br/> - Changed component name to _'Numeric Stepper - Simple'_. <br/> [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=14431-107468&mode=design) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=10121-117965&mode=design)
+
 v1.15.0
 ------------------------------
 *July 14 2023*
