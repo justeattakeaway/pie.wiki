@@ -4,6 +4,38 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+V1.17.0
+------------------------------
+*August 11 2023*
+
+### Added
+- **[Foundations: Icons]** <br/> - Added third party payment icons (abn-amro, affirm, ali-pay, amazon, amex, bancontact, bitcoin-cash, bit-pay, citadele, diners-club, discover, elo, etherium, forbrugsforeningen, ing, interac, jcb, light-coin, maestro, mastercard, payoneer, paysafe, qiwi, sepa, shoppay, skrill, stripe, union-pay, verifone, visa, web-money, we-chat, yandex) <br/>
+[Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=7012%3A5004&mode=design&t=XrGUris06Ave4HGn-1) | [Google Drive](https://drive.google.com/drive/folders/10nN3dVNZiskyQSeIT7BwngHtp-TAKbQs)
+
+
+- **[Foundations: Icons]** <br/> - Added set of 54 third party payment 'Card' icons in filled and non-filled variants: (abn-amro, account-credit, affirm, ali-pay, amazon, amex, apple-pay, bancontact, bitcoin, bitcoin-cash, bit-pay, cash, citadele, credit-card, diners-club, discover, eps, elo, etherium, forbrugsforeningen, giro-pay, google-pay, ing, i-deal, interac, jcb, jet-pay, klarna, light-coin, maestro, mastercard, mobile-pay, pay-u, payoneer, pay-pal, paysafe, post-finance, qiwi, sepa, shop-pay, skrill, sodexo, sofort, stripe, twint, union-pay, vvv, verifone, visa, voucher, wallet, web-money, we-chat, yandex) <br/>
+[Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=7012%3A5004&mode=design&t=XrGUris06Ave4HGn-1) | [Google Drive](https://drive.google.com/drive/folders/10nN3dVNZiskyQSeIT7BwngHtp-TAKbQs)
+
+
+- **[Foundations: Icons]** <br/> - Added set of 54  third party payment 'Thumbnail icons in filled and non-filled variants: (abn-amro, account-credit, affirm, ali-pay, amazon, amex, apple-pay, bancontact, bitcoin, bitcoin-cash, bit-pay, cash, citadele, credit-card, diners-club, discover, eps, elo, etherium, forbrugsforeningen, giro-pay, google-pay, ing, i-deal, interac, jcb, jet-pay, klarna, light-coin, maestro, mastercard, mobile-pay, pay-u, payoneer, pay-pal, paysafe, post-finance, qiwi, sepa, shop-pay, skrill, sodexo, sofort, stripe, twint, union-pay, vvv, verifone, visa, voucher, wallet, web-money, we-chat, yandex) <br/>
+[Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=7012%3A5004&mode=design&t=XrGUris06Ave4HGn-1) | [Google Drive](https://drive.google.com/drive/folders/10nN3dVNZiskyQSeIT7BwngHtp-TAKbQs)
+
+- **[Foundations: Icons]** <br/> - New alternative icons added in Default and Large sizes (pet-supplies-alt, pharmacy-alt) <br/> 
+[Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=9725%3A3701&mode=design&t=mLyN5Pfc7yEuq23Z-1) | [Google Drive](https://drive.google.com/drive/folders/1XLLz_WcfjET0Z8adrTp2jQsl2vfr9Okj)
+
+- **[Foundations: Illustrations]** <br/> - Illustrations added in both light and dark tint background variants (cookie-consent-large, goodbye-large). <br/> 
+[Figma](https://www.figma.com/file/vU0z8Jgaxm5SRDqnk6xY0j/%5BCore%5D-Illustrations-%5BPIE-2.0%5D?type=design&node-id=1019%3A2&mode=design&t=kco1G2BKZRDJl1AO-1) | [Google Drive](https://drive.google.com/drive/folders/1n0Xhvo7t4uI3U2KBDse9NPGgHOoVxB2v)
+
+### Changed
+- **[Foundations: Icons]** <br/> - Both default and large icons updated to look more balanced next to other social icons (google-static). <br/> 
+[Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=9725%3A3701&mode=design&t=XrGUris06Ave4HGn-1) | [Google Drive](https://drive.google.com/drive/folders/1uoyWiQtC1jWF5ClKQgThOSRn8aQH60Tq)
+
+- **[Foundations: Illustrations]** <br/> - Illustration updated to a version with different colours that are more on brand (stampcards-large). <br/> 
+[Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=9725%3A3701&mode=design&t=XrGUris06Ave4HGn-1) | [Google Drive](https://drive.google.com/drive/folders/1uoyWiQtC1jWF5ClKQgThOSRn8aQH60Tq)
+
+- **[WEB Components: Button]** <br/> - Ghost Inverse Loading background updated to the correct token $inverse-active-02.<br/> - Decision to remove the dual icon prop due to complications surrounding scalability. <br/>
+[Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=1-4788&mode=design&t=Ffc4givfqiDtroub-4](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=1-925&mode=design)) | [Documentation](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=151-18042&mode=design&t=Ffc4givfqiDtroub-4)
+
 v1.16.0
 ------------------------------
 *July 28 2023*
