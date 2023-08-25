@@ -26,7 +26,7 @@ V1.18.0
 - **[Foundations: Icons]** <br/> - Small and large icons added to icon library under pay category (account-credit) <br/> [Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=9725%3A3701&mode=design&t=mLyN5Pfc7yEuq23Z-1) | [Google Drive](https://drive.google.com/drive/folders/1fvg5fwF_N3XaGdmVXwZdj2E7mjhDKwOg)
 
 
-- **[Foundations: Colour]** <br/> - Added a new alias colour token: $container-inverse-alternative. <br/> [Figma - Light theme](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%5BCore%5D-Foundations-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=9996-373&mode=design&t=x9kLlCjZExoeJVQ8-4) | [Figma - Dark theme](https://www.figma.com/file/tLBccBhdDbOyxE9yb9YWdB/%5BCore%5D-Foundations-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=2918-364&mode=design&t=c12Gai2AICCBpshX-4)
+- **[Foundations: Color]** <br/> - Added a new alias color token: $container-inverse-alternative. <br/> [Figma - Light theme](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%5BCore%5D-Foundations-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=9996-373&mode=design&t=x9kLlCjZExoeJVQ8-4) | [Figma - Dark theme](https://www.figma.com/file/tLBccBhdDbOyxE9yb9YWdB/%5BCore%5D-Foundations-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=2918-364&mode=design&t=c12Gai2AICCBpshX-4)
 
 
 ### Changed
