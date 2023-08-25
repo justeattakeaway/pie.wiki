@@ -4,6 +4,47 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+
+
+V1.18.0
+------------------------------
+*August 25 2023*
+
+### Added
+- **[WEB Components: Button]** <br/> - Inverse outline variation added to account for new usecase with the Cookie banner. <br/> [Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=1-4788&mode=design&t=11RPR7hlrMFNyq2a-4) | [Figma - Documentation](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=151-18042&mode=design&t=11RPR7hlrMFNyq2a-4)
+
+
+- **[WEB Components: Form Label]** <br/> - Component built at atomic level with flexibility to customise each form label. <br/> [Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=163-43126&mode=design&t=ze30DZu5IBLcXw3s-4) | [Figma - Documentation](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=1866-62745&mode=design&t=ze30DZu5IBLcXw3s-4)
+
+
+- **[WEB Components: Card Container]** <br/> - New component finalised with the only change being the image variation being deprecated. <br/> [Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=1526-124067&mode=design&t=12LmEGqrqpLmw26w-4) | [Figma - Documentation](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=1654-10247&mode=design&t=12LmEGqrqpLmw26w-4)
+
+
+- **[Components: Button]** <br/> - Destructive and Destructive Ghost variations added. <br/> [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=991-5466&mode=design&t=JZRokTJqsclBQp8o-4) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=991-5466&mode=design&t=yXttsmUeqXkRzCbT-4) | [Figma - Documentation](https://www.figma.com/file/j1YKygEyhqZ6zKVxcHapn5/%5BCore%5D-Component-Documentation-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=34706-406376&mode=design&t=RgphbokUZi1MPpqS-4)
+
+
+- **[Foundations: Icons]** <br/> - Small and large icons added to icon library under pay category (account-credit) <br/> [Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=9725%3A3701&mode=design&t=mLyN5Pfc7yEuq23Z-1) | [Google Drive](https://drive.google.com/drive/folders/1fvg5fwF_N3XaGdmVXwZdj2E7mjhDKwOg)
+
+
+### Changed
+- **[WEB Components: Button]** <br/> - Primary 'Small - Productive' and 'XSmall' hover token updated to $hover-02 <br/> - Primary 'Small - Productive' and 'XSmall' active token updated to $active-02 <br/> - Destructive button text and icons changed from $content-interactive-primary to $content-interactive-light <br/> [Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=1-4788&mode=design&t=11RPR7hlrMFNyq2a-4) | [Figma - Documentation](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=151-18042&mode=design&t=11RPR7hlrMFNyq2a-4)
+
+
+- **[Components: Badge]** <br/> - Primary badge container changed from $container-dark to $container-inverse. <br/> [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&mode=design&t=kl9vdtOha3UniRBk-0) | [Figma - Dark theme](https://www.google.com/url?q=https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%255BCore%255D-Components-%25E2%259A%25AB%25EF%25B8%258F-%255BPIE-2.0%255D?type%3Ddesign%26node-id%3D11947%253A68170%26mode%3Ddesign%26t%3DS4V50JB0xjudNIGv-1&sa=D&source=editors&ust=1692628068342131&usg=AOvVaw3yYyJU9SLT-m1fri9p4KgO) | [Figma - Documentation](https://www.google.com/url?q=https://www.figma.com/file/j1YKygEyhqZ6zKVxcHapn5/%255BCore%255D-Component-Documentation-%25E2%259A%25AA%25EF%25B8%258F-%255BPIE-2.0%255D?type%3Ddesign%26node-id%3D33780%253A373521%26mode%3Ddesign%26t%3DFDKT3Zs4KmjW1Uca-1&sa=D&source=editors&ust=1692628068342223&usg=AOvVaw3ZwBVO-PD928AjOjO0JLUw)
+
+
+- **[Foundations: Icons]** <br/> - Unnoticeable path changes made to icons in file to see if a bug is fixed in code (stampcard-10, stampcard-10-large, stampcard-10-filled, stampcard-10-filled-large, ribbon-success-large, eggs, eggs-large) <br/> [Google Drive](https://drive.google.com/drive/folders/1sGm33Mw8VdLk9R94MARhZ4R2OWImKDIC)
+
+
+- **[Patterns: Cookie Banner]** <br/> - Modal button 'save' is now sticky due to concerns about users missing this. <br/> [Figma - Light theme](https://www.figma.com/file/Rqz8KHogVsGCS4j0nDueNo/%5BCore%5D-Patterns-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=1616-50889&mode=design&t=DSWNmxawZD0uXRMC-4) | [Figma - Dark theme](https://www.figma.com/file/Rqz8KHogVsGCS4j0nDueNo/%5BCore%5D-Patterns-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=1976-67901&mode=design&t=DSWNmxawZD0uXRMC-4) | [Figma - Documentation](https://www.figma.com/file/Rqz8KHogVsGCS4j0nDueNo/%5BCore%5D-Patterns-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=520-56962&mode=design&t=DSWNmxawZD0uXRMC-4)
+
+
+- **[Foundations: Icons]** <br/> - Account credit Card and Thumbnail icons updated with new account-credit icon. <br/> [Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=7012%3A5004&mode=design&t=XrGUris06Ave4HGn-1) | [Google Drive](https://drive.google.com/drive/folders/10nN3dVNZiskyQSeIT7BwngHtp-TAKbQs)
+
+
+
+
+
 V1.17.0
 ------------------------------
 *August 11 2023*
