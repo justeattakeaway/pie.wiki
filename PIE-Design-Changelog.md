@@ -4,6 +4,27 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+
+
+V1.20.0
+------------------------------
+*September 22 2023*
+
+### Added
+- **[Foundations: Elevation]** <br/> - Added two elevation global tokens: $elevation-11 & $elevation-12.
+
+- **[Foundations: Elevation]** <br/> - Added $elevation-card to our foundations. <br/> [Figma - Light theme](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%5BCore%5D-Foundations-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=2184-2352&mode=design&t=DfYe4KFEl5bZmyLq-4) | [Figma - Dark theme](https://www.figma.com/file/tLBccBhdDbOyxE9yb9YWdB/%5BCore%5D-Foundations-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=1034-539&mode=design&t=Vh2vbMhW83fZEDl5-4)
+
+- **[Foundations: Icons]** <br/> - Added a new 10bis icon to payment methods. <br/> [Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=10207%3A11596&mode=design&t=HujNIaGZmNQ2Dpkl-1) | [Google Drive](https://drive.google.com/drive/folders/1xrGRKDAUM0RDJOw12NRUluj1kTI3zT5z)
+
+
+### Changed
+- **[Components: Chip]** <br/> - Set the minimum width of the component to 48px. <br/> [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=429-124&mode=design&t=lK9ZgekJ5xexlD58-4) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=429-124&mode=design&t=mp2S92YnrmldEjIG-4) | [Figma - Documentation](https://www.figma.com/file/j1YKygEyhqZ6zKVxcHapn5/%5BCore%5D-Component-Documentation-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=39696-535&mode=design&t=EGnBkrgm91VpI7uC-4)
+
+- **[Foundations: Icons]** <br/> - Changed the account-credit icon again after customer feedback. <br/> [Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=10833-382&mode=design&t=W87UEwylmz5nYZpF-4) | [Google Drive](https://drive.google.com/drive/folders/1fvg5fwF_N3XaGdmVXwZdj2E7mjhDKwOg)
+
+
+
 V1.19.0
 ------------------------------
 *September 8 2023*
