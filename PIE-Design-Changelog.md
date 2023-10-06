@@ -46,15 +46,14 @@ Misc: "pacifier" <br/>
 [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=882-3264&mode=design) | 
 [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=882-3264&mode=design)
 
-- **[Web components: Card container]** <br/> - The elevation token has been updated to the new $elevation-card and $elevation-inverse-card.<br/> 
+- **[WEB Components: Card container]** <br/> - The elevation token has been updated to the new $elevation-card and $elevation-inverse-card.<br/> 
 [Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=1526-124067&mode=design&t=Qe32hfbCbveq6oEL-4)
 
-- **[Web components: Card container]** <br/> - Component name updated to 'Card'.<br/> 
+- **[WEB Components: Card container]** <br/> - Component name updated to 'Card'.<br/> 
 [Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=339-24607&mode=design)
 
-- **[Web components: Toggle]** <br/> - Component name updated to 'Switch'.<br/> 
+- **[WEB Components: Toggle]** <br/> - Component name updated to 'Switch'.<br/> 
 [Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=193-33379&mode=design)
-
 
 
 V1.20.0
