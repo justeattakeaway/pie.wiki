@@ -11,7 +11,7 @@ V1.21.0
 
 ### Added
 - **[Foundations: Icons]** <br/> - Icons added: <br/> 
-People: "baby&kid" 
+People: "baby&kid" <br/> 
 Misc: "pacifier" <br/> 
 [Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=11469-561&mode=design&t=LWviTJPmr0WFkeyd-4) | 
 [Google Drive](https://drive.google.com/drive/folders/1XLLz_WcfjET0Z8adrTp2jQsl2vfr9Okj)
