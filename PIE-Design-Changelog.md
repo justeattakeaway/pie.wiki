@@ -5,6 +5,57 @@ This CHANGELOG documents all the Core Design Token and Component updates that ha
 made to the PIE Design System language and are now represented in Figma.
 
 
+V1.21.0
+------------------------------
+*October 6 2023*
+
+### Added
+- **[Foundations: Icons]** <br/> - Icons added: <br/> 
+People: "baby&kid" 
+Misc: "pacifier" <br/> 
+[Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=11469-561&mode=design&t=LWviTJPmr0WFkeyd-4) | 
+[Google Drive](https://drive.google.com/drive/folders/1XLLz_WcfjET0Z8adrTp2jQsl2vfr9Okj)
+
+
+### Changed
+- **[Foundations: Icons]** <br/> - Account-credit icon changed, for the third time, after more feedback.<br/> 
+[Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=10833-382&mode=design&t=W87UEwylmz5nYZpF-4) | 
+[Google Drive](https://drive.google.com/drive/folders/1fvg5fwF_N3XaGdmVXwZdj2E7mjhDKwOg)
+
+- **[Foundations: Illustration]** <br/> - Removed the padding of the illustrations and added a dark theme version<br/> 
+[Figma](https://www.figma.com/file/vU0z8Jgaxm5SRDqnk6xY0j/%5BCore%5D-Illustrations-%5BPIE-2.0%5D?type=design&node-id=1019%3A2&mode=design&t=mhnBXx1zzb0aLfCE-1) | 
+[Google Drive](https://drive.google.com/drive/folders/1NE83mwm1TPj71AFmIv-TkqBJDjY0C9x_)
+
+- **[Components: Card Container]** <br/> - The elevation token has been updated to the new $elevation-card and $elevation-inverse-card. <br/> 
+[Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=359-12&mode=design&t=hLBs8fgMKl9UjAe8-4) | 
+[Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=9607-54216&mode=design&t=KrBcx4fGxS7y6f7a-4)
+
+- **[Components: Card Container]** <br/> - Component name updated to 'Card'.<br/> 
+[Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=742-326&mode=design) | 
+[Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=742-326&mode=design)
+
+- **[Components: Show more / less]** <br/> - Component name updated to 'Show more'.<br/> 
+[Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=14115-101942&mode=design) | 
+[Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=10098-146937&mode=design)
+
+- **[Components: Star Rating]** <br/> - Component name updated to 'Rating'.<br/> 
+[Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=3472-16894&mode=design) | 
+[Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=3472-16894&mode=design)
+
+- **[Components: Toggle]** <br/> - Component name updated to 'Switch'.<br/> 
+[Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=882-3264&mode=design) | 
+[Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=882-3264&mode=design)
+
+- **[Web components: Card container]** <br/> - The elevation token has been updated to the new $elevation-card and $elevation-inverse-card.<br/> 
+[Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=1526-124067&mode=design&t=Qe32hfbCbveq6oEL-4)
+
+- **[Web components: Card container]** <br/> - Component name updated to 'Card'.<br/> 
+[Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=339-24607&mode=design)
+
+- **[Web components: Toggle]** <br/> - Component name updated to 'Switch'.<br/> 
+[Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/Core-Web-Components-%5BDESIGNERS-DO-NOT-USE%5D?type=design&node-id=193-33379&mode=design)
+
+
 
 V1.20.0
 ------------------------------
