@@ -51,10 +51,10 @@ yarn
 ```
 
 ```bash
-yarn dev --filter=PROJECT_NAME
+yarn dev --filter=PROJECT_NAME # e.g. yarn dev --filter=pie-docs
 ```
 
-The filter is needed to ensure not all projects are run in dev mode simultaneously. For example, to run the documentation site, please use 'yarn dev --filter="pie-docs". The `PROJECT_NAME` is the `name` value inside the projects' `package.json`.
+The filter is needed to ensure not all projects are run in dev mode simultaneously. The `PROJECT_NAME` can be found from the value of the `name` key inside a projects' `package.json`.
 
 ### Running Web Components
 
@@ -83,18 +83,18 @@ To test Web Components, please run the following commands from the root of the m
 
 #### Browser tests
 
-To run the browser tests, run the following command from the root of the monorepo:
+To run the browser tests:
 
 ```bash
-yarn test:browsers --filter=pie-button
+yarn test:browsers --filter={component} # e.g. yarn test:browsers --filter=pie-button
 ```
 
 #### Visual tests
 
-To run the visual regression tests, run the following command from the root of the monorepo:
+To run the visual regression tests:
 
 ```bash
-yarn test:visual --filter=pie-button
+yarn test:visual --filter={component} # e.g yarn test:visual --filter=pie-button
 ```
 
 Note: To run these locally, you will need to ensure that any environment variables required are set up on your machine to mirror those on CI (such as Percy tokens). How you achieve this will differ between operating systems.
@@ -102,7 +102,7 @@ Note: To run these locally, you will need to ensure that any environment variabl
 #### Setup via bash
 
 ```bash
-export PERCY_TOKEN_PIE_BUTTON=abcde
+export PERCY_TOKEN_{COMPONENT}=abcde # e.g PERCY_TOKEN_PIE_BUTTON=abcde or PERCY_TOKEN_PIE_CARD_CONTAINER=abcde
 ```
 
 #### Setup via package.json
@@ -110,7 +110,7 @@ export PERCY_TOKEN_PIE_BUTTON=abcde
 Under scripts `test:visual` replace the environment variable with the below:
 
 ```bash
-PERCY_TOKEN_PIE_BUTTON=abcde
+PERCY_TOKEN_{COMPONENT}=abcde
 ```
 
 ## Remote Caching in AWS S3
