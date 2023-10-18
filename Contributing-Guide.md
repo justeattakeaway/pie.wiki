@@ -1,4 +1,4 @@
-This short documentation will guide you through the basics of contributing to the PIE monorepo.
+This documentation will guide you through the basics of contributing to the PIE monorepo.
 
 1. [Prerequisites](#required-on-your-machine)
 2. [Installing Yarn](#installing-yarn--2)
