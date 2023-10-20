@@ -26,8 +26,9 @@ It's expected that projects using the PIE Web Components will also be using the 
 
 This guide goes into detail about the typeface and fontpack, how the fontpack has been optimised, as well as giving [our recommended way of loading the fonts](https://pie.design/foundations/typography/code/#font-loading) from the JET shared CDN. If you have any questions at all about how to use `JETSansDigital` in your application, please reach out to the Design System team for help. 
 
-## Quick start instructions for installing `pie-button` in your application
-Steps to install PIE button
+---
+
+## Quick start - PIE button
 
 1. Install @justeattakeaway/pie-css and import `@justeattakeaway/pie-css/dist/index.css` into your application
 2. Follow our [typography setup guide](https://pie.design/foundations/typography/code/#implementation) to install the correct JET fonts.
