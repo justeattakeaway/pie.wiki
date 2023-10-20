@@ -32,6 +32,6 @@ This guide goes into detail about the typeface and fontpack, how the fontpack ha
 
 1. Install `@justeattakeaway/pie-css` and import `@justeattakeaway/pie-css/dist/index.css` into your application
 2. Follow our [typography setup guide](https://pie.design/foundations/typography/code/#implementation) to install the correct JET fonts.
-3. Install the Lit package (v2.x) - we will remove this step in future
+3. Install the [Lit package](https://www.npmjs.com/package/lit/v/2.7.5) (v2.x) - we will remove this step in future
 4. Install `@justeattakeaway/pie-button`
 5. Follow the [pie-button readme](https://github.com/justeattakeaway/pie/tree/main/packages/components/pie-button) to add the button to your application
