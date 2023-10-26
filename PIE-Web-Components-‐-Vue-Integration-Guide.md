@@ -70,7 +70,7 @@ Or
 npm install @justeattakeaway/pie-button
 ```
 
-Next, we want to add the component to a page in our application. If your application has a root component that is rendered on every view, we only need to import the component into this file, then it will be available to any other page in your app. Otherwise, you import it the same way, just in the individual page components that need it.
+Next, we want to add the component to a page in our application. If your application has a root component that is rendered on every view, we only need to import the component into this file, then it will be available to any other subcomponent in your app. Otherwise, you import it the same way, just in the individual components that need it.
 
 For example:
 
@@ -94,7 +94,7 @@ import { PieButton } from '@justeattakeaway/pie-button';
 To use the component, simply use it in your component templates like you would any normal HTML and pass any props you may want.
 
 ## Step 4: Configure Vite to recognise PIE custom elements
-This will differ if you do not use Vite. However generally speaking you may need to configure your app bundler to recognise tags beginning with `pie-` as custom elements. Otherwise you will get a console warning similar to this:
+This will differ if you do not use Vite. However generally speaking you may need to configure your app bundler to recognise tags beginning with `pie-` as custom elements. Otherwise, you will get a console warning similar to this:
 
 ```
 App.vue:6 [Vue warn]: Failed to resolve component: pie-button
