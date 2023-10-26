@@ -116,7 +116,7 @@ export default defineConfig({
       template: {
         compilerOptions: {
           // Check if the tag starts with 'pie-'
-          isCustomElement: (tag) => tag.startsWith('pie-'), <- this is where we show vite how to recognise PIE elements
+          isCustomElement: (tag) => tag.startsWith('pie-'), // <- this is where we show vite how to recognise PIE elements
         }
       }
     }),
