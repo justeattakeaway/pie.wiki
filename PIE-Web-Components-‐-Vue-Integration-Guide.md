@@ -1,1 +1,101 @@
-tbd
+# Using PIE Web Components in VueJS
+
+To install a PIE web component into a VueJS app we need to take the following steps:
+
+1. Install the `lit` dependency
+2. Install and set up `@justeattakeaway/pie-css` to get the design tokens and base CSS styles
+3. Install the components we want to use. For example `@justeattakeaway/pie-button`
+
+## Step 1: Installing Lit
+At the time of writing this guide, the version of Lit we use is `2.7.5`. This is likely to change, however. As a general rule of thumb, please install the same version/major version as used in our components. You can find out the currently used version either [here](https://github.com/justeattakeaway/pie/blob/main/package.json) in the project root package.json or possibly in a component package.json file such as [here](https://github.com/justeattakeaway/pie/blob/main/packages/components/pie-button/package.json) in the future.
+
+To install Lit, simply run:
+
+```
+yarn add lit@2.7.5
+```
+
+Or 
+
+```
+npm install lit@2.7.5
+```
+
+## Step 2: Installing and setting up `@justeattakeaway/pie-css`
+
+We use `pie-css` to house some base application styles our Web Components require to look correct. 
+
+First, install the package using:
+
+```
+yarn add @justeattakeaway/pie-css
+```
+
+Or 
+
+```
+npm install @justeattakeaway/pie-css
+```
+
+We then need to import the CSS file into our application. Generally speaking, this can be achieved by importing it directly into the root JS file in your application. Please ensure it is one of the first stylesheets imported into your application, as this package provides the design tokens that the rest of your application styles should be consuming.
+
+For example:
+
+```ts
+// main.ts
+import '@justeattakeaway/pie-css/dist/index.css'; // <- the file to import
+import './assets/main.css'
+
+import { createApp } from 'vue'
+import App from './App.vue'
+
+createApp(App).mount('#app')
+```
+
+## Installing and integrating a PIE Web Component
+First, we want to install our component. We will use `pie-button` in our example:
+
+```
+yarn add @justeattakeaway/pie-button
+```
+
+Or
+
+```
+npm install @justeattakeaway/pie-button
+```
+
+Next, we want to add the component to a page in our application. If your application has a root component that is rendered on every view, we only need to import the component into this file, then it will be available to any other page in your app. Otherwise, you import it the same way, just in the individual page components that need it.
+
+For example:
+
+```ts
+import '@justeattakeaway/pie-css/dist/index.css';
+import './assets/main.css'
+import '@justeattakeaway/pie-button' // <- the component will now be registered in the browser and available in App.vue and any descendent
+
+import { createApp } from 'vue'
+import App from './App.vue'
+
+createApp(App).mount('#app');
+```
+
+To then use the component, simply use it in your component template like you would any normal HTML and pass any props you may want. For example:
+
+```js
+// App.vue
+<script setup lang="ts">
+</script>
+
+<template>
+  <main>
+    <pie-button variant="destructive" size="large" @click="console.log('Clicked!')">
+        Click me!
+    </pie-button>
+  </main>
+</template>
+
+<style scoped>
+</style>
+
+```
