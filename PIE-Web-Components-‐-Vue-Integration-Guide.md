@@ -74,36 +74,24 @@ Next, we want to add the component to a page in our application. If your applica
 
 For example:
 
-```ts
-import '@justeattakeaway/pie-css/dist/index.css';
-import './assets/main.css'
-import '@justeattakeaway/pie-button' // <- the component will now be registered in the browser and available in App.vue and any descendent
-
-import { createApp } from 'vue'
-import App from './App.vue'
-
-createApp(App).mount('#app');
-```
-
-To then use the component, simply use it in your component template like you would any normal HTML and pass any props you may want. For example:
-
 ```js
 // App.vue
 <script setup lang="ts">
+import { PieButton } from '@justeattakeaway/pie-button';
 </script>
 
 <template>
   <main>
-    <pie-button variant="destructive" size="large" @click="console.log('Clicked!')">
-        Click me!
-    </pie-button>
+    <h1>Check these awesome PIE components!</h1>
+    <pie-button variant="destructive" size="large" @click="console.log('Clicked!')">Click me!</pie-button>
   </main>
 </template>
 
 <style scoped>
 </style>
-
 ```
+
+To use the component, simply use it in your component templates like you would any normal HTML and pass any props you may want.
 
 ## Step 4: Configure Vite to recognise PIE custom elements
 This will differ if you do not use Vite. However generally speaking you may need to configure your app bundler to recognise tags beginning with `pie-` as custom elements. Otherwise you will get a console warning similar to this:
