@@ -5,6 +5,7 @@ To install a PIE web component into a VueJS app we need to take the following st
 1. Install the `lit` dependency
 2. Install and set up `@justeattakeaway/pie-css` to get the design tokens and base CSS styles
 3. Install the components we want to use. For example `@justeattakeaway/pie-button`
+4. Configure Vite to recognise PIE components as custom elements
 
 ## Step 1: Installing Lit
 At the time of writing this guide, the version of Lit we use is `2.7.5`. This is likely to change, however. As a general rule of thumb, please install the same version/major version as used in our components. You can find out the currently used version either [here](https://github.com/justeattakeaway/pie/blob/main/package.json) in the project root package.json or possibly in a component package.json file such as [here](https://github.com/justeattakeaway/pie/blob/main/packages/components/pie-button/package.json) in the future.
@@ -56,7 +57,7 @@ createApp(App).mount('#app')
 
 You will also need to set up the JET font families. We have created a guide on how to do this [here](https://pie.design/foundations/typography/code/#implementation). The code just needs to be placed in a location appropriate for your chosen web technology.
 
-## Installing and integrating a PIE Web Component
+## Step 3: Installing and integrating a PIE Web Component
 First, we want to install our component. We will use `pie-button` in our example:
 
 ```
@@ -101,5 +102,42 @@ To then use the component, simply use it in your component template like you wou
 
 <style scoped>
 </style>
+
+```
+
+## Step 4: Configure Vite to recognise PIE custom elements
+This will differ if you do not use Vite. However generally speaking you may need to configure your app bundler to recognise tags beginning with `pie-` as custom elements. Otherwise you will get a console warning similar to this:
+
+```
+App.vue:6 [Vue warn]: Failed to resolve component: pie-button
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement.
+```
+
+To fix this, simply set up the Vue plugin in Vite to recognise PIE elements like so:
+
+```js
+import { fileURLToPath, URL } from 'node:url'
+
+import { defineConfig } from 'vite'
+import vue from '@vitejs/plugin-vue'
+
+// https://vitejs.dev/config/
+export default defineConfig({
+  plugins: [
+    vue({
+      template: {
+        compilerOptions: {
+          // Check if the tag starts with 'pie-'
+          isCustomElement: (tag) => tag.startsWith('pie-'), <- this is where we show vite how to recognise PIE elements
+        }
+      }
+    }),
+  ],
+  resolve: {
+    alias: {
+      '@': fileURLToPath(new URL('./src', import.meta.url))
+    }
+  }
+})
 
 ```
