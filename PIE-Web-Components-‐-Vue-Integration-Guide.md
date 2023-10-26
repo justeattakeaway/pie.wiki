@@ -52,6 +52,8 @@ import App from './App.vue'
 createApp(App).mount('#app')
 ```
 
+### Typography
+
 You will also need to set up the JET font families. We have created a guide on how to do this [here](https://pie.design/foundations/typography/code/#implementation). The code just needs to be placed in a location appropriate for your chosen web technology.
 
 ## Installing and integrating a PIE Web Component
