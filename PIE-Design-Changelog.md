@@ -4,6 +4,30 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+
+V1.23.0
+------------------------------
+*November 03 2023*
+
+### Added
+- **[Foundations: Icons]** <br/> - Cannabis icon added <br/> 
+[Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=2291-4532&mode=design&t=VLEP7wzmFaPe2mj1-4) | 
+[Google Drive](https://drive.google.com/drive/folders/1qgK5Eihiv4YfTmjhS6SqXGH_x3NisPOc)
+
+- **[Foundations: Colour]** <br/> - $color-content-dark has been added with a global value of $color-charcoal-80 for both light and dark theme. <br/> 
+[Figma - Light theme](https://www.figma.com/file/8LrMTRRHfQYSRZrK4cLoKs/%5BCore%5D-Foundations-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=10738-372&mode=design&t=L67tCxtyrd5nERAI-4) | 
+[Figma - Dark theme](https://www.figma.com/file/tLBccBhdDbOyxE9yb9YWdB/%5BCore%5D-Foundations-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=3042-382&mode=design&t=fcpfMiFoCSVP96RD-4)
+
+
+### Changed
+- **[Foundations: Icons]** <br/> - Bag & bag-filled icons re-drawn to be clearer <br/> 
+[Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=2291-4532&mode=design&t=VLEP7wzmFaPe2mj1-4) | 
+[Google Drive](https://drive.google.com/drive/folders/19bYs9idKVd0Osx38CfVJi4NIQWmJj8sf)
+
+
+
+
+
 V1.22.0
 ------------------------------
 *October 20 2023*
