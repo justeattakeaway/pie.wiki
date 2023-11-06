@@ -19,7 +19,7 @@ Our proposed strategy is as follows:
 
 - When one component depends on another, add it to `dependencies` (rather than `peerDependencies` or `devDependencies`).
   - This tells the package manager that this package should be included in `node_modules`, along with any of its dependencies.
-- Make sure you import the component, e.g., `import '@justeattakeaway/pie-button;`.
+- Make sure you import the component, e.g., `import '@justeattakeaway/pie-button;'`.
   - This has the desired side-effect of registering the component as a custom element.
 - Tell `rollup` not to include other components in the bundle.
   - We can use a regex to exclude all `@justeattakeaway` packages.
