@@ -7,11 +7,8 @@ The bundling of components, especially when there can be nested layers of depend
 
 ```mermaid
 graph LR;
-    pie-cookie-banner --> pie-modal;
-    pie-cookie-banner --> pie-button;
-    pie-cookie-banner --> pie-icon-button;
-    pie-modal --> pie-button;
-    pie-modal --> pie-icon-button;
+    pie-cookie-banner --> pie-modal; pie-cookie-banner --> pie-button; pie-cookie-banner --> pie-icon-button;
+    pie-modal --> pie-button; pie-modal --> pie-icon-button;
 
     style pie-modal fill:#33c, stroke:#aaa, stroke-width:2px;
 ```
