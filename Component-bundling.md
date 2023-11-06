@@ -3,7 +3,7 @@
 
 ---
 
-The bundling of components, especially when there can be nested layers of dependencies. Here is a simple example of how a component may consume other components but also be consumed by another.
+The bundling of components can be complicated, especially when there are nested layers of dependencies. Here is a simple example of how a component may consume other components but also be consumed by another.
 
 ```mermaid
 graph LR;
