@@ -6,7 +6,7 @@ Checks that we automate using DangerJS include:
 
 - Ensuring Changeset entries added to PRs are consistent.
 
-We automate Danger.js checks through Github Actions and comments are added to PRs via our [pie-design-system-bot](https://github.com/pie-design-system-bot) Github bot.
+We automate DangerJS checks through Github Actions and comments are added to PRs via our [pie-design-system-bot](https://github.com/pie-design-system-bot) Github bot.
 
 
 ### Configuring DangerJS
@@ -16,7 +16,7 @@ All of the checks that DangerJS performs are configured inside a `dangerfile.js`
 If you want to add, edit or remove any of the checks that DangerJS performs, you will need to edit this file. For information on the API that Danger exposes for developers to hook onto, check out their [reference guide](https://danger.systems/js/reference.html).
 
 
-### Testing Danger.js locally
+### Testing DangerJS locally
 
 To test changes that you've made to a `dangerfile.js` locally against an existing PR, follow these steps.
 
