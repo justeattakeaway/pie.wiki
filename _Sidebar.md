@@ -1,7 +1,7 @@
   ![Logo](https://github.com/justeattakeaway/pie/blob/main/readme_image.png)
   * [Documentation](https://pie.design)
   * [Getting Started](https://github.com/justeattakeaway/pie/wiki/Getting-started-with-PIE-Web-Components)
-  *[Vue Integration Guide](https://github.com/justeattakeaway/pie/wiki/PIE-Web-Components-%E2%80%90-Vue-Integration-Guide)
+    * [Vue Integration Guide](https://github.com/justeattakeaway/pie/wiki/PIE-Web-Components-%E2%80%90-Vue-Integration-Guide)
   * [Changelog](https://github.com/justeattakeaway/pie/blob/main/CHANGELOG.md)
   * [Readme](https://github.com/justeattakeaway/pie/blob/main/README.md)
   * [Contributing Guide](https://github.com/justeattakeaway/pie/wiki/Contributing-Guide)
