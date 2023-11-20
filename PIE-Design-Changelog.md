@@ -4,6 +4,19 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+V1.24.0
+------------------------------
+*November 20 2023*
+
+### Added
+- **[Foundations: Illustrations]** <br/> _**Large Light & Dark**_ <br/> - Documents, group ordering, Not-on-menu- Order-cancelled, Restaurant-business, You-are-next. <br/> _**Small**_ <br/> - Budget, Burger, Cancellation, Credit-card, Credit-card-cvv, Currency-dollar, Currency-euro, Currency-lev, Currency-pound, Event-allowance, Food-rating, Grocery, Help, Items-with-descriptions, Items-with-photos, Jet-open-sauce, Mobile-pay, Not-on-menu, Orderpad, Performance-rating, Recurring-allowance, Restaurant, Rolling-allowance, Schedule. <br/> [Figma](https://www.figma.com/file/vU0z8Jgaxm5SRDqnk6xY0j/%5BCore%5D-Illustrations-%5BPIE-2.0%5D?type=design&node-id=3918-241&mode=design&t=0lttWoT6xsTp8m5H-4) | [Google drive](https://www.figma.com/file/vU0z8Jgaxm5SRDqnk6xY0j/%5BCore%5D-Illustrations-%5BPIE-2.0%5D?type=design&node-id=3918-241&mode=design&t=0lttWoT6xsTp8m5H-4)
+
+- **[Components: Text input]** <br/> - Card variant added to support card payment fields. <br/> [Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=52458-12674&mode=design&t=yhESiOiIIQYDjR0P-4) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=12816-12824&mode=design&t=m2kArc5A2tUdyYN0-4)
+
+- **[Web components: Tag (V0.1.0)]** <br/> - Component audit complete and changes / additions made. <br/> A strong blue variant was added, and the naming convention was updated to 'Blue'. Horizontal padding on large sizes increased. <br/> [Figma](https://www.figma.com/file/si5gq5gZ1mLsxUOLaVUrHx/Tag-audit?type=design&node-id=266-36902&mode=design&t=Dp2AIwRVYuQKtTa2-4)
+
+### Changed
+- **[Foundations: Icons]** <br/> - Updated Twitter icon to new logo. <br/> [Figma](https://www.figma.com/file/k7gPJ4MZRUj4nlZK2hL0Op/%5BCore%5D-Icons-%5BPIE-2.0%5D?type=design&node-id=12492-370&mode=design&t=vR6fK83VTDDqfEwG-4) | [Google drive](https://drive.google.com/drive/folders/1uoyWiQtC1jWF5ClKQgThOSRn8aQH60Tq) 
 
 V1.23.0
 ------------------------------
