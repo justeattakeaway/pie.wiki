@@ -9,5 +9,6 @@
   * [Component design conventions](./Component-design-convention)
   * [Patterns for branch names, commit messages and pull request titles](./Patterns-for-branch-names,-commit-messages-and-pull-request-titles)
   * [PIE Web Components ‐ Vue Integration Guide](./PIE-Web-Components-‐-Vue-Integration-Guide)
+  * [PIE Web Components - Nuxt 2 / Next 10 Integration Guide](./PIE-Web-Components-%E2%80%90-Nuxt-2---Next-10-Integration)
   * [Component Bundling](https://github.com/justeattakeaway/pie/wiki/Component-bundling)
   * [Workflow Tooling](https://github.com/justeattakeaway/pie/wiki/Workflow-Tooling)
