@@ -1,0 +1,35 @@
+# Migrating Web Components to Lit 3
+As of the following npm versions, our components use Lit 3:
+
+- pie-button - 0.39.1 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-button@0.39.1) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-button)
+- pie-card was updated to 0.14.2 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-card@0.14.2) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-card)
+- pie-cookie-banner was updated to 0.11.4 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-cookie-banner@0.11.4) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-cookie-banner)
+- pie-divider was updated to 0.9.2 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-divider@0.9.2) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-divider)
+- pie-form-label was updated to 0.8.2 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-form-label@0.8.2) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-form-label)
+- pie-icon-button was updated to 0.21.3 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-icon-button@0.21.3) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-icon-button)
+- pie-link was updated to 0.11.2 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-link@0.11.2) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-link)
+- pie-modal was updated to 0.33.1 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-modal@0.33.1) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-modal)
+- pie-notification 0.1.2 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-notification@0.1.2) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-notification)
+- pie-spinner 0.2.2 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-spinner@0.2.2) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-spinner)
+- pie-webc-core 0.12.0 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-webc-core@0.12.0) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-webc-core)
+- pie-icons 4.9.3 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-icons@4.9.3) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-icons)
+- pie-icons-react 4.12.0 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-icons-react@4.12.0) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-icons-react)
+- pie-icons-vue 4.11.1 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-icons-vue@4.11.1) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-icons-vue)
+- pie-wrapper-react 0.11.0 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-wrapper-react@0.11.0) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-wrapper-react)
+- pie-icons-configs 4.5.1 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-icons-configs@4.5.1) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-icons-configs)
+
+
+Most application shouldn't require any refactoring, however, in the event your application is using Webpack 4 (such as Nuxt 2 / Next 10), you will have to make a number of changes to your nuxt / next config, and add the following additional babel devDependencies:
+
+```bash
+yarn add --dev babel-loader@8 \
+    @babel/plugin-transform-optional-chaining \
+    @babel/plugin-transform-nullish-coalescing-operator \
+    @babel/plugin-transform-logical-assignment-operators
+
+```
+[A Lit 3 with Webpack 4 migration guide can be found here](https://lit.dev/docs/releases/upgrade/#using-lit-3-with-webpack-4).
+
+
+
+Be sure to take a look at our [Next 10](https://github.com/justeattakeaway/pie/blob/main/apps/examples/wc-next10/next.config.js#L14-L34) / [Nuxt 2](https://github.com/justeattakeaway/pie/blob/main/apps/examples/wc-nuxt2/nuxt.config.js#L45-L61) configs if you need any further guidance!
