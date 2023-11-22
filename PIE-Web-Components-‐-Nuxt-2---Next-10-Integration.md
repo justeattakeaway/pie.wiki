@@ -1,7 +1,8 @@
 # Migrating Web Components to Lit 3
 As of the following npm versions, our components use Lit 3:
 
-- pie-button - 0.39.1 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-button@0.39.1) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-button)
+- pie-button was updated to 0.39.1 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-button@0.39.1) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-button)
+- pie-switch was updated to 0.18.0 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-switch@0.18.0) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-switch)
 - pie-card was updated to 0.14.2 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-card@0.14.2) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-card)
 - pie-cookie-banner was updated to 0.11.4 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-cookie-banner@0.11.4) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-cookie-banner)
 - pie-divider was updated to 0.9.2 | [Changelog](https://github.com/justeattakeaway/pie/releases/tag/@justeattakeaway/pie-divider@0.9.2) | [npm](https://www.npmjs.com/package/@justeattakeaway/pie-divider)
@@ -33,3 +34,5 @@ yarn add --dev babel-loader@8 \
 
 
 Be sure to take a look at our [Next 10](https://github.com/justeattakeaway/pie/blob/main/apps/examples/wc-next10/next.config.js#L14-L34) / [Nuxt 2](https://github.com/justeattakeaway/pie/blob/main/apps/examples/wc-nuxt2/nuxt.config.js#L45-L61) configs if you need any further guidance!
+
+lastly, for React consumers, including nextjs, you will have to list [@lit/react](https://www.npmjs.com/package/@lit-labs/react) as a dependency in your project as done [here](https://github.com/justeattakeaway/pie/blob/main/apps/examples/wc-react18/package.json#L8). this step might change in the near future to be part of our core package.  
