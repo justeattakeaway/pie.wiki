@@ -35,4 +35,5 @@ yarn add --dev babel-loader@8 \
 
 Be sure to take a look at our [Next 10](https://github.com/justeattakeaway/pie/blob/main/apps/examples/wc-next10/next.config.js#L14-L34) / [Nuxt 2](https://github.com/justeattakeaway/pie/blob/main/apps/examples/wc-nuxt2/nuxt.config.js#L45-L61) configs if you need any further guidance!
 
-lastly, for React consumers, including nextjs, you will have to list [@lit/react](https://www.npmjs.com/package/@lit-labs/react) as a dependency in your project as done [here](https://github.com/justeattakeaway/pie/blob/main/apps/examples/wc-react18/package.json#L8). this step might change in the near future to be part of our core package.  
+## React / NextJS Consumers
+For React consumers, including NextJS, you will have to list [@lit/react](https://www.npmjs.com/package/@lit-labs/react) as a dependency in your project as seen [here](https://github.com/justeattakeaway/pie/blob/main/apps/examples/wc-react18/package.json#L8). this step might change in the near future to be part of our core package.  
