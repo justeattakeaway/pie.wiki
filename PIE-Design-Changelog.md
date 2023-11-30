@@ -4,6 +4,24 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+V1.25.0
+------------------------------
+*November 30 2023*
+
+### Added
+- **[Web components: Chips (V0.1.0)]** <br/> Component audit complete. Changes from the original design include an optional leading tick icon to the selected state. <br/> 
+[Figma](https://www.figma.com/file/7mkrDSxQDLgxKlfznxGrYV/Chip-audit?type=design&node-id=4086-22374&mode=design&t=VHReBYQ6fQOC0x7h-4)
+
+### Changes
+- **[Web components: Icon button (V0.2.0)]** <br/> XSmall icon size updated to 20x20px to create more of a scale within the icon buttons. <br/>
+[Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9D%8C-%5BBETA%5D-%5BCore%5D-Web-Components-%5BPIE-3%5D-%E2%9D%8C?type=design&node-id=235-31131&mode=design&t=C8c24Xu7uers7jpx-4)
+
+- **[Components: Icon button]** <br/> XSmall icon size updated to 20x20px to create more of a scale within the icon buttons. <br/>
+[Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=419-909&mode=design&t=HyYduDkYjbLxiS5O-4) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=419-909&mode=design&t=xEaaPGvGtpT1GGsg-4)
+
+- **[Components: Segmented control]** <br/> The selected container's background and text colours have been updated due to an issue in the dark theme. The container colour has been updated to `$content-background-interactive-inverse`, and the text colour updated to `$content-interactive-inverse`. <br/>
+[Figma - Light theme](https://www.figma.com/file/R2rBfzJP0hG0MZorq6FLZ1/%5BCore%5D-Components-%E2%9A%AA%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=324-362&mode=design&t=j3QWVzYKdP2927rw-4) | [Figma - Dark theme](https://www.figma.com/file/9hayjHq3bonPJbqA3HfogM/%5BCore%5D-Components-%E2%9A%AB%EF%B8%8F-%5BPIE-2.0%5D?type=design&node-id=324-362&mode=design&t=O3bguGktwPlPaVlL-4)
+
 V1.24.0
 ------------------------------
 *November 20 2023*
