@@ -9,7 +9,7 @@ V1.26.0
 *December 08 2023*
 
 ### Added
-- **[Foundations: Illustrations]⬜️** <br/> 
+- **[Foundations: Illustrations] ⬜️** <br/> 
 Illustrations added: <br/>
 - Large: Age verification [Light & Dark] <br/>
 - Small: Cancel payment. <br/>
