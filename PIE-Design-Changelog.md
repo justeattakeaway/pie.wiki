@@ -11,8 +11,8 @@ V1.26.0
 ### Added
 - **[Foundations: Illustrations] ⬜️** <br/> 
 Illustrations added: <br/>
-- Large: Age verification [Light & Dark] <br/>
-- Small: Cancel payment. <br/>
+  - Large: Age verification [Light & Dark] <br/>
+  - Small: Cancel payment. <br/>
 [Figma](https://www.figma.com/file/vU0z8Jgaxm5SRDqnk6xY0j/%5BCore%5D-Illustrations-%5BPIE-2.0%5D?type=design&node-id=12748-930&mode=design&t=3UObRCtgscJ6DIXU-4) | [Google Drive](https://drive.google.com/drive/folders/1NE83mwm1TPj71AFmIv-TkqBJDjY0C9x_)
 
 V1.25.0
