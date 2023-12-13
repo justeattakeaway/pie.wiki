@@ -16,7 +16,7 @@ If successful, another comment will be added to your PR containing the snapshot 
 ### Known issues
 | Failure | What to do |
 | :--- | :--- |
-| The build fails on *Get Markdown Changeset Files Difference* | This is likely because the base branch of your PR is not up to date with origin. Please update your PR and resolve any conflicts before trying again. |
+| The build fails on *Get Markdown Changeset Files Difference* | This is likely because the base branch of your PR is not up to date. Please update your PR and resolve any conflicts before trying again. |
 
 ---
 
