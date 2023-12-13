@@ -2,13 +2,16 @@
 
 If you want to test your changes from a PR in another project without having to merge the PR or use a tool like `yalc` (which can be complex if you have nested component dependencies) then you can use our `changeset-snapshot` workflow.
 
-To do this, simply leave a comment on your PR that starts with "/snapit". You should see an acknowledging "👀" reaction from @pie-design-system-bot, shortly followed by a comment with a link to the logs.
+To do this, add a comment to your PR that starts with "/snapit". You should see an acknowledging "👀" reaction from @pie-design-system-bot, shortly followed by a comment with a link to the logs.
 
-For this to work as expected, your PR needs to meet the following requirements:
-- Your PR should contain a changeset entry for each package you would like to publish a snapshot.
+For this to work as intended, your PR needs to meet the following requirements:
+- Your PR should have a changeset entry for each package you would like to publish a snapshot.
+  - You can generate this by running `yarn changeset` from the root of the project.
   - **Note:** any packages which depend on your package will also have a snapshot published. For example if you update `pie-button` then `pie-modal` will also get a new snapshot version.
 - The base branch should be up to date.
   - This is to make sure the changeset files from your PR are correctly detected and isolated.
+
+If successful, another comment will be added to your PR containing the snapshot versions for all of the packages that were published. You can now use these versions to test the packages in your chosen application.
 
 ### Known issues
 | Failure | What to do |
