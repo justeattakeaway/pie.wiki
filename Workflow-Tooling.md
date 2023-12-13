@@ -2,7 +2,7 @@
 
 If you want to test your changes from a PR in another project without having to merge the PR or use a tool like `yalc` (which can be complex if you have nested component dependencies) then you can use our `changeset-snapshot` workflow.
 
-To do this, add a comment to your PR that starts with "/snapit". You should see an acknowledging "👀" reaction from @pie-design-system-bot, shortly followed by a comment with a link to the logs.
+To do this, add a comment to your PR that starts with "/snapit". You should see an acknowledging "👀" reaction from [@pie-design-system-bot](https://github.com/pie-design-system-bot), shortly followed by a comment with a link to the logs.
 
 For this to work as intended, your PR needs to meet the following requirements:
 - Your PR should have a changeset entry for each package you would like to publish a snapshot.
