@@ -11,7 +11,7 @@ For this to work as intended, your PR needs to meet the following requirements:
 - The base branch should be up to date.
   - This is to make sure the changeset files from your PR are correctly detected and isolated.
 
-If successful, another comment will be added to your PR containing the snapshot versions for all of the packages that were published. You can now use these versions to test the packages in your chosen application.
+If successful, another comment will be added to your PR containing the snapshot versions for all of the packages that were published. You can now use these versions to test the packages in your chosen application by following the instructions in the comment.
 
 ### Known issues
 | Failure | What to do |
