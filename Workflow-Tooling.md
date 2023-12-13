@@ -1,3 +1,16 @@
+## Snapshot releases
+
+If you want to test your changes from a PR in another project without having to merge the PR or use a tool like `yalc` (which can be complex if you have nested component dependencies) then you can use our `changeset-snapshot` workflow.
+
+To do this, simply leave a comment on your PR that starts with "/snapit". You should see an acknowledging "👀" reaction from @pie-design-system-bot, shortly followed by a comment with a link to the logs.
+
+### Known issues
+| Failure | What to do |
+| :--- | :--- |
+| The build fails on *Get Markdown Changeset Files Difference* | This is likely because the base branch of your PR is not up to date with origin. Please update your PR and resolve any conflicts before trying again. |
+
+---
+
 ## DangerJS
 
 [DangerJS](http://danger.systems/js/) is a tool that we use to automate certain aspects of our code review process.
