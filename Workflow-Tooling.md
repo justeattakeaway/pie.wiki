@@ -12,7 +12,7 @@ If you want to test your changes from a PR in another project without having to 
 
 To do this, add a comment to your PR that starts with "/snapit". You should see an acknowledging "👀" reaction from [@pie-design-system-bot](https://github.com/pie-design-system-bot), shortly followed by a comment with a link to the logs.
 
-For this to work as intended, your PR needs to meet the following requirements:
+**For this to work as intended, your PR needs to meet the following requirements:**
 - Your PR should have a changeset entry for each package you would like to publish a snapshot.
   - You can generate this by running `yarn changeset` from the root of the project.
   - **Note:** any packages which depend on your package will also have a snapshot published. For example if you update `pie-button` then `pie-modal` will also get a new snapshot version.
