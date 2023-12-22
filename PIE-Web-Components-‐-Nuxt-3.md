@@ -12,7 +12,6 @@ export default defineNuxtConfig({
   ],
   imports: {
       transform: {
-          // Stop Nuxt trying to compile component packages in the monorepo
           exclude: [/\bpie-\b/, /\bicon-\b/],
       },
   },
