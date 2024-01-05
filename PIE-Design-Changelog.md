@@ -6,6 +6,14 @@ made to the PIE Design System language and are now represented in Figma.
 
 V1.26.0
 ------------------------------
+*January 5 2024*
+
+- No design changes
+
+*Happy 2024!*
+
+V1.26.0
+------------------------------
 *December 21 2023*
 
 - No design changes
