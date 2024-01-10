@@ -7,7 +7,7 @@
   * [Contributing Guide](https://github.com/justeattakeaway/pie/wiki/Contributing-Guide)
   * [Code of Conduct](https://github.com/justeattakeaway/pie/blob/main/CODE_OF_CONDUCT.md)
   * [Component design conventions](./Component-design-convention)
-  * [PIE Web Components - Shared Configuration(./PIE-Shared-Configuration)
+  * [PIE Web Components - Shared Configuration](./PIE-Shared-Configuration)
   * [Patterns for branch names, commit messages and pull request titles](./Patterns-for-branch-names,-commit-messages-and-pull-request-titles)
   * [PIE Web Components ‐ Vue Integration Guide](./PIE-Web-Components-‐-Vue-Integration-Guide)
   * [PIE Web Components - Nuxt 2 / Next 10 Integration Guide](./PIE-Web-Components-%E2%80%90-Nuxt-2---Next-10-Integration)
