@@ -21,7 +21,9 @@ Modifying your existing `tsconfig.json`:
 The shared configuration is loaded first, then overridden by packages inheriting the base tsconfig file. All relative paths found in the configuration file will be resolved relative to the configuration file from the **@justeattakeaway/pie-components-config** package. Because of this, we don't define any aliases in the shared configuration.
 
 
-If you wish to utilise path aliases in your configuration, you should be sure to **only** add these in consuming applications, and **not** published packages that utilise Core PIE components.
+If you wish to utilise path aliases in your configuration, you should be sure to **only** add these in consuming applications, and **not** published packages that utilise Core PIE components
+
+[You can find more information about this in the TypeScript documentation.](https://www.typescriptlang.org/docs/handbook/modules/reference.html#paths-does-not-affect-emit).
 
 
 ## vite.config.js
