@@ -1,5 +1,5 @@
 # Overview
-We publish a number of shared configuration files as part of the **@justeattakeaway/pie-components-config** package. These configurations can be useful to your components follow as same conventions as the PIE component library and help to standardise configuration between the Core Component Library and it's consumers.
+We publish a number of shared configuration files as part of the **@justeattakeaway/pie-components-config** package. These configurations can be useful so that your components follow as same conventions as the Core PIE Component Library and help to standardise configuration.
 
 ## Dependencies
 If you wish to use our shared configuration, this can be extended by adding the required dependencies:
