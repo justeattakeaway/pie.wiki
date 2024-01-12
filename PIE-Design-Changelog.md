@@ -4,6 +4,18 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+
+V1.27.0
+------------------------------
+*January 12 2024*
+
+### Changed
+- **[Web components: Button - Third party]** <br/> 
+  * The border color of Google buttons has changed from (#DADCE0)  to (#747775) to match the google guidelines. <br/> 
+  * The hover state has changed to (#303030) with 8% opacity. <br/> 
+  * They don't provide active state for this button but to replicate something similar, a layer with Google's hover state color (#303030) with 16% opacity is added.<br/>
+[Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9D%8C-%5BBETA%5D-%5BCore%5D-Web-Components-%5BPIE-3%5D-%E2%9D%8C?type=design&node-id=2011-84903&mode=design) 
+
 V1.26.0
 ------------------------------
 *January 5 2024*
