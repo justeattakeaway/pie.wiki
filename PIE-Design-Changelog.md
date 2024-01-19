@@ -5,6 +5,17 @@ This CHANGELOG documents all the Core Design Token and Component updates that ha
 made to the PIE Design System language and are now represented in Figma.
 
 
+V1.28.0
+------------------------------
+*January 19 2024*
+
+### Added
+- **[Foundations: Colour]** ⬜️ <br/> 
+  * New $color-border-selected-brand token added for teams that require more contrast for selected borders. <br/> 
+  * Light theme: $color-border-selected-brand = $color-orange-30. <br/> 
+  * Dark theme: $color-dark-border-selected-brand = $color-orange-30. <br/>
+[Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=302-639&mode=design&t=B3UrWkECue7vlU0n-4) 
+
 V1.27.0
 ------------------------------
 *January 12 2024*
