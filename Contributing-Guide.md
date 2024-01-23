@@ -252,6 +252,6 @@ One of the things to bear in mind with remote caching, is that by default, Turbo
 
 Because of this, if for whatever reason you need to provide the `inputs` property to further finetune when cache is invalidated, we recommended reading the Turborepo documentation for best practice.
 
-By providing `inputs` you opt-out of the default behaviour, which can result in your cache not invalidating when it should, which can cause issues that don't get picked up as part of CI. - https://turbo.build/repo/docs/core-concepts/caching/file-inputs#customizing-the-behavior
+By providing `inputs`, you opt-out of the default behaviour, which can result in your cache not invalidating when it should, which can cause issues that don't get picked up as part of CI. - https://turbo.build/repo/docs/core-concepts/caching/file-inputs#customizing-the-behavior
 
 
