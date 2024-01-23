@@ -228,12 +228,30 @@ When creating a pull request, please ensure the title conforms to the convention
 
 `fix(pie-docs): fixed a bug with navigation`
 
-#### Turborepo
+### Turborepo
 
 - https://turborepo.org/docs
 
 ---
 
-Turborepo is an intelligent build system optimized for JavaScript and TypeScript codebases. We use Turborepo to facilitate the execution of all our build scripts within the PIE monorepo.
+Turborepo is an intelligent build system optimized for JavaScript and TypeScript codebases. We use Turborepo to facilitate the execution of all our build scripts within the PIE monorepo.Turborepo allows us to achieve a number of things as part of our development process.
+
+#### Ensure build-tasks are executed in the correct order
+By allowing Turborepo to handle the execution of our build-tasks, it means that maintainers and contributors can focus on their work, rather than spending time trying to bootstrap the repo. Turborepo means that as an engineer working in the repo, you don't need to know the execution order of build tasks, making the repo simpler to work in.
+
+#### Build task caching
+Certain build-tasks defined in the [turbo.json](https://github.com/justeattakeaway/pie/blob/main/turbo.json) have the `cache: true` property defined.
+
+With this setting enabled, Turborepo intelligently caches the console output and any files defined in the `outputs` array, and uploads these to our AWS Remote Cache Server.
+
+With this functionality, we lets Turborepo determine when build-tasks need to be executed, allowing us to speed up local-development time, and reduce our CI duration.
+
+#### Remote Caching Troubleshooting
+
+One of the things to bear in mind with remote caching, is that by default, Turborepo will invalidate the cache if any file changes in the workspace have updated (provided it's not in .gitignore).
+
+Because of this, if for whatever reason you need to provide the `inputs` property to further finetune when cache is invalidated, we recommended reading the Turborepo documentation for best practice.
+
+By providing `inputs` you opt-out of the default behaviour, which can result in your cache not invalidating when it should, which can cause issues that don't get picked up as part of CI. - https://turbo.build/repo/docs/core-concepts/caching/file-inputs#customizing-the-behavior
 
 
