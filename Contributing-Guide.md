@@ -248,7 +248,7 @@ With this functionality, we lets Turborepo determine when build-tasks need to be
 
 #### Remote Caching Troubleshooting
 
-One of the things to bear in mind with remote caching, is that by default, Turborepo will invalidate the cache if any file changes in the workspace have updated (provided it's not in .gitignore).
+One of the things to bear in mind with remote caching, is that by default, Turborepo will invalidate the cache if any file changes in the workspace you have updated (provided it's not in .gitignore).
 
 Because of this, if for whatever reason you need to provide the `inputs` property to further finetune when cache is invalidated, we recommended reading the Turborepo documentation for best practice.
 
