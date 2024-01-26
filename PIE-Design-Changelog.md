@@ -10,8 +10,10 @@ V1.29.0
 
 ### Added
 - **[Foundations: Iconography]** ⬜️ 
-* New icons added Funtionality: Restricted-filled, Pay: Coins, Currency: Conversion-rate-filled, 
-
+  * Functionality: Restricted-filled
+  * Pay: Coins 
+  * Currency: Conversion-rate-filled
+  * Payment method: bank-of-ireland-uk, bank-of-scotland, barclays, danske-bank, first-direct, halifax, hsbc, lloyds, monzo, nationwide, natwest, revolut, royal-bank-of-scotland, santander, tesco-bank, tsb, ulster-bank, starling
 
 V1.28.0
 ------------------------------
