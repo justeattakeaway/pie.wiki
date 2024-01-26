@@ -10,7 +10,7 @@ V1.28.0
 *January 19 2024*
 
 ### Added
-- **[Foundations: Colour]** ⬜️ <br/> 
+- **[Foundations: Colour]** ✅ [engineering ticket](https://justeattakeaway.atlassian.net/browse/DSW-1685) <br/> 
   * New $color-border-selected-brand token added for teams that require more contrast for selected borders. <br/> 
   * Light theme: $color-border-selected-brand = $color-orange-30. <br/> 
   * Dark theme: $color-dark-border-selected-brand = $color-orange-30. <br/>
@@ -26,6 +26,8 @@ V1.27.0
   * The hover state has changed to (#303030) with 8% opacity. <br/> 
   * They don't provide active state for this button but to replicate something similar, a layer with Google's hover state color (#303030) with 16% opacity is added.<br/>
 [Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9D%8C-%5BBETA%5D-%5BCore%5D-Web-Components-%5BPIE-3%5D-%E2%9D%8C?type=design&node-id=2011-84903&mode=design) 
+
+**Note:** At the time we don't support third party buttons in web components, and Consumer Web is not using our Snacks implementation for the Google button as Google provides their own button implementation.
 
 V1.26.0
 ------------------------------
@@ -54,11 +56,13 @@ V1.26.0
 *December 08 2023*
 
 ### Added
-- **[Foundations: Illustrations] ⬜️** <br/> 
+- **[Foundations: Illustrations] ✅** <br/> 
 Illustrations added: <br/>
   - Large: Age verification [Light & Dark] <br/>
   - Small: Cancel payment. <br/>
 [Figma](https://www.figma.com/file/vU0z8Jgaxm5SRDqnk6xY0j/%5BCore%5D-Illustrations-%5BPIE-2.0%5D?type=design&node-id=12748-930&mode=design&t=3UObRCtgscJ6DIXU-4) | [Google Drive](https://drive.google.com/drive/folders/1NE83mwm1TPj71AFmIv-TkqBJDjY0C9x_)
+
+**Note:** We currently don't have any technical distribution for illustrations, for now there is no task to follow up from engineering.
 
 V1.25.0
 ------------------------------
