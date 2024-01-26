@@ -4,6 +4,14 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+V1.29.0
+------------------------------
+*January 26 2024*
+
+### Added
+- **[Foundations: Iconography]** ⬜️ 
+* New icons added Funtionality: Restricted-filled, Pay: Coins, Currency: Conversion-rate-filled, 
+
 
 V1.28.0
 ------------------------------
