@@ -9,7 +9,7 @@ V1.30.0
 *February 2 2024*
 
 ### Changed
-- **[Web components: Tag (V0.1.1)]** ⬜️
+- **[Web components: Tag (V0.1.1)]** ✅
   * Changed label token for Strong-Blue, Strong-Green to "content-inverse"
   * Changed icon token for Strong-red to "content-light" <br/>
 [Figma - Light theme](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D?type=design&node-id=266-36902&mode=design&t=kzhIXe8Du3u9Jgeq-4) | [Documentation](https://www.figma.com/file/OOgnT2oNMdGFytj5AanYvt/%5BCore%5D-Web-Component-Documentation-%5BPIE-3%5D?type=design&node-id=1757-7844&mode=design&t=td3KzyS8MUSbQRTk-4)
