@@ -2,7 +2,24 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 This CHANGELOG documents all the Core Design Token and Component updates that have been
-made to the PIE Design System language and are now represented in Figma.
+made to the PIE Design System language and are now represented in Figma.\\
+
+V1.30.0
+------------------------------
+*February 2 2024*
+
+### Changed
+- **[Web components: Tag (V0.1.1)]**  ✅ [engineering ticket]
+  * Changed label token for Strong-Blue, Strong-Green to "content-inverse"
+  * Changed icon token for Strong-red to "content-light" <br/>
+[Figma - Light theme](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D?type=design&node-id=266-36902&mode=design&t=kzhIXe8Du3u9Jgeq-4) | [Documentation](https://www.figma.com/file/OOgnT2oNMdGFytj5AanYvt/%5BCore%5D-Web-Component-Documentation-%5BPIE-3%5D?type=design&node-id=1757-7844&mode=design&t=td3KzyS8MUSbQRTk-4)
+
+
+- **[Web components: Tag (V.0.1.0)]** ⬜️
+  * Changed the icon size for the Large variant of FAB to 28x28dp. <br/>
+[Figma - Light theme](https://www.figma.com/file/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8-%5BCore%5D-Apps-Components-%5BPIE-3%5D?type=design&node-id=331-24128&mode=design)
+
+
 
 V1.29.0
 ------------------------------
