@@ -15,7 +15,7 @@ V1.31.0
 
 - **[Components: Bottom Sheet (V.0.1.0)] Jordi** ⬜️
   * Added a new 'Large illustration' prop for the component header at a size 180px x 180px. <br/>
-[Figma - Light theme](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D?type=design&node-id=5-9831&mode=design) | [Documentation](https://www.figma.com/file/OOgnT2oNMdGFytj5AanYvt/%5BCore%5D-Web-Component-Documentation-%5BPIE-3%5D?type=design&node-id=2209-3707&mode=design&t=613DSFQ9V3z5lcap-4)
+[Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D?type=design&node-id=5-9831&mode=design) | [Documentation](https://www.figma.com/file/OOgnT2oNMdGFytj5AanYvt/%5BCore%5D-Web-Component-Documentation-%5BPIE-3%5D?type=design&node-id=2209-3707&mode=design&t=613DSFQ9V3z5lcap-4)
 
 - **[Foundations: Icon] Ting Ting** ⬜️
   * Payment method assets: Container changed from dark to brand colour in fill variations  Card & Thumbnail: account-credit-filled, cash-filled, credit-card-filled, jetpay-filled, voucher-filled, wallet-filled, instant-bank-filled <br/>
