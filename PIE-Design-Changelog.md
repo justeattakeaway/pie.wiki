@@ -4,6 +4,25 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.\\
 
+V1.31.0
+------------------------------
+*February 9 2024*
+
+### Changed
+- **[Web components: Button (V0.1.1)] Rachel** ✅
+  * Two overflow solutions have been defined to cover edge cases where the label doesn't fit within the available width of the button. When a singular word overflows, the label will be truncated retaining the standard right padding. If a phrase / multiple words overflows, the label will wrap onto a new line, increasing the height with no max height. <br/>
+[Documentation](https://www.figma.com/file/OOgnT2oNMdGFytj5AanYvt/%5BCore%5D-Web-Component-Documentation-%5BPIE-3%5D?type=design&node-id=1957-2155&mode=design&t=AxAMjCEl12FdCYpU-4)
+
+- **[Components: Bottom Sheet (V.0.1.0)] Jordi** ⬜️
+  * Added a new 'Large illustration' prop for the component header at a size 180px x 180px. <br/>
+[Figma - Light theme](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D?type=design&node-id=5-9831&mode=design) | [Documentation](https://www.figma.com/file/OOgnT2oNMdGFytj5AanYvt/%5BCore%5D-Web-Component-Documentation-%5BPIE-3%5D?type=design&node-id=2209-3707&mode=design&t=613DSFQ9V3z5lcap-4)
+
+- **[Foundations: Icon] Ting Ting** ⬜️
+  * Payment method assets: Container changed from dark to brand colour in fill variations  Card & Thumbnail: account-credit-filled, cash-filled, credit-card-filled, jetpay-filled, voucher-filled, wallet-filled, instant-bank-filled <br/>
+  * Icon colour change from brand to dark in non-filled variations
+Card & Thumbnail: jetpay, voucher<br/>
+[Google Drive](https://drive.google.com/drive/folders/1Wah4UaTfBpI74xuxxVLP8tXGWn0E2GIv) 
+
 V1.30.0
 ------------------------------
 *February 2 2024*
