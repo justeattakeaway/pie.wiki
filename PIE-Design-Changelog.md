@@ -15,7 +15,7 @@ V1.30.0
 [Figma - Light theme](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D?type=design&node-id=266-36902&mode=design&t=kzhIXe8Du3u9Jgeq-4) | [Documentation](https://www.figma.com/file/OOgnT2oNMdGFytj5AanYvt/%5BCore%5D-Web-Component-Documentation-%5BPIE-3%5D?type=design&node-id=1757-7844&mode=design&t=td3KzyS8MUSbQRTk-4)
 
 
-- **[Web components: Tag (V.0.1.0)]** ⬜️
+- **[Components: Fab (V.0.1.0)]** ⬜️
   * Changed the icon size for the Large variant of FAB to 28x28dp. <br/>
 [Figma - Light theme](https://www.figma.com/file/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8-%5BCore%5D-Apps-Components-%5BPIE-3%5D?type=design&node-id=331-24128&mode=design)
 
