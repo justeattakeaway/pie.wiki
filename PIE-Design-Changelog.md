@@ -2,7 +2,19 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 This CHANGELOG documents all the Core Design Token and Component updates that have been
-made to the PIE Design System language and are now represented in Figma.\\
+made to the PIE Design System language and are now represented in Figma.
+
+V1.32.0
+------------------------------
+*February 15 2024*
+
+### Added
+- **[Foundations: Illustrations] Ting Ting** ⬜️
+  <br/> -Large (Light & Dark):
+Documents, Group-ordering, Not-on-menu, Order-cancelled, Restaurant-business, You-are-next
+<br/>-Small:
+Budget, Burger, Cancellation, Credit-card-1, Credit-card-2 Credit-card-cvv-3, Credit-card-cvv-4, Currency-dollar, Currency-euro, Currency-lev, Currency-pound, Event-allowance, Food-rating, Grocery, Help, Pencil, Camera, Jet-open-sauce, Mobile-pay, Not-on-menu, Orderpad, Performance-rating, Restaurant, Schedule <br/>
+[Google Drive](https://drive.google.com/drive/folders/1NE83mwm1TPj71AFmIv-TkqBJDjY0C9x_) 
 
 V1.31.0
 ------------------------------
