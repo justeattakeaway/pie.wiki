@@ -9,7 +9,7 @@ V1.32.0
 *February 15 2024*
 
 ### Added
-- **[Foundations: Illustrations] Ting Ting** ⬜️
+- **[Foundations: Illustrations] Ting Ting** 🚫 We currently don't have any technical distribution for illustrations, for now there is no task to follow up from engineering.
   * Large (Light & Dark):
 Documents, Group-ordering, Not-on-menu, Order-cancelled, Restaurant-business, You-are-next
   * Small:
@@ -29,7 +29,7 @@ V1.31.0
   * Added a new 'Large illustration' prop for the component header at a size 180px x 180px. <br/>
 [Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D?type=design&node-id=5-9831&mode=design) | [Documentation](https://www.figma.com/file/OOgnT2oNMdGFytj5AanYvt/%5BCore%5D-Web-Component-Documentation-%5BPIE-3%5D?type=design&node-id=2209-3707&mode=design&t=613DSFQ9V3z5lcap-4)
 
-- **[Foundations: Icon] Ting Ting** ⬜️
+- **[Foundations: Icon] Ting Ting** 🚫 We currently only support payment svgs and not cards. If cards are needed from company engineers let us know to make it a priority.
   * Payment method assets: Container changed from dark to brand colour in fill variations  Card & Thumbnail: account-credit-filled, cash-filled, credit-card-filled, jetpay-filled, voucher-filled, wallet-filled, instant-bank-filled <br/>
   * Icon colour change from brand to dark in non-filled variations
 Card & Thumbnail: jetpay, voucher<br/>
@@ -46,7 +46,7 @@ V1.30.0
 [Figma - Light theme](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D?type=design&node-id=266-36902&mode=design&t=kzhIXe8Du3u9Jgeq-4) | [Documentation](https://www.figma.com/file/OOgnT2oNMdGFytj5AanYvt/%5BCore%5D-Web-Component-Documentation-%5BPIE-3%5D?type=design&node-id=1757-7844&mode=design&t=td3KzyS8MUSbQRTk-4)
 
 
-- **[Components: Fab (V.0.1.0)]** ⬜️
+- **[Components: Fab (V.0.1.0)]** 🚫 None of our web libraries have FAB as a component. No action needed from engineering.
   * Changed the icon size for the Large variant of FAB to 28x28dp. <br/>
 [Figma - Light theme](https://www.figma.com/file/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8-%5BCore%5D-Apps-Components-%5BPIE-3%5D?type=design&node-id=331-24128&mode=design)
 
@@ -57,7 +57,7 @@ V1.29.0
 *January 26 2024*
 
 ### Added
-- **[Foundations: Iconography]** ⬜️ 
+- **[Foundations: Iconography]** ✅ [icons ticket](https://justeattakeaway.atlassian.net/browse/DSW-1750) [payment icons thicket](https://justeattakeaway.atlassian.net/browse/DSW-1768)
   * Functionality: Restricted-filled
   * Pay: Coins 
   * Currency: Conversion-rate-filled
@@ -115,13 +115,11 @@ V1.26.0
 *December 08 2023*
 
 ### Added
-- **[Foundations: Illustrations] ✅** <br/> 
+- **[Foundations: Illustrations]** 🚫 We currently don't have any technical distribution for illustrations, for now there is no task to follow up from engineering.<br/> 
 Illustrations added: <br/>
   - Large: Age verification [Light & Dark] <br/>
   - Small: Cancel payment. <br/>
 [Figma](https://www.figma.com/file/vU0z8Jgaxm5SRDqnk6xY0j/%5BCore%5D-Illustrations-%5BPIE-2.0%5D?type=design&node-id=12748-930&mode=design&t=3UObRCtgscJ6DIXU-4) | [Google Drive](https://drive.google.com/drive/folders/1NE83mwm1TPj71AFmIv-TkqBJDjY0C9x_)
-
-**Note:** We currently don't have any technical distribution for illustrations, for now there is no task to follow up from engineering.
 
 V1.25.0
 ------------------------------
