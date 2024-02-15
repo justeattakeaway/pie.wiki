@@ -10,9 +10,9 @@ V1.32.0
 
 ### Added
 - **[Foundations: Illustrations] Ting Ting** ⬜️
-  <br/> -Large (Light & Dark):
+  * Large (Light & Dark):
 Documents, Group-ordering, Not-on-menu, Order-cancelled, Restaurant-business, You-are-next
-<br/>-Small:
+  * Small:
 Budget, Burger, Cancellation, Credit-card-1, Credit-card-2 Credit-card-cvv-3, Credit-card-cvv-4, Currency-dollar, Currency-euro, Currency-lev, Currency-pound, Event-allowance, Food-rating, Grocery, Help, Pencil, Camera, Jet-open-sauce, Mobile-pay, Not-on-menu, Orderpad, Performance-rating, Restaurant, Schedule <br/>
 [Google Drive](https://drive.google.com/drive/folders/1NE83mwm1TPj71AFmIv-TkqBJDjY0C9x_) 
 
