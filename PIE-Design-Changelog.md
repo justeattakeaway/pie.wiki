@@ -4,6 +4,37 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+V1.33.0
+------------------------------
+*February 23 2024*
+
+### Added
+- **[Foundations: Iconography] Ting Ting** ✅ [icons ticket](https://justeattakeaway.atlassian.net/browse/DSW-1750):
+  * Location: map, map-large
+  * Misc: qr-code, qr-code-large
+  * Pay: instant-bank-filled, instant-bank-filled-large
+  * Restaurant: grouped-order, grouped-order-large
+<br>[Google Drive](https://drive.google.com/drive/u/0/folders/1JIXLVqEReNyaCBbn27Yona5Nz09wqtBb) 
+
+- **[Foundations: Colour] Jordi** ✅
+  * Added a new colour token: $support-neutral-persistent [Jira ticket](https://justeattakeaway.atlassian.net/browse/DSW-1763):
+  * Added a new colour token: $support-error-inverse [Jira ticket](https://justeattakeaway.atlassian.net/browse/DSW-1785):
+<br>[Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=1-908&mode=design&t=JcZPNMnH24JWcFcD-0) 
+
+### Changed
+- **[Foundations: Colour] Jordi** ✅
+  * Updated $support-error global token assigned in Dark Theme [Jira ticket](https://justeattakeaway.atlassian.net/browse/DSW-1785):
+<br>[Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=38-13453&mode=design&t=323LmSiln5Md01Tu-4)
+ 
+- **[Web components: Text input] Ting Ting** ✅
+  * Added payment method in trailing content
+<br>[Figma](https://www.figma.com/file/FVSLXx3Zxp4n2ZcXDUp4o7/Text-input-audit?type=design&node-id=6226-7999&mode=design&t=nKvXBAM6j3VNYQTF-4) | [Documentation](https://www.figma.com/file/tz2K1E3RIop1uet93UBvmU/Text-input-doc?type=design&node-id=1664-5557&mode=design&t=3B5y5pooiLvmsEXn-4)
+
+### Removed
+- **[Foundations: Typography] Rachel** 🚫
+  * Two tokens are being deprecated, one global and one alias. The global token is $font-size-19, and the alias is $font-interactive-m. Both are being removed as there are similar alternatives, and to avoid similarity. Any instances of $font-interactive-m
+should be replaced with $font-interactive-l.
+
 V1.32.0
 ------------------------------
 *February 15 2024*
