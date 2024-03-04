@@ -4,6 +4,14 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+V1.34.0
+------------------------------
+*March 04 2024*
+
+### Added
+- **[Components: List Item] Jordi** ⬜️ [JIRA ticket](https://justeattakeaway.atlassian.net/browse/DSW-1791?atlOrigin=eyJpIjoiOTY5YzQ4YjRkYjcwNGJjMjhiZjg0MmM3NTE4MDY1MDYiLCJwIjoiaiJ9):
+  * Added our Tag component as a trailing content option for the List Item.
+
 V1.33.0
 ------------------------------
 *February 23 2024*
