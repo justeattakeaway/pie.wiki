@@ -6,6 +6,12 @@ made to the PIE Design System language and are now represented in Figma.
 
 V1.34.0
 ------------------------------
+*March 08 2024*
+
+No design changes
+
+V1.34.0
+------------------------------
 *March 04 2024*
 
 ### Added
