@@ -4,6 +4,18 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+
+V1.35.0
+------------------------------
+*March 15 2024*
+
+### Added
+- **[Foundations: Iconography] Ting Ting** ⬜️
+  * Pay: budget-add, wallet-add, pin-code
+  * Travel & Transport: dashboard-filled
+<br>[Google Drive](https://drive.google.com/drive/u/0/folders/1JIXLVqEReNyaCBbn27Yona5Nz09wqtBb) 
+
+
 V1.34.0
 ------------------------------
 *March 08 2024*
