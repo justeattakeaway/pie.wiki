@@ -35,9 +35,9 @@ V1.33.0
 *February 23 2024*
 
 ### Added
-- **[Foundations: Iconography] Ting Ting** ✅ [icons ticket](https://justeattakeaway.atlassian.net/browse/DSW-1750):
+- **[Foundations: Iconography] Ting Ting** ✅
   * Location: map, map-large
-  * Misc: qr-code, qr-code-large
+  * Misc: qr-code, qr-code-large [icons ticket](https://justeattakeaway.atlassian.net/browse/DSW-1750)
   * Pay: instant-bank-filled, instant-bank-filled-large
   * Restaurant: grouped-order, grouped-order-large
 <br>[Google Drive](https://drive.google.com/drive/u/0/folders/1JIXLVqEReNyaCBbn27Yona5Nz09wqtBb) 
