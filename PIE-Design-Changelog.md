@@ -42,17 +42,17 @@ V1.33.0
   * Restaurant: grouped-order, grouped-order-large
 <br>[Google Drive](https://drive.google.com/drive/u/0/folders/1JIXLVqEReNyaCBbn27Yona5Nz09wqtBb) 
 
-- **[Foundations: Colour] Jordi** ✅
+- **[Foundations: Colour] Jordi** 
   * Added a new colour token: $support-neutral-persistent [Jira ticket](https://justeattakeaway.atlassian.net/browse/DSW-1763):
   * Added a new colour token: $support-error-inverse [Jira ticket](https://justeattakeaway.atlassian.net/browse/DSW-1785):
 <br>[Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=1-908&mode=design&t=JcZPNMnH24JWcFcD-0) 
 
 ### Changed
-- **[Foundations: Colour] Jordi** ✅
+- **[Foundations: Colour] Jordi** 
   * Updated $support-error global token assigned in Dark Theme [Jira ticket](https://justeattakeaway.atlassian.net/browse/DSW-1785):
 <br>[Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=38-13453&mode=design&t=323LmSiln5Md01Tu-4)
  
-- **[Web components: Text input] Ting Ting** ✅
+- **[Web components: Text input] Ting Ting** 🚫 No action needed from engineering, this feature if needed is handled by pillar engineers.
   * Added payment method in trailing content
 <br>[Figma](https://www.figma.com/file/FVSLXx3Zxp4n2ZcXDUp4o7/Text-input-audit?type=design&node-id=6226-7999&mode=design&t=nKvXBAM6j3VNYQTF-4) | [Documentation](https://www.figma.com/file/tz2K1E3RIop1uet93UBvmU/Text-input-doc?type=design&node-id=1664-5557&mode=design&t=3B5y5pooiLvmsEXn-4)
 
