@@ -57,7 +57,7 @@ V1.33.0
 <br>[Figma](https://www.figma.com/file/FVSLXx3Zxp4n2ZcXDUp4o7/Text-input-audit?type=design&node-id=6226-7999&mode=design&t=nKvXBAM6j3VNYQTF-4) | [Documentation](https://www.figma.com/file/tz2K1E3RIop1uet93UBvmU/Text-input-doc?type=design&node-id=1664-5557&mode=design&t=3B5y5pooiLvmsEXn-4)
 
 ### Removed
-- **[Foundations: Typography] Rachel** 🚫
+- **[Foundations: Typography] Rachel** 🛠️ in progress. Ilia implemented the changes in tokens package. Web team still removing any occurrences in web packages.
   * Two tokens are being deprecated, one global and one alias. The global token is $font-size-19, and the alias is $font-interactive-m. Both are being removed as there are similar alternatives, and to avoid similarity. Any instances of $font-interactive-m
 should be replaced with $font-interactive-l.
 
