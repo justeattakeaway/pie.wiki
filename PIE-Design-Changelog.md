@@ -42,13 +42,13 @@ V1.33.0
   * Restaurant: grouped-order, grouped-order-large
 <br>[Google Drive](https://drive.google.com/drive/u/0/folders/1JIXLVqEReNyaCBbn27Yona5Nz09wqtBb) 
 
-- **[Foundations: Colour] Jordi** 
+- **[Foundations: Colour] Jordi** ✅ Implemented by Ilia 12.03 🙌
   * Added a new colour token: $support-neutral-persistent [Jira ticket](https://justeattakeaway.atlassian.net/browse/DSW-1763):
   * Added a new colour token: $support-error-inverse [Jira ticket](https://justeattakeaway.atlassian.net/browse/DSW-1785):
 <br>[Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=1-908&mode=design&t=JcZPNMnH24JWcFcD-0) 
 
 ### Changed
-- **[Foundations: Colour] Jordi** 
+- **[Foundations: Colour] Jordi** ✅ Implemented by Ilia 12.03 🙌
   * Updated $support-error global token assigned in Dark Theme [Jira ticket](https://justeattakeaway.atlassian.net/browse/DSW-1785):
 <br>[Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=38-13453&mode=design&t=323LmSiln5Md01Tu-4)
  
