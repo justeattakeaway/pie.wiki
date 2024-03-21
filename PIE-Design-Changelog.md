@@ -10,7 +10,7 @@ V1.36.0
 
 ### Added
 - **[Foundations: Colour (Global)] Jordi** ⬜️
-  * A new global colour token added `$color-turmeric-60` which has a HEX value of BF8B09.
+  * A new global colour token added `$color-turmeric-60` which has a HEX value of `#BF8B09`.
 
 - **[Foundations: Colour (Alias)] Jordi** ⬜️
   * A new alias colour token added `$support-warning-inverse` which uses the global token `$color-yellow` in the light theme, and `$color-turmeric-60` in dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=622-449&mode=design&t=BFgWyMLCjI3QcUcW-4) ⬜️
