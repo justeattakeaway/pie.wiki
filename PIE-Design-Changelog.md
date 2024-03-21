@@ -9,11 +9,11 @@ V1.36.0
 *March 21 2024*
 
 ### Added
-- **[Foundations: Colour (Global)] Jordi** ⬜️
+- **[Foundations: Colour (Global)] Jordi** ✅ Implemented by Fidel 21.03 🙌
   * A new global colour token added `$color-turmeric-60` which has a HEX value of `#BF8B09`.
 
-- **[Foundations: Colour (Alias)] Jordi** ⬜️
-  * A new alias colour token added `$support-warning-inverse` which uses the global token `$color-yellow` in the light theme, and `$color-turmeric-60` in dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=622-449&mode=design&t=BFgWyMLCjI3QcUcW-4) ⬜️
+- **[Foundations: Colour (Alias)] Jordi** 
+  * A new alias colour token added `$support-warning-inverse` which uses the global token `$color-yellow` in the light theme, and `$color-turmeric-60` in dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=622-449&mode=design&t=BFgWyMLCjI3QcUcW-4) ✅ Implemented by Fidel 21.03 🙌
 
   * A new alias colour token added `$skeleton-shimmer-01` which uses the global token `$color-mozzarella-5` in the light theme, and `$color-mozzarella-75` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=646-582&mode=design&t=BFgWyMLCjI3QcUcW-4)
 
@@ -21,20 +21,20 @@ V1.36.0
 
   * A new alias colour token added `$skeleton-shimmer-03` which uses the global token `$color-mozzarella-10` in the light theme, and `$color-mozzarella-80` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=646-590&mode=design&t=BFgWyMLCjI3QcUcW-4) ⬜️
 
-  * A new alias colour token added `$interactive-error` which uses the global token `$color-red` in the light theme, and `$color-red-40` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=38-14766&mode=design&t=BFgWyMLCjI3QcUcW-4) ⬜️
+  * A new alias colour token added `$interactive-error` which uses the global token `$color-red` in the light theme, and `$color-red-40` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=38-14766&mode=design&t=BFgWyMLCjI3QcUcW-4) ✅ Implemented by Fidel 21.03 🙌
 
 - **[Components: Badge] Jordi** ⬜️
   * Small and Medium sizes were added to the Brand variant to provide a complete set. <br> [Figma](https://www.figma.com/file/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8-%5BCore%5D-Apps-Components-%5BPIE-3%5D?type=design&node-id=339-24355&mode=design)
 
 ### Changed
-- **[Foundations: Colour (Global)] Jordi** ⬜️
+- **[Foundations: Colour (Global)] Jordi** ✅ Implemented by Fidel 21.03 🙌
   * The HEX code for `$color-red-30` has been updated to `#F68179`.
 
 - **[Foundations: Colour (Alias)] Jordi** ⬜️
 
-  * The global token that `$dark-support-error` (dark theme) uses has been updated to `$color-red-40`. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=1-908&mode=design) ⬜️
+  * The global token that `$dark-support-error` (dark theme) uses has been updated to `$color-red-40`. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=1-908&mode=design) ✅ Implemented by Fidel 21.03 🙌
 
-  * The global token that `$support-error-inverse` (light theme) uses has been updated to `$color-red-40`. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=1-908&mode=design) ⬜️
+  * The global token that `$support-error-inverse` (light theme) uses has been updated to `$color-red-40`. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=1-908&mode=design) ✅ Implemented by Fidel 21.03 🙌
 
   * The global token that `$color-dark-skeleton-02` (dark theme) uses has been updated to `$color-mozzarella-75`. ⬜️
 
@@ -51,7 +51,7 @@ V1.35.0
 *March 15 2024*
 
 ### Added
-- **[Foundations: Iconography] Ting Ting** ⬜️
+- **[Foundations: Iconography] Ting Ting** 🛠️ [WebEng ticket](https://justeattakeaway.atlassian.net/browse/DSW-1867)
   * Pay: budget-add, wallet-add, pin-code
   * Travel & Transport: dashboard-filled
 <br>[Google Drive](https://drive.google.com/drive/u/0/folders/1JIXLVqEReNyaCBbn27Yona5Nz09wqtBb) 
@@ -76,11 +76,11 @@ V1.33.0
 *February 23 2024*
 
 ### Added
-- **[Foundations: Iconography] Ting Ting** ⬜️
-  * Location: map, map-large
-  * Misc: qr-code, qr-code-large ✅ [icons ticket](https://justeattakeaway.atlassian.net/browse/DSW-1750)
-  * Pay: instant-bank-filled, instant-bank-filled-large
-  * Restaurant: grouped-order, grouped-order-large
+- **[Foundations: Iconography] Ting Ting** 🛠️ [WebEng ticket](https://justeattakeaway.atlassian.net/browse/DSW-1867)
+  * Location: map, map-large 🛠️ 
+  * Misc: qr-code, qr-code-large ✅ [WebEng ticket](https://justeattakeaway.atlassian.net/browse/DSW-1750)
+  * Pay: instant-bank-filled, instant-bank-filled-large 🛠️ 
+  * Restaurant: grouped-order, grouped-order-large 🛠️ 
 <br>[Google Drive](https://drive.google.com/drive/u/0/folders/1JIXLVqEReNyaCBbn27Yona5Nz09wqtBb) 
 
 - **[Foundations: Colour] Jordi** ✅ Implemented by Ilia 12.03 🙌
