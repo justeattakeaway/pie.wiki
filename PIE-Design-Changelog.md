@@ -21,7 +21,7 @@ V1.36.0
 
   * A new alias colour token added `$skeleton-shimmer-03` which uses the global token `$color-mozzarella-10` in the light theme, and `$color-mozzarella-80` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=646-590&mode=design&t=BFgWyMLCjI3QcUcW-4) ⬜️
 
-  * A new alias colour token added `$interactive-error` which uses the global token `$color-red` in the light theme, and `$color-red-30` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=38-14766&mode=design&t=BFgWyMLCjI3QcUcW-4) ⬜️
+  * A new alias colour token added `$interactive-error` which uses the global token `$color-red` in the light theme, and `$color-red-40` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=38-14766&mode=design&t=BFgWyMLCjI3QcUcW-4) ⬜️
 
 - **[Components: Badge] Jordi** ⬜️
   * Small and Medium sizes were added to the Brand variant to provide a complete set. <br> [Figma](https://www.figma.com/file/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8-%5BCore%5D-Apps-Components-%5BPIE-3%5D?type=design&node-id=339-24355&mode=design)
