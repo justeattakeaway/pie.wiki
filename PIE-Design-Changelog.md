@@ -39,7 +39,7 @@ V1.36.0
   * The global token that `$color-dark-skeleton-02` (dark theme) uses has been updated to `$color-mozzarella-75`. ⬜️
 
 - **[Components: Badge] Jordi** ⬜️
-  * The type size has been updated in the small sizes to $font-caption.
+  * The type size has been updated in the small sizes to $font-caption-strong
   * The type size has been updated in the medium sizes to $font-body-strong-l. <br> [Figma](https://www.figma.com/file/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8-%5BCore%5D-Apps-Components-%5BPIE-3%5D?type=design&node-id=339-24355&mode=design)
 
 - **[Components: Skeleton] Jordi** ⬜️
