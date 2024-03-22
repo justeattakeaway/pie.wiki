@@ -38,7 +38,7 @@ V1.36.0
 
   * The global token that `$color-dark-skeleton-02` (dark theme) uses has been updated to `$color-mozzarella-75`. ✅ 
 
-- **[Components: Badge] Jordi** ⬜️
+- **[Components: Badge] Jordi** ⬜️🛠️ Changes needed for Snacks only. [Component name change](https://justeattakeaway.atlassian.net/browse/DSW-904)[Design updates](https://justeattakeaway.atlassian.net/browse/DSW-905)
   * The type size has been updated in the small sizes to $font-caption-strong
   * The type size has been updated in the medium sizes to $font-body-strong-l. <br> [Figma](https://www.figma.com/file/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8-%5BCore%5D-Apps-Components-%5BPIE-3%5D?type=design&node-id=339-24355&mode=design)
 
@@ -51,7 +51,7 @@ V1.35.0
 *March 15 2024*
 
 ### Added
-- **[Foundations: Iconography] Ting Ting** 🛠️ [WebEng ticket](https://justeattakeaway.atlassian.net/browse/DSW-1867)
+- **[Foundations: Iconography] Ting Ting** ⬜️🛠️ [WebEng ticket](https://justeattakeaway.atlassian.net/browse/DSW-1867)
   * Pay: budget-add, wallet-add, pin-code
   * Travel & Transport: dashboard-filled
 <br>[Google Drive](https://drive.google.com/drive/u/0/folders/1JIXLVqEReNyaCBbn27Yona5Nz09wqtBb) 
@@ -76,7 +76,7 @@ V1.33.0
 *February 23 2024*
 
 ### Added
-- **[Foundations: Iconography] Ting Ting** 🛠️ [WebEng ticket](https://justeattakeaway.atlassian.net/browse/DSW-1867)
+- **[Foundations: Iconography] Ting Ting** ⬜️🛠️ [WebEng ticket](https://justeattakeaway.atlassian.net/browse/DSW-1867)
   * Location: map, map-large 🛠️ 
   * Misc: qr-code, qr-code-large ✅ [WebEng ticket](https://justeattakeaway.atlassian.net/browse/DSW-1750)
   * Pay: instant-bank-filled, instant-bank-filled-large 🛠️ 
@@ -98,7 +98,7 @@ V1.33.0
 <br>[Figma](https://www.figma.com/file/FVSLXx3Zxp4n2ZcXDUp4o7/Text-input-audit?type=design&node-id=6226-7999&mode=design&t=nKvXBAM6j3VNYQTF-4) | [Documentation](https://www.figma.com/file/tz2K1E3RIop1uet93UBvmU/Text-input-doc?type=design&node-id=1664-5557&mode=design&t=3B5y5pooiLvmsEXn-4)
 
 ### Removed
-- **[Foundations: Typography] Rachel** 🛠️ in progress. Ilia implemented the changes in tokens package. Web team still removing any occurrences in web packages.
+- **[Foundations: Typography] Rachel** ⬜️🛠️ in progress. Ilia implemented the changes in tokens package. Web team still removing any occurrences in web packages.
   * Two tokens are being deprecated, one global and one alias. The global token is $font-size-19, and the alias is $font-interactive-m. Both are being removed as there are similar alternatives, and to avoid similarity. Any instances of $font-interactive-m
 should be replaced with $font-interactive-l.
 
