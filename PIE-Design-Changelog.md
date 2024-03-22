@@ -17,9 +17,9 @@ V1.36.0
 
   * A new alias colour token added `$skeleton-shimmer-01` which uses the global token `$color-mozzarella-5` in the light theme, and `$color-mozzarella-75` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=646-582&mode=design&t=BFgWyMLCjI3QcUcW-4)
 
-  * A new alias colour token added `$skeleton-shimmer-02` which uses the global token `$color-mozzarella-5` in the light theme, and `$color-mozzarella-70` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=646-589&mode=design&t=BFgWyMLCjI3QcUcW-4) ⬜️
+  * A new alias colour token added `$skeleton-shimmer-02` which uses the global token `$color-mozzarella-5` in the light theme, and `$color-mozzarella-70` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=646-589&mode=design&t=BFgWyMLCjI3QcUcW-4) ✅ Implemented by Fidel 21.03 🙌
 
-  * A new alias colour token added `$skeleton-shimmer-03` which uses the global token `$color-mozzarella-10` in the light theme, and `$color-mozzarella-80` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=646-590&mode=design&t=BFgWyMLCjI3QcUcW-4) ⬜️
+  * A new alias colour token added `$skeleton-shimmer-03` which uses the global token `$color-mozzarella-10` in the light theme, and `$color-mozzarella-80` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=646-590&mode=design&t=BFgWyMLCjI3QcUcW-4) ✅ Implemented by Fidel 21.03 🙌
 
   * A new alias colour token added `$interactive-error` which uses the global token `$color-red` in the light theme, and `$color-red-40` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=38-14766&mode=design&t=BFgWyMLCjI3QcUcW-4) ✅ Implemented by Fidel 21.03 🙌
 
@@ -36,7 +36,7 @@ V1.36.0
 
   * The global token that `$support-error-inverse` (light theme) uses has been updated to `$color-red-40`. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=1-908&mode=design) ✅ Implemented by Fidel 21.03 🙌
 
-  * The global token that `$color-dark-skeleton-02` (dark theme) uses has been updated to `$color-mozzarella-75`. ⬜️
+  * The global token that `$color-dark-skeleton-02` (dark theme) uses has been updated to `$color-mozzarella-75`. ✅ Implemented by Fidel 21.03 🙌
 
 - **[Components: Badge] Jordi** ⬜️
   * The type size has been updated in the small sizes to $font-caption-strong
