@@ -23,7 +23,7 @@ V1.36.0
 
   * A new alias colour token added `$interactive-error` which uses the global token `$color-red` in the light theme, and `$color-red-40` in the dark theme. <br> [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=38-14766&mode=design&t=BFgWyMLCjI3QcUcW-4) ✅ 
 
-- **[Components: Badge] Jordi** ⬜️
+- **[Components: Badge] Jordi** ⬜️🛠️ Changes needed for Snacks only. [Component name change](https://justeattakeaway.atlassian.net/browse/DSW-904) / [Design updates](https://justeattakeaway.atlassian.net/browse/DSW-905)
   * Small and Medium sizes were added to the Brand variant to provide a complete set. <br> [Figma](https://www.figma.com/file/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8-%5BCore%5D-Apps-Components-%5BPIE-3%5D?type=design&node-id=339-24355&mode=design)
 
 ### Changed
@@ -38,7 +38,7 @@ V1.36.0
 
   * The global token that `$color-dark-skeleton-02` (dark theme) uses has been updated to `$color-mozzarella-75`. ✅ 
 
-- **[Components: Badge] Jordi** ⬜️🛠️ Changes needed for Snacks only. [Component name change](https://justeattakeaway.atlassian.net/browse/DSW-904)[Design updates](https://justeattakeaway.atlassian.net/browse/DSW-905)
+- **[Components: Badge] Jordi** ⬜️🛠️ Changes needed for Snacks only. [Component name change](https://justeattakeaway.atlassian.net/browse/DSW-904) / [Design updates](https://justeattakeaway.atlassian.net/browse/DSW-905)
   * The type size has been updated in the small sizes to $font-caption-strong
   * The type size has been updated in the medium sizes to $font-body-strong-l. <br> [Figma](https://www.figma.com/file/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8-%5BCore%5D-Apps-Components-%5BPIE-3%5D?type=design&node-id=339-24355&mode=design)
 
