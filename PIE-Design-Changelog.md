@@ -4,6 +4,77 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+V1.37.0
+------------------------------
+*March 28 2024*
+
+Happy easter!
+
+### Added
+- **[Foundations: Spacing] Ting Ting** <br>
+Added a new 2px spacing token: <br>
+  * Global: `$spacing-02` <br>
+  * Alias: `$spacing-a-small` <br>
+[Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=55-13966&mode=design&t=BIY1mLEPsnT9xvlg-4)
+
+- **[Foundations: Icons] Ting Ting** <br>
+  * **Icons** - Payment method Default: <br> 
+    * `bimpli`, `braintree-paypal`, `up` <br>
+[Google Drive](https://drive.google.com/drive/u/0/folders/1JIXLVqEReNyaCBbn27Yona5Nz09wqtBb)
+  * **Assets**  - Payment method Card & Thumbnail: <br>
+    * `debit-card-home`, `debit-card-home-filled`, `bimpli`, `bimpli-filled`, `braintree-paypal`, `braintree-paypal-filled`, `up`, `up-filled` <br>
+[Google Drive](https://drive.google.com/drive/folders/1Wah4UaTfBpI74xuxxVLP8tXGWn0E2GIv)
+
+- **[Foundations: Icons] Molly** <br>
+  * New `flag` icon (large + small) added <br>
+[Google Drive](https://drive.google.com/drive/folders/1qgK5Eihiv4YfTmjhS6SqXGH_x3NisPOc)
+
+- **[Foundations: Illustrations] Molly** <br>
+  * New `app-update` illustration added <br>
+[Google Drive](https://drive.google.com/drive/folders/1NE83mwm1TPj71AFmIv-TkqBJDjY0C9x_)
+
+- **[Components: Tab] Ting Ting** <br>
+  * Added optional leading icon. <br>
+[Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D?type=design&node-id=310-24076&mode=design&t=XVmLrav3XXmmYU59-4) | [Documentation](https://www.figma.com/file/OOgnT2oNMdGFytj5AanYvt/%5BCore%5D-Web-Component-Documentation-%5BPIE-3%5D?type=design&node-id=1186-19509&mode=design&t=dIr1HeoN30X09f1l-4)
+
+- **[Components: Spinner] Molly** <br>
+  * Added a new `Inverse light` variant of the component. <br>
+[Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D?type=design&node-id=132-15960&mode=design&t=aCWRFtL3iVBqJAEk-4)
+
+### Changed
+
+- **[Foundations: Radius] Ting Ting** <br>
+  * Changed Radius global token names: <br>
+    * From `$radius-02` to `$radius-04` <br>
+    * From `$radius-03` to `$radius-08` <br>
+    * From `$radius-04` to `$radius-12` <br>
+    * From `$radius-05` to `$radius-16` <br>
+    * From `$radius-06` to `$radius-round` <br>
+[Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=55-13773&mode=design&t=BIY1mLEPsnT9xvlg-4)
+
+- **[Foundations: Spacing] Ting Ting** <br>
+  * Changed Spacing global token names: <br>
+    * From `$spacing-01` to `$spacing-04` <br>
+    * From `$spacing-02` to `$spacing-08` <br>
+    * From `$spacing-03` to `$spacing-12` <br>
+    * From `$spacing-04` to `$spacing-16` <br>
+    * From `$spacing-05` to `$spacing-24` <br>
+    * From `$spacing-06` to `$spacing-32` <br>
+    * From `$spacing-07` to `$spacing-40` <br>
+    * From `$spacing-08` to `$spacing-56` <br>
+    * From `$spacing-09` to `$spacing-64` <br>
+    * From `$spacing-10` to `$spacing-80` <br>
+[Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=55-13966&mode=design&t=BIY1mLEPsnT9xvlg-4)
+
+- **[Components: Button] Molly** <br>
+  * Changed primary buttons (Sizes Large, Medium and Small Expressive) from `$content-interactive-primary` to `$content-interactive-light` <br>
+  * Updated Destructive loading button to new `Inverse light` variant of spinner <br> 
+[Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D?type=design&node-id=1-4788&mode=design&t=aCWRFtL3iVBqJAEk-4)
+
+- **[Components: Icon Button] Molly** <br>
+  * Changed primary buttons (Sizes Large, Medium and Small Expressive) from `$content-interactive-primary` to `$content-interactive-light` <br> [Figma](https://www.figma.com/file/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D?type=design&node-id=235-31131&mode=design&t=aCWRFtL3iVBqJAEk-4)
+
+
 V1.36.0
 ------------------------------
 *March 21 2024*
