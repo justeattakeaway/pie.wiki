@@ -8,18 +8,18 @@ To install a PIE web component into a VueJS app we need to take the following st
 4. Configure Vite to recognise PIE components as custom elements
 
 ## Step 1: Installing Lit
-At the time of writing this guide, the version of Lit we use is `2.7.5`. This is likely to change, however. As a general rule of thumb, please install the same version/major version as used in our components. You can find out the currently used version either [here](https://github.com/justeattakeaway/pie/blob/main/package.json) in the project root package.json or possibly in a component package.json file such as [here](https://github.com/justeattakeaway/pie/blob/main/packages/components/pie-button/package.json) in the future.
+At the time of writing this guide, the version of Lit we use is `3.1.2`. This is likely to change, however. As a general rule of thumb, please install the same version/major version as used in our components. You can find out the currently used version either [here](https://github.com/justeattakeaway/pie/blob/main/package.json) in the project root package.json or possibly in a component package.json file such as [here](https://github.com/justeattakeaway/pie/blob/main/packages/components/pie-button/package.json) in the future.
 
 To install Lit, simply run:
 
 ```
-yarn add lit@2.7.5
+yarn add lit@3.1.2
 ```
 
 Or 
 
 ```
-npm install lit@2.7.5
+npm install lit@3.1.2
 ```
 
 ## Step 2: Installing and setting up `@justeattakeaway/pie-css`
