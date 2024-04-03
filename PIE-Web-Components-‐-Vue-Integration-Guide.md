@@ -77,7 +77,7 @@ For example:
 ```js
 // App.vue
 <script setup lang="ts">
-import { PieButton } from '@justeattakeaway/pie-button';
+import '@justeattakeaway/pie-button';
 </script>
 
 <template>
