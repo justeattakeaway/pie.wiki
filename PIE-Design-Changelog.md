@@ -23,7 +23,7 @@ Added a new 2px spacing token: <br>
   * Alias: `$spacing-a-small` <br>
 [Figma](https://www.figma.com/file/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8-%5BCore%5D-Foundations-%5BPIE-3%5D?type=design&node-id=55-13966&mode=design&t=BIY1mLEPsnT9xvlg-4)
 
-- **[Foundations: Icons] Ting Ting** <br>
+- **[Foundations: Icons] Ting Ting** <br> ✅ [WebEng ticket](https://justeattakeaway.atlassian.net/browse/DSW-1867)
   * **Icons** - Payment method Default: <br> 
     * `bimpli`, `braintree-paypal`, `up` <br>
 [Google Drive](https://drive.google.com/drive/u/0/folders/1JIXLVqEReNyaCBbn27Yona5Nz09wqtBb)
@@ -31,7 +31,7 @@ Added a new 2px spacing token: <br>
     * `debit-card-home`, `debit-card-home-filled`, `bimpli`, `bimpli-filled`, `braintree-paypal`, `braintree-paypal-filled`, `up`, `up-filled` <br>
 [Google Drive](https://drive.google.com/drive/folders/1Wah4UaTfBpI74xuxxVLP8tXGWn0E2GIv)
 
-- **[Foundations: Icons] Molly** <br>
+- **[Foundations: Icons] Molly** <br>  ✅ [WebEng ticket](https://justeattakeaway.atlassian.net/browse/DSW-1867)
   * New `flag` icon (large + small) added <br>
 [Google Drive](https://drive.google.com/drive/folders/1qgK5Eihiv4YfTmjhS6SqXGH_x3NisPOc)
 
