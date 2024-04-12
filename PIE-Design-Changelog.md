@@ -4,6 +4,17 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 This CHANGELOG documents all the Core Design Token and Component updates that have been
 made to the PIE Design System language and are now represented in Figma.
 
+V1.38.0
+------------------------------
+*April 12 2024*
+
+### Changed
+- **[Foundations: Icons] Ting Ting**  ✅ [WebEng ticket](https://justeattakeaway.atlassian.net/browse/DSW-1867)<br>
+  * Icons changed (large & small):<br> 
+Fullscreen: Fullscreen expand, Fullscreen exit<br>
+[Google Drive](https://drive.google.com/drive/folders/15qJwgqI1G_qAcMGVytadsGPmMgZZrPLu)
+
+
 V1.37.0
 ------------------------------
 *April 5 2024*
