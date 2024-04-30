@@ -15,3 +15,4 @@
   * [PIE Web Components - Nuxt 3 Integration Guide](./PIE-Web-Components-%E2%80%90-Nuxt-3)
   * [Component Bundling](https://github.com/justeattakeaway/pie/wiki/Component-bundling)
   * [Workflow Tooling](https://github.com/justeattakeaway/pie/wiki/Workflow-Tooling)
+  * [Vue/Nuxt - known gotchas](https://github.com/justeattakeaway/pie/wiki/Vue-Nuxt-%E2%80%90-Known-gotchas)
