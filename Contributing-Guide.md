@@ -65,6 +65,12 @@ yarn dev --filter=PROJECT_NAME # e.g. yarn dev --filter=pie-docs
 The filter is needed to ensure not all projects are run in dev mode simultaneously. The `PROJECT_NAME` can be found from the value of the `name` key inside a projects' `package.json`.
 
 ### Running Web Components
+Web components are served via Storybook, all at once:
+
+```bash
+# remember to run this from the root of the monorepo
+yarn dev --filter=pie-storybook
+```
 
 To build a web component package, run the following commands with the component of your choosing.
 
@@ -73,12 +79,14 @@ To build a web component package, run the following commands with the component 
 yarn build --filter={component} # e.g. yarn build --filter=pie-button
 ```
 
-If you'd like to develop using the component storybook, then you should build the component in `watch` mode, and run storybook in a separate terminal tab:
+If you'd like to develop using the component storybook, then you should build the component in `watch` mode:
 
 ```bash
 # remember to run this from the root of the monorepo
 yarn watch --filter=pie-{component} # e.g. yarn watch --filter=pie-button
-
+```
+Then run storybook in a separate terminal tab:
+```bash
 # (in a separate terminal/tab)
 # remember to run this from the root of the monorepo
 yarn dev --filter=pie-storybook
