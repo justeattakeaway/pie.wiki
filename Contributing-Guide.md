@@ -13,9 +13,9 @@ This documentation will guide you through the basics of contributing to the PIE 
    - [Promoting to stable](#promoting-to-stable)
 7. [Example apps](#example-apps)
 8. [Helpful Links](#helpful-links)
-   - [Yarn 2](#yarn2)
+   - [Yarn 2](#yarn-2)
    - [Commitizen, Commitlint & Conventional Commits](#commitizen-commitlint--conventional-commits)
-   - [Turborepo](#turborepo)
+   - [Turborepo](#turborepo-1)
 
 ## Prerequisites
 
@@ -242,7 +242,7 @@ If you do not have Volta installed and are running an incorrect version of node,
 
 ## Helpful Links and resources
 
-### Yarn2
+### Yarn 2
 
 - https://next.yarnpkg.com/getting-started/install
 - https://dev.to/arcanis/introducing-yarn-2-4eh1
