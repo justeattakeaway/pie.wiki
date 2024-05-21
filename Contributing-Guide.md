@@ -54,12 +54,15 @@ Install following the [instructions](https://docs.volta.sh/guide/getting-started
 
 Note: the following commands should be run from the **root of the monorepo**:
 
+To install all project dependencies:
+
 ```bash
 yarn
 ```
 
+To run a project (note: `dev` has no effect on individual components as we run Storybook to serve them):
 ```bash
-yarn dev --filter=PROJECT_NAME # e.g. yarn dev --filter=pie-docs
+yarn dev --filter=PROJECT_NAME # e.g. yarn dev --filter=pie-storybook
 ```
 
 The filter is needed to ensure not all projects are run in dev mode simultaneously. The `PROJECT_NAME` can be found from the value of the `name` key inside a projects' `package.json`.
@@ -79,7 +82,7 @@ To build a web component package, run the following commands with the component 
 yarn build --filter={component} # e.g. yarn build --filter=pie-button
 ```
 
-If you'd like to develop using the component storybook, then you should build the component in `watch` mode:
+If you'd like Storybook to refresh with your component changes as you alter code, then you should build the component in `watch` mode:
 
 ```bash
 # remember to run this from the root of the monorepo
