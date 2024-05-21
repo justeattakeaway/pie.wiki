@@ -15,7 +15,6 @@ This documentation will guide you through the basics of contributing to the PIE 
 8. [Helpful Links](#helpful-links)
    - [Yarn 2](#yarn2)
    - [Commitizen, Commitlint & Conventional Commits](#commitizen-commitlint--conventional-commits)
-   - [Pull Request Title](#pull-request-title)
    - [Turborepo](#turborepo)
 
 ## Prerequisites
