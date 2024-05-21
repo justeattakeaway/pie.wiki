@@ -24,25 +24,13 @@ This documentation will guide you through the basics of contributing to the PIE 
 The following things should be installed on your machine in order to run projects within the repo:
 
 1. `git-secrets`
-Install following the [instructions](https://github.com/awslabs/git-secrets)
+Install following the [instructions](https://github.com/awslabs/git-secrets).
 
 2. `Volta`
 Install following the [instructions](https://docs.volta.sh/guide/getting-started). This will ensure you have the correct versions of Node and Yarn installed. We have pinned versions for both Node and Yarn using Volta in each of our packages inside the repo. This means that when running `node --version` or `yarn --version` inside a package in the repo, the result should match the one present in the closest package.json file. Most of which extend the root [package.json file](https://github.com/justeattakeaway/pie/blob/main/package.json).
 
-3. `Yarn >= 2`
-   - Open a terminal *OUTSIDE* of the project folder
-   - Make sure node >=16.10.0 (at time of test 16.51.1 was the latest and worked)
-   - Make sure yarn >=1.22 is installed
-   - run "corepack enable"
-   - run "yarn -v"
-   - It should >=1.22
-   ###
-   - Open a terminal *INSIDE* of the project folder
-   - run "yarn set version stable"
-   - run "yarn -v"
-   - should be >= 2.0.0 (at time of test v3.2.1 was the ref. in this project)
-
-4. `Node 18+`
+3. `Yarn >= 2` - Using Volta should take care of this for you.
+4. `Node 18+` - Using Volta should take care of this for you.
 
 5. Environment variables
    - `TURBO_TOKEN`: you will need this token to properly run Turborepo commands and enable remote caching. Please reach out to the design system team for the value of this token.
