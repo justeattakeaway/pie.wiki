@@ -1,34 +1,36 @@
 This documentation will guide you through the basics of contributing to the PIE monorepo.
 
-1. [Prerequisites](#required-on-your-machine)
-2. [Installing Yarn](#installing-yarn--2)
-3. [Local Development](#local-development)
-4. [Testing](#testing)
-5. [Remote Caching in AWS S3](#remote-caching-in-aws-s3)
-6. [Running project-level commands that rely on root-level dependencies](#running-project-level-commands-that-rely-on-root-level-dependencies)
-7. [Versioning / Publishing Packages](#versioning--publishing-packages)
+1. [Prerequisites](#prerequisites)
+2. [Local Development](#local-development)
+3. [Testing](#testing)
+4. [Turborepo](#turborepo)
+   - [Remote Caching in AWS S3](#remote-caching-in-aws-s3)
+   - [Running project-level commands that rely on root-level dependencies](#running-project-level-commands-that-rely-on-root-level-dependencies)
+6. [Versioning / Publishing Packages](#versioning--publishing-packages)
    - [Stable Versions - 'latest' tag](#stable-versions---latest-tag)
    - [Beta Versions - 'beta' tag](#beta-versions---beta-tag)
    - [Feature versions - 'next' tag](#feature-versions---next-tag)
    - [Promoting to stable](#promoting-to-stable)
-8. [Example apps](#example-apps)
-9. [Helpful Links](#helpful-links)
-   - [Yarn2](#yarn2)
+7. [Example apps](#example-apps)
+8. [Helpful Links](#helpful-links)
+   - [Yarn 2](#yarn2)
    - [Commitizen, Commitlint & Conventional Commits](#commitizen-commitlint--conventional-commits)
    - [Pull Request Title](#pull-request-title)
    - [Turborepo](#turborepo)
 
-## Required on your Machine:
+## Prerequisites
 
-1. `git-secrets`: Install following instructions [here](https://github.com/awslabs/git-secrets)
-2. Volta: Install following instructions: https://docs.volta.sh/guide/getting-started
-3. Yarn 2+ (see below)
-4. NodeJS 16.x
+### Required on your Machine:
 
-We have pinned versions for both Node and Yarn using Volta. This means that when running `node --version` or `yarn --version` inside the repo, the result should match the one present in the root [package.json](https://github.com/justeattakeaway/pie/blob/main/package.json).
+The following things should be installed on your machine in order to run projects within the repo:
 
-## Installing Yarn >= 2
+1. `git-secrets`
+Install following the [instructions](https://github.com/awslabs/git-secrets)
 
+2. `Volta`
+Install following the [instructions](https://docs.volta.sh/guide/getting-started). This will ensure you have the correct versions of Node and Yarn installed. We have pinned versions for both Node and Yarn using Volta in each of our packages inside the repo. This means that when running `node --version` or `yarn --version` inside a package in the repo, the result should match the one present in the closest package.json file. Most of which extend the root [package.json file](https://github.com/justeattakeaway/pie/blob/main/package.json).
+
+3. `Yarn >= 2`
 - Open a terminal *OUTSIDE* of the project folder
 - Make sure node >=16.10.0 (at time of test 16.51.1 was the latest and worked)
 - Make sure yarn >=1.22 is installed
@@ -41,6 +43,25 @@ We have pinned versions for both Node and Yarn using Volta. This means that when
 - run "yarn -v"
 - should be >= 2.0.0 (at time of test v3.2.1 was the ref. in this project)
 
+4. `Node 18+`
+
+5. Environment variables
+   - `TURBO_TOKEN`: you will need this token to properly run Turborepo commands and enable remote caching. Please reach out to the design system team for the value of this token.
+  
+   - `PERCY_TOKEN_{COMPONENT}`: you will need these tokens to run visual regression tests locally. Please reach out to the design system team for the values of these tokens. An example could be `PERCY_TOKEN_PIE_BUTTON` or `PERCY_TOKEN_PIE_DOCS`.
+
+   - How you add these will depend on your operating system. For example, on Mac they could be added to a `.zshrc` or `.zshenv` file.
+      
+   - Examples of adding these environment variables:
+      - via bash (e.g. .zshrc):
+         ```bash
+         export PERCY_TOKEN_{COMPONENT}=abcde # e.g PERCY_TOKEN_PIE_BUTTON=abcde or PERCY_TOKEN_PIE_CARD=abcde
+         ```
+      - via package.json:
+         ```bash
+         # Under scripts `test:visual` replace the environment variable like so:
+         PERCY_TOKEN_{COMPONENT}=abcde # e.g PERCY_TOKEN_PIE_BUTTON=abcde
+         ```
 
 ## Local Development
 
@@ -61,20 +82,31 @@ The filter is needed to ensure not all projects are run in dev mode simultaneous
 To build a web component package, run the following commands with the component of your choosing.
 
 ```bash
+# remember to run this from the root of the monorepo
 yarn build --filter={component} # e.g. yarn build --filter=pie-button
 ```
 
 If you'd like to develop using the component storybook, then you should build the component in `watch` mode, and run storybook in a separate terminal tab:
 
 ```bash
+# remember to run this from the root of the monorepo
 yarn watch --filter=pie-{component} # e.g. yarn watch --filter=pie-button
 
-# in a separate terminal tab, run
+# (in a separate terminal/tab)
+# remember to run this from the root of the monorepo
 yarn dev --filter=pie-storybook
+```
+
+Sometimes you may need to run without hitting a cache. To do this, add `--force` to the end of your command:
+
+```bash
+# remember to run this from the root of the monorepo
+yarn build --filter={component} --force # e.g. yarn build --filter=pie-button --force
 ```
 
 ## Testing
 
+### PIE Docs
 Please see the pie-docs [README.md](https://github.com/justeattakeaway/pie/tree/main/apps/pie-docs#readme) for information on testing the documentation site: 
 
 ### Web Components
@@ -86,6 +118,7 @@ To test Web Components, please run the following commands from the root of the m
 To run the browser tests:
 
 ```bash
+# remember to run this from the root of the monorepo
 yarn test:browsers --filter={component} # e.g. yarn test:browsers --filter=pie-button
 ```
 
@@ -94,35 +127,41 @@ yarn test:browsers --filter={component} # e.g. yarn test:browsers --filter=pie-b
 To run the visual regression tests:
 
 ```bash
+# remember to run this from the root of the monorepo
 yarn test:visual --filter={component} # e.g yarn test:visual --filter=pie-button
 ```
 
-Note: To run these locally, you will need to ensure that any environment variables required are set up on your machine to mirror those on CI (such as Percy tokens). How you achieve this will differ between operating systems.
+Note: To run these locally, you will need to ensure that any environment variables required are set up on your machine (as mentioned in the [prerequisites](#prerequisites) section above). Otherwise, you will encounter `unbound variable` errors.
 
-#### Setup via bash
+## Turborepo
 
-```bash
-export PERCY_TOKEN_{COMPONENT}=abcde # e.g PERCY_TOKEN_PIE_BUTTON=abcde or PERCY_TOKEN_PIE_CARD_CONTAINER=abcde
-```
+Turborepo is an intelligent build system optimized for JavaScript and TypeScript codebases. We use Turborepo to facilitate the execution of all our build scripts within the PIE monorepo.Turborepo allows us to achieve a number of things as part of our development process.
 
-#### Setup via package.json
+### Ensuring build-tasks are executed in the correct order
+By allowing Turborepo to handle the execution of our build-tasks, it means that maintainers and contributors can focus on their work, rather than spending time trying to bootstrap the repo. Turborepo means that as an engineer working in the repo, you don't need to know the execution order of build tasks, making the repo simpler to work in.
 
-Under scripts `test:visual` replace the environment variable with the below:
+### Build task caching
+Certain build-tasks defined in the [turbo.json](https://github.com/justeattakeaway/pie/blob/main/turbo.json) have the `cache: true` property defined.
 
-```bash
-PERCY_TOKEN_{COMPONENT}=abcde
-```
+With this setting enabled, Turborepo intelligently caches the console output and any files defined in the `outputs` array, and uploads these to our AWS Remote Cache Server.
 
-## Remote Caching in AWS S3
+With this functionality, we lets Turborepo determine when build-tasks need to be executed, allowing us to speed up local-development time, and reduce our CI duration.
 
+### Remote Caching Troubleshooting
+One of the things to bear in mind with remote caching, is that by default, Turborepo will invalidate the cache if any file changes in the workspace you have updated (provided it's not in .gitignore).
+
+Because of this, if for whatever reason you need to provide the `inputs` property to further finetune when cache is invalidated, we recommended reading the Turborepo documentation for best practice.
+
+By providing `inputs`, you opt-out of the default behaviour, which can result in your cache not invalidating when it should, which can cause issues that don't get picked up as part of CI. [Reference](https://turbo.build/repo/docs/core-concepts/caching/file-inputs#customizing-the-behavior).
+
+### Remote Caching in AWS S3
 In order to speed up local development / CI workflows, we use Turborepo's remote caching functionality to publish build artifacts to AWS S3. This ensures that only modified packages have their build tasks executed.
 
-In order to take advantage of this functionality, you must set the `TURBO_TOKEN` environment variable on your local machine. Please reach out to the design system team for the value of this token.
+In order to take advantage of this functionality, you must set the `TURBO_TOKEN` environment variable on your local machine (as outlined in our [prerequisites](#prerequisites) section above). Please reach out to the design system team for the value of this token.
 
 Once enabled you'll see 'Remote caching enabled' when executing a packages node task.
 
-## Running project-level commands that rely on root-level dependencies
-
+### Running project-level commands that rely on root-level dependencies
 If you have a project-level command, such as `yarn lint:style` within the pie-docs project, you will see that it has `run -T` in front of the `stylelint` command.
 
 This is because `stylelint` is a root-level dependency (so it can be shared across monorepo projects). The problem is that if you cd into `/apps/pie-docs` and run the command, you will get a `command not found` error because `stylelint` does not exist at the project level.
@@ -198,60 +237,26 @@ When you're happy your `next` / `beta` tagged package is ready to be promoted to
 
 Whilst our monorepo supports multiple versions of node, there are specific example applications that are intended to be used with specific versions of node. For example our Nuxt 2 app should be used with Node 16.
 
-This means if you ran the command `yarn build:examples` or `build:examples --filter=wc-nuxt2`, ensure you are using Node 16 or you'll see it fail.
+This is why it is important to ensure you have `Volta` installed as explained in our [prerequisites](#prerequisites). This will ensure you have the correct version of Node and Yarn installed for each app.
 
-To see our supported Node versions for each example application, please refer to the `engines` section of the example application you wish to build.
+If you do not have Volta installed and are running an incorrect version of node, running commands such as `yarn build:examples` or `build:examples --filter=wc-nuxt2` will fail.
 
-## Helpful Links
+## Helpful Links and resources
 
-#### Yarn2
+### Yarn2
 
 - https://next.yarnpkg.com/getting-started/install
 - https://dev.to/arcanis/introducing-yarn-2-4eh1
 
-#### Commitizen, Commitlint & Conventional Commits
+### Commitizen, Commitlint & Conventional Commits
+
+Please read up on our [Git conventions](https://github.com/justeattakeaway/pie/wiki/Patterns-for-branch-names,-commit-messages-and-pull-request-titles) to understand how we use these tools.
 
 - Commitizen - https://github.com/commitizen/cz-cli
 - Commitlint - https://github.com/conventional-changelog/commitlint
 - Conventional Commits - https://www.conventionalcommits.org/en/v1.0.0/
 
-We use `commitizen` in combination with `commitlint` to ensure commit messages in the PIE monorepo conform with the Conventional Commits specification. Having a standardised format ensures commit messages are more descriptive, and provide context to contributors working in the codebase.
-
-We recommend when commiting new changes to the codebase, you use `yarn cz` and **not** `git commit -m`.
-
-The former will present commitizen's interactive prompt to ensure it conforms to our commitlint ruleset.
-
-While you can still use `git commit -m`, it is up to you to manually ensure your commit message conforms with our commitlint ruleset.
-
-### Pull Request Title
-When creating a pull request, please ensure the title conforms to the conventional commit standard. For example, a `fix` to `pie-docs` should have a title such as:
-
-`fix(pie-docs): fixed a bug with navigation`
-
 ### Turborepo
-
 - https://turborepo.org/docs
-
----
-
-Turborepo is an intelligent build system optimized for JavaScript and TypeScript codebases. We use Turborepo to facilitate the execution of all our build scripts within the PIE monorepo.Turborepo allows us to achieve a number of things as part of our development process.
-
-#### Ensure build-tasks are executed in the correct order
-By allowing Turborepo to handle the execution of our build-tasks, it means that maintainers and contributors can focus on their work, rather than spending time trying to bootstrap the repo. Turborepo means that as an engineer working in the repo, you don't need to know the execution order of build tasks, making the repo simpler to work in.
-
-#### Build task caching
-Certain build-tasks defined in the [turbo.json](https://github.com/justeattakeaway/pie/blob/main/turbo.json) have the `cache: true` property defined.
-
-With this setting enabled, Turborepo intelligently caches the console output and any files defined in the `outputs` array, and uploads these to our AWS Remote Cache Server.
-
-With this functionality, we lets Turborepo determine when build-tasks need to be executed, allowing us to speed up local-development time, and reduce our CI duration.
-
-#### Remote Caching Troubleshooting
-
-One of the things to bear in mind with remote caching, is that by default, Turborepo will invalidate the cache if any file changes in the workspace you have updated (provided it's not in .gitignore).
-
-Because of this, if for whatever reason you need to provide the `inputs` property to further finetune when cache is invalidated, we recommended reading the Turborepo documentation for best practice.
-
-By providing `inputs`, you opt-out of the default behaviour, which can result in your cache not invalidating when it should, which can cause issues that don't get picked up as part of CI. - https://turbo.build/repo/docs/core-concepts/caching/file-inputs#customizing-the-behavior
 
 
