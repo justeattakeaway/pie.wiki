@@ -12,7 +12,7 @@
 * [Readme](https://github.com/justeattakeaway/pie/blob/main/README.md)
 * [Contributing Guide](https://github.com/justeattakeaway/pie/wiki/Contributing-Guide)
 * [Code of Conduct](https://github.com/justeattakeaway/pie/blob/main/CODE_OF_CONDUCT.md)
-* [Component design conventions](./Component-design-convention)
+* [Component design conventions](./Component-design-conventions)
 * [Patterns for branch names, commit messages and pull request titles](./Patterns-for-branch-names,-commit-messages-and-pull-request-titles)
 * [Component Bundling](https://github.com/justeattakeaway/pie/wiki/Component-bundling)
 * [Workflow Tooling](https://github.com/justeattakeaway/pie/wiki/Workflow-Tooling)
