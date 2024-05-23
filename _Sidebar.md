@@ -1,5 +1,5 @@
 ![Logo](https://github.com/justeattakeaway/pie/blob/main/readme_image.png)
-* [Documentation](https://pie.design)
+* [PIE Design System Documentation Site](https://pie.design)
 * Web Component Setup/Integration Guides
   * [Getting Started with Web Components](https://github.com/justeattakeaway/pie/wiki/Getting-started-with-PIE-Web-Components)
   * [PIE Web Components - Shared Configuration](./PIE-Shared-Configuration)
