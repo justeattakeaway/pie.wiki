@@ -7,7 +7,7 @@
 * [Changelog](https://github.com/justeattakeaway/pie/blob/main/CHANGELOG.md)
 
 ### Getting Started with Web Components
-* [Getting Started with Web Components](./Getting-started-with-PIE-Web-Components.md)
+* [Getting Started with Web Components](./Getting-started-with-PIE-Web-Components)
 * [PIE Web Components - Shared Configuration](./PIE-Shared-Configuration)
 
 ### Web Component Integration Guides
