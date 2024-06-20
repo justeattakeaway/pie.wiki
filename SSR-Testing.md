@@ -5,7 +5,7 @@ When we build a component, it is critical that we test it in a way that is simil
 ## How and where to test
 We use our test-bed project, [PIE Aperture](https://github.com/justeattakeaway/pie-aperture/), to perform both manual and automated testing of our components in a variety of frameworks such as Nuxt and NextJS.
 
-This project has a shared [SSR test]() that can be used to test components in an SSR environment. It will render the component on the server and then inspect the output to ensure that it is as expected. This includes checking for the presence of a `<template>` element, with various shadow DOM attributes as well as a `<style>` element with styles included.
+This project has a shared [SSR test](https://github.com/justeattakeaway/pie-aperture/blob/main/test/ssr/ssr.spec.ts) that can be used to test components in an SSR environment. It will render the component on the server and then inspect the output to ensure that it is as expected. This includes checking for the presence of a `<template>` element, with various shadow DOM attributes as well as a `<style>` element with styles included.
 
 It is vital that an SSR test is included for each component that is built, to ensure that it behaves as expected in an SSR environment. This should be done before the component is moved from `alpha` to `beta` status.
 
