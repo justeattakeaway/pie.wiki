@@ -1,4 +1,3 @@
-
 # Creating pages for pie.design
 
 ## Website sections
