@@ -140,3 +140,7 @@ Blah blah blah
 ```
 
 Omit the `permalink` property if you want the default path that Eleventy generates, e.g., `/foundations/foo/bar/`.
+
+## Resources
+- [Eleventy Docs](https://www.11ty.dev/docs/)
+- [Eleventy Navigation plugin](https://www.11ty.dev/docs/plugins/navigation/)
