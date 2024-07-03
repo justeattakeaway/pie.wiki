@@ -6,11 +6,8 @@
 * [Readme](https://github.com/justeattakeaway/pie/blob/main/README.md)
 * [Changelog](https://github.com/justeattakeaway/pie/blob/main/CHANGELOG.md)
 
-### Getting Started with Web Components
-* [Getting Started with Web Components](./Getting-started-with-PIE-Web-Components)
-* [PIE Web Components - Shared Configuration](./PIE-Shared-Configuration)
-
 ### Web Component Integration Guides
+* [Prerequisites guide](./Prerequisites-guide)
 * [PIE Web Components ‐ Vue Integration Guide](./PIE-Web-Components-%E2%80%90-Vue-Integration-Guide)
 * [PIE Web Components - Nuxt 2 / Next 10 / Vue 2 Integration Guide](./PIE-Web-Components-‐-Nuxt-2---Next-10---Vue-2-Integration)
 * [PIE Web Components - Nuxt 3 Integration Guide](./PIE-Web-Components-%E2%80%90-Nuxt-3)
@@ -26,5 +23,6 @@
 * [Creating Docs site pages](./Creating-docsite-pages)
 * [Component design conventions](./Component-design-conventions)
 * [SSR Testing](./SSR-Testing)
+* [Shared Configuration](./PIE-Shared-Configuration)
 * [Patterns for branch names, commit messages and pull request titles](./Patterns-for-branch-names,-commit-messages-and-pull-request-titles)
 * [Workflow Tooling](./Workflow-Tooling)

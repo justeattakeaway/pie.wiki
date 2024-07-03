@@ -15,6 +15,7 @@ Modifying your existing `tsconfig.json`:
 {
   "extends": "@justeattakeaway/pie-components-config/tsconfig.json"
   ...
+}
 ```
 
 ### TypeScript Path Aliases

@@ -1,3 +1,5 @@
+# PIE Web Component - Prerequisites Guide
+
 If you want to start using the PIE Web Components, it's important to know a few things up front.
 
 This guide will go through the dependencies that you'll need in order to start using them in your application.
@@ -26,12 +28,11 @@ It's expected that projects using the PIE Web Components will also be using the 
 
 This guide goes into detail about the typeface and fontpack, how the fontpack has been optimised, as well as giving [our recommended way of loading the fonts](https://pie.design/foundations/typography/code/#font-loading) from the JET shared CDN. If you have any questions at all about how to use `JETSansDigital` in your application, please reach out to the Design System team for help. 
 
----
 
-## Quick start - PIE button
+## General Quick start guide
 
-1. Install `@justeattakeaway/pie-css` and import `@justeattakeaway/pie-css/dist/index.css` into your application
+1. Install `@justeattakeaway/pie-css` and import `@justeattakeaway/pie-css/dist/index.css` into your application.
 2. Follow our [typography setup guide](https://pie.design/foundations/typography/code/#implementation) to install the correct JET fonts.
-3. Install the [Lit package](https://www.npmjs.com/package/lit/v/2.7.5) (v2.x) - we will remove this step in future
-4. Install `@justeattakeaway/pie-button`
-5. Follow the [pie-button readme](https://github.com/justeattakeaway/pie/tree/main/packages/components/pie-button) to add the button to your application
+3. Install the `@justeattakeaway/pie-webc` package.
+4. Check out our framework-specific integration guides for any general setup needed.
+5. Check individual component readmes to see how to use them. Such as [PIE Button](https://github.com/justeattakeaway/pie/tree/main/packages/components/pie-button).
