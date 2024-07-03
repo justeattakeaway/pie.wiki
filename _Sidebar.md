@@ -7,7 +7,7 @@
 * [Changelog](https://github.com/justeattakeaway/pie/blob/main/CHANGELOG.md)
 
 ### Web Component Integration Guides
-* [Prerequisites guide](./Prerequisites-guide)
+* [Prerequisites guide](./Getting-started-with-PIE-Web-Components)
 * [PIE Web Components ‐ Vue Integration Guide](./PIE-Web-Components-%E2%80%90-Vue-Integration-Guide)
 * [PIE Web Components - Nuxt 2 / Next 10 / Vue 2 Integration Guide](./PIE-Web-Components-‐-Nuxt-2---Next-10---Vue-2-Integration)
 * [PIE Web Components - Nuxt 3 Integration Guide](./PIE-Web-Components-%E2%80%90-Nuxt-3)
