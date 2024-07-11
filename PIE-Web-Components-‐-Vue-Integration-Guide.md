@@ -2,11 +2,11 @@ To install a PIE web component into a VueJS app we need to take the following st
 
 1. Install the `lit` dependency
 2. Install and set up `@justeattakeaway/pie-css` to get the design tokens and base CSS styles
-3. Install the components we want to use. For example `@justeattakeaway/pie-button`
+3. Install PIE web components package `@justeattakeaway/pie-webc`
 4. Configure Vite to recognise PIE components as custom elements
 
 ## Step 1: Installing Lit
-At the time of writing this guide, the version of Lit we use is `3.1.2`. This is likely to change, however. As a general rule of thumb, please install the same version/major version as used in our components. You can find out the currently used version either [here](https://github.com/justeattakeaway/pie/blob/main/package.json) in the project root package.json or possibly in a component package.json file such as [here](https://github.com/justeattakeaway/pie/blob/main/packages/components/pie-button/package.json) in the future.
+At the time of writing this guide, the version of Lit we use is `3.1.2`. This is likely to change, however. As a general rule of thumb, please install the same version/major version as used in our components. You can find out the currently used version either [here](https://github.com/justeattakeaway/pie/blob/main/package.json) in the project root package.json or possibly in a component `package.json` file such as [here](https://github.com/justeattakeaway/pie/blob/main/packages/components/pie-button/package.json) in the future.
 
 To install Lit, simply run:
 
@@ -55,10 +55,13 @@ createApp(App).mount('#app')
 
 You will also need to set up the JET font families. We have created a guide on how to do this [here](https://pie.design/foundations/typography/code/#implementation). The code just needs to be placed in a location appropriate for your chosen web technology.
 
-## Step 3: Installing and integrating a PIE Web Component
-First, we want to install our component. We will use `pie-button` in our example. 
+## Step 3: Installing and integrating a PIE web components
 
-We need to install `@justeattakeaway/pie-webc` package using: 
+First, we need to install `@justeattakeaway/pie-webc` package, `pie-webc` is a wrapper package which contains all PIE web components.
+
+This means that after installing this package as a dependency, you can use as many PIE web components as you like, without bloating your application with unused code, or slowing it down with unnecessary component registrations in the browser.
+
+To install `pie-webc` in your application, run the following on your command line: 
 
 ```
 yarn add @justeattakeaway/pie-webc
