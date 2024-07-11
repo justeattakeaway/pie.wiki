@@ -58,26 +58,28 @@ createApp(App).mount('#app')
 You will also need to set up the JET font families. We have created a guide on how to do this [here](https://pie.design/foundations/typography/code/#implementation). The code just needs to be placed in a location appropriate for your chosen web technology.
 
 ## Step 3: Installing and integrating a PIE Web Component
-First, we want to install our component. We will use `pie-button` in our example:
+First, we want to install our component. We will use `pie-button` in our example. 
+
+We need to install `@justeattakeaway/pie-webc` package using: 
 
 ```
-yarn add @justeattakeaway/pie-button
+yarn add @justeattakeaway/pie-webc
 ```
 
 Or
 
 ```
-npm install @justeattakeaway/pie-button
+npm install @justeattakeaway/pie-webc
 ```
 
 Next, we want to add the component to a page in our application. If your application has a root component that is rendered on every view, we only need to import the component into this file, then it will be available to any other subcomponent in your app. Otherwise, you import it the same way, just in the individual components that need it.
 
-For example:
+For Native JS Applications, Vue, Angular, Svelte etc.:
 
 ```js
 // App.vue
 <script setup lang="ts">
-import '@justeattakeaway/pie-button';
+import { PieButton } from '@justeattakeaway/pie-webc/components/button.js';
 </script>
 
 <template>
@@ -89,6 +91,20 @@ import '@justeattakeaway/pie-button';
 
 <style scoped>
 </style>
+```
+For React Applications:
+
+```jsx
+import { PieButton } from '@justeattakeaway/pie-webc/react/button.js';
+
+<PieButton onClick={handleClick}>increment</PieButton>
+```
+
+```jsx
+// React templates (using Next 13)
+import { PieButton } from '@justeattakeaway/pie-button/dist/react';
+
+<PieButton onClick={handleClick}>increment</PieButton>
 ```
 
 To use the component, simply use it in your component templates like you would any normal HTML and pass any props you may want.
