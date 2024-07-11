@@ -1,5 +1,3 @@
-# Using PIE Web Components in VueJS
-
 To install a PIE web component into a VueJS app we need to take the following steps:
 
 1. Install the `lit` dependency
