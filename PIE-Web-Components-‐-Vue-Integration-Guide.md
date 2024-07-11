@@ -73,7 +73,7 @@ Or
 npm install @justeattakeaway/pie-webc
 ```
 
-Next, we want to add the component to a page in our application. If your application has a root component that is rendered on every view, we only need to import the component into this file, then it will be available to any other subcomponent in your app. Otherwise, you import it the same way, just in the individual components that need it.
+Next, we want to add the component(e.g. button) to a page in our application. If your application has a root component that is rendered on every view, we only need to import the component into this file, then it will be available to any other subcomponent in your app. Otherwise, you import it the same way, just in the individual components that need it.
 
 For Native JS Applications, Vue, Angular, Svelte etc.:
 
