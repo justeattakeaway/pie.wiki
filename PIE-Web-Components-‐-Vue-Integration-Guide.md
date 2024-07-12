@@ -93,20 +93,6 @@ import { PieButton } from '@justeattakeaway/pie-webc/components/button.js';
 <style scoped>
 </style>
 ```
-For React Applications:
-
-```jsx
-import { PieButton } from '@justeattakeaway/pie-webc/react/button.js';
-
-<PieButton onClick={handleClick}>increment</PieButton>
-```
-
-```jsx
-// React templates (using Next 13)
-import { PieButton } from '@justeattakeaway/pie-webc/react/button';
-
-<PieButton onClick={handleClick}>increment</PieButton>
-```
 
 To use the component, simply use it in your component templates like you would any normal HTML and pass any props you may want.
 
