@@ -68,8 +68,8 @@ In your components, you should be able to render components like so:
 
 ```js
 <script setup>
-import PieButton from '@justeattakeaway/pie-webc/components/button.js';
-import IconClose from '@justeattakeaway/pie-icons-webc/dist/IconClose.js
+import '@justeattakeaway/pie-webc/components/icon-button.js';
+import '@justeattakeaway/pie-icons-webc/dist/IconClose.js';
 </script>
 
 <template>
