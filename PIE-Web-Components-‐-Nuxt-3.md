@@ -6,12 +6,14 @@ To install Lit, simply run:
 
 ```
 yarn add lit@3.1.2
+yarn add nuxt-ssr-lit
 ```
 
 Or 
 
 ```
 npm install lit@3.1.2
+npm install nuxt-ssr-lit
 ```
 
 ## Step 2: Installing and integrating `@justeattakeaway/pie-css`
@@ -66,8 +68,8 @@ In your components, you should be able to render components like so:
 
 ```js
 <script setup>
-import { PieButton } from '@justeattakeaway/pie-webc/components/button.js';
-import { IconClose } from '@justeattakeaway/pie-icons-webc/dist/react/IconClose.js'
+import PieButton from '@justeattakeaway/pie-webc/components/button.js';
+import IconClose from '@justeattakeaway/pie-icons-webc/dist/IconClose.js
 </script>
 
 <template>
