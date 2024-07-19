@@ -26,6 +26,18 @@ If successful, another comment will be added to your PR containing the snapshot 
 | :--- | :--- |
 | The build fails on *Get Markdown Changeset Files Difference* | This is likely because the base branch of your PR is not up to date. Please update your PR and resolve any conflicts before trying again. |
 
+### Can I use snapshot releases in production?
+
+One use-case for snapshot builds in production is that it allows you to use new props which have been added specifically for an experiment, without needing to release them for package consumers (where they may be misused or add to technical debt).
+
+This is possible, and works as intended (because snapshot versions are published to npm like any normal version), however you should be aware that there are significant downsides. If you are considering this approach after reading this, we recommend discussing it with the team first.
+
+The main downside to this approach is that someone merges a change to any of your component's dependent components (or, if you are using a snapshot of `pie-webc`, to **_ANY_** component!), a new version will be created which **will not include your changes**!
+
+If you are in the middle of using a snapshot but someone wants to update the version to include some other, urgent new changes, they would have to remove any custom code to integrate with your new version before they can use theirs. The alternative is updating your branch and generating a new snapshot every time. This is time-consuming, fiddly, risky, and requires proper communication.
+
+Overall, this approach is **not recommended**, instead we would suggest merging your experimental changes. Make sure that your custom code is properly commented with references to Jira ticket numbers. You should not add your new props to the README or documentation site. Adding storybook controls is okay if it helps you with testing, as long as these are removed when the experiment is finished or productionised.
+
 ---
 
 ## DangerJS
