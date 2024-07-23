@@ -4,7 +4,6 @@ To ensure our naming is consistent across PIE components we use a naming scheme 
 
 Using a naming scheme helps clarify the intent of the author as well as defining the relationships between classes.  Good naming provides better context not just in the styles, but also when viewing the HTML markup, and makes it easier to distinguish which classes are being used for state, layout or as a utility helper.
 
-– 
 
 ## Our Naming Scheme
 
