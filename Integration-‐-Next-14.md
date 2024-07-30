@@ -20,6 +20,8 @@ You should import `pie-css` into your root component file (or wherever you prefe
 import '@justeattakeaway/pie-css';
 ```
 
+For more information on `pie-css` please take a look at the package [readme](https://github.com/justeattakeaway/pie/tree/main/packages/tools/pie-css)
+
 ### Typography
 We have a [dedicated page](https://pie.design/foundations/typography/code/) which explains how to set up typography. In short, you need to install the JET fonts and set up the appropriate `font-face` CSS code.
 
