@@ -48,7 +48,7 @@ module.exports = withLitSSR(nextConfig);
 
 *Note:* If you are using the app router structure, please ensure you add `"use client"` to the top of the files that directly import the PIE components. This does NOT prevent SSR, it just means that PIE components cannot be used directly in React server-components.
 
-Example component file:
+It is recommended to import all components from `pie-webc`. For React-based applications, there is a `/react/` entry point as shown in the example code below:
 
 ```jsx
 "use client"
