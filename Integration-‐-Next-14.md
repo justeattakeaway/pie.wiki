@@ -58,10 +58,10 @@ import { IconCamera } from "@justeattakeaway/pie-icons-webc/dist/react/IconCamer
 export default function SomeComponent() {
     return (
         <div>
-                <PieButton size="small-productive" iconPlacement="leading">
-                    <IconCamera slot="icon"></IconCamera>
-                    Camera Button
-                </PieButton>
+            <PieButton size="small-productive" iconPlacement="leading">
+                <IconCamera slot="icon"></IconCamera>
+                Camera Button
+            </PieButton>
         </div>
     );
 }
