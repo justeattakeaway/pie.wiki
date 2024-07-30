@@ -8,9 +8,10 @@
 
 ### Web Component Integration Guides
 * [Prerequisites guide](./Getting-started-with-PIE-Web-Components)
-* [PIE Web Components ‐ Vue Integration Guide](./PIE-Web-Components-%E2%80%90-Vue-Integration-Guide)
-* [PIE Web Components - Nuxt 2 / Next 10 / Vue 2 Integration Guide](./PIE-Web-Components-‐-Nuxt-2---Next-10---Vue-2-Integration)
-* [PIE Web Components - Nuxt 3 Integration Guide](./PIE-Web-Components-%E2%80%90-Nuxt-3)
+* [Vue](./PIE-Web-Components-%E2%80%90-Vue-Integration-Guide)
+* [Nuxt 2 / Next 10 / Vue 2](./PIE-Web-Components-‐-Nuxt-2---Next-10---Vue-2-Integration)
+* [Nuxt 3](./PIE-Web-Components-%E2%80%90-Nuxt-3)
+* [Next 14](/Integration-‐-Next-14)
 * [Vue/Nuxt - known gotchas](./Vue-Nuxt-%E2%80%90-Known-gotchas)
 
 ### Web Component Usage
