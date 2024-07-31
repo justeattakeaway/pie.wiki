@@ -13,7 +13,7 @@ yarn add @lit-labs/nextjs @lit/react
 ## Setup
 
 ### CSS and Design Token variables
-You should import `pie-css` into your root component file (or wherever you prefer) so that the variables it provides are globally available (some of these variables are used by the component styles:
+You should import `pie-css` into your root component file (or wherever you prefer) so that the variables it provides are globally available (some of these variables are used by the component styles):
 
 ```js
 // Example - /src/app/layout.tsx
