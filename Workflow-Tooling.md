@@ -2,7 +2,7 @@ The following workflow tools are documented below:
 
 - [Snapshot Releases](https://github.com/justeattakeaway/pie/wiki/Workflow-Tooling#snapshot-releases)
 - [DangerJS](https://github.com/justeattakeaway/pie/wiki/Workflow-Tooling#dangerjs)
-
+- [Dependabot](https://github.com/justeattakeaway/pie/wiki/Workflow-Tooling#dependabot)
 
 ---
 
@@ -80,3 +80,12 @@ To test changes that you've made to a `dangerfile.js` locally against an existin
     ```
     
     Replacing `{PR_URL}` with the relevant PR URL. This will enable you to test changes without pushing them to a branch and waiting for the DangerJS CI process to run (which can be quite a slow way to test script changes like this).
+
+
+## Dependabot
+We use Dependabot in the PIE monorepo to handle the bumping of our Github Actions / npm dependencies.
+
+### Changesets
+To avoid manually checking out Dependabot branches and adding changesets when package.json `dependencies` are updated, you can easily add a changeset file via the Github UI like so:
+
+![Screenshot 2024-11-25 at 10 21 08](https://github.com/user-attachments/assets/d09508d1-27d2-411a-a483-e7fe685cd38a)
