@@ -105,7 +105,7 @@ We use the createVariantStory function to generate stories that render all combi
 
 For example, in the pie-chip.test.stories.ts file, the createVariantStory function is used to create stories for different variants of the Pie Chip component:
 
-```
+```js
 // Define the prop options for the matrix
 const sharedPropOptions = {
     disabled: [true, false],
