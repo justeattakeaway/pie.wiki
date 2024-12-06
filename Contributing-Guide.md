@@ -67,6 +67,9 @@ yarn dev --filter=PROJECT_NAME # e.g. yarn dev --filter=pie-storybook
 
 The filter is needed to ensure not all projects are run in dev mode simultaneously. The `PROJECT_NAME` can be found from the value of the `name` key inside a projects' `package.json`.
 
+### Building Web Components
+For a more in detail guide on how to develop a new component, please follow this [README](https://github.com/justeattakeaway/pie/tree/main/packages/components/README.md).
+
 ### Running Web Components
 Web components are served via Storybook, all at once:
 
@@ -112,6 +115,8 @@ Please see the pie-docs [README.md](https://github.com/justeattakeaway/pie/tree/
 To test Web Components, please run the following commands from the root of the monorepo:
 
 #### Browser tests
+
+We use Playwright via npx, so you may need to set up your npx dependencies by running `npx playwright install`
 
 To run the browser tests:
 
