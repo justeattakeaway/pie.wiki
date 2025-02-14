@@ -4,6 +4,8 @@ The PIE components are tested using a combination of component, accessibility, a
 
 ## Testing Technologies
 
+**Storybook**: A sandbox environment for developing, documenting and testing UI components in isolation. Within the context of testing, we use this tool for running our component, visual and accessibility tests on isolated versions of our components.
+
 **Playwright**: A Node.js library to automate Chromium, Firefox, and WebKit with a single API. It is used for writing and running tests for the PIE components.
 
 **Percy**: A visual testing tool that captures screenshots and compares them to baseline images to detect visual changes.
@@ -18,32 +20,27 @@ Component tests are designed to verify the functionality and behavior of individ
 Below is a basic test example from the component spec that demonstrates how to test the rendering of the PieChip component and perform a simple assertion to check its visibility.
 
 ```js
-import { test, expect } from '@sand4rt/experimental-ct-web';
-import { PieChip } from '../../src/index.ts';
+import { test, expect } from '@playwright/test';
+import { BasePage } from '@justeattakeaway/pie-webc-testing/src/helpers/page-object/base-page.ts';
+import type { ChipProps } from '../../src/index.ts';
+import { chip } from '../helpers/page-object/selectors.ts';
 
 const componentSelector = '[data-test-id="pie-chip"]';
 
 test.describe('PieChip - Component tests', () => {
-    test('should render successfully', async ({ mount, page }) => {
+    test('should render successfully', async ({ page }) => {
         // Arrange
-        await mount(PieChip, {
-            slots: {
-                default: 'Label',
-            },
-        });
+        const pieChipPage = new BasePage(page, 'chip--default');
+        await pieChipPage.load();
 
         // Act
-        const chip = page.locator(componentSelector);
+        const chipComponent = page.locator(chip.selectors.container.dataTestId);
 
         // Assert
-        await expect(chip).toBeVisible();
+        await expect(chipComponent).toBeVisible();
     });
 });
 ```
-
->[!NOTE]
->We are planning to transition to using the native @playwright/test library. This change is part of our broader strategy to integrate Storybook for handling the mounting of our components, which will streamline our testing process and improve maintainability.
-
 
 ### Accessibility (a11y) Testing
 Accessibility tests ensure that components comply with Web Content Accessibility Guidelines (WCAG) to provide an inclusive experience for all users. These tests check for issues such as missing ARIA attributes, incorrect semantic markup, and other potential accessibility barriers.
@@ -51,20 +48,13 @@ Accessibility tests ensure that components comply with Web Content Accessibility
 Below is an example of an accessibility test for the Pie Chip component. This test uses the Axe Core accessibility testing tool to analyze the component for any WCAG compliance violations.
 
 ```js
-import { test, expect } from '@justeattakeaway/pie-webc-testing/src/playwright/webc-fixtures.ts';
-import { PieChip, type ChipProps } from '../../src/index.ts';
+import { test, expect } from '@justeattakeaway/pie-webc-testing/src/playwright/playwright-fixtures.ts';
+import { BasePage } from '@justeattakeaway/pie-webc-testing/src/helpers/page-object/base-page.ts';
 
 test.describe('PieChip - Accessibility tests', () => {
-    test('a11y - should test the PieChip component WCAG compliance', async ({ makeAxeBuilder, mount }) => {
-        await mount(
-            PieChip,
-            {
-                props: {} as ChipProps,
-                slots: {
-                    default: 'Label',
-                },
-            },
-        );
+    test('a11y - should test the PieChip component WCAG compliance', async ({ makeAxeBuilder, page }) => {
+        const pieChipPage = new BasePage(page, 'chip--default');
+        await pieChipPage.load();
 
         const results = await makeAxeBuilder().analyze();
 
@@ -138,3 +128,28 @@ export const OutlinePropVariations = createVariantStory<Omit<ChipProps, 'aria'>>
 
 >[!NOTE]
 >Any stories used for testing purposes should live in the `pie-storybook/stories/testing` directory so that they're not shown on the production Storybook deployment.
+
+
+## Running tests locally
+
+All of our tests run using a test version of Storybook for rendering components. 
+
+Before running any test, you want to run the below command in a new terminal instance to start the Storybook test web server instance.
+
+```
+yarn dev:testing
+```
+
+Once you have done this, you can then run tests using the related commands.
+You can use the built in `--filter` command to choose which component you want to run.
+For example, `--filter=pie-chip`.
+
+For component, system and accessibility tests.
+```
+yarn test:browsers --filter=pie-your-component
+```
+
+For visual tests.
+```
+yarn test:visual --filter=pie-your-component
+```
