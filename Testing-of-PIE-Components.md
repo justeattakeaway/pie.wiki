@@ -45,6 +45,44 @@ test.describe('PieChip - Component tests', () => {
 });
 ```
 
+### System Testing
+
+System tests aim to test components / functionality in a fully integrated system. Areas of coverage include page routing, as well as how components interact with each other, and third-party dependencies such as APIs.
+
+This level of testing is important as it allows us to test full pages worth of functionality if required as well as test the functionality of components and their interactions between each other. 
+
+We use system tests in areas such as Pie Docs for testing pages within our documentation site but we also use system testing within [Pie Aperture](https://github.com/justeattakeaway/pie/wiki/pie-aperture) for testing component integration such as form pages that contain Pie components.
+
+Below is an example of a system test for the 404 page on the Pie Docs site.
+
+```js
+import { test, expect } from '@playwright/test';
+
+test.describe('PIE - 404 Page - @desktop', () => {
+    test.beforeEach(async ({ page, baseURL }) => {
+        await page.goto(baseURL);
+    });
+
+    test('Should go to the homepage when clicking "Visit homepage" link', async ({ page, baseURL }) => {
+        // Arrange
+        await page.goto('404.html');
+
+        const visitHomepageLink = page.getByTestId('404-visit-homepage');
+
+        // Act
+        await Promise.all([
+            page.waitForResponse((resp) => resp.status() === 200),
+            visitHomepageLink.click()
+        ]);
+
+        // Assert
+        const actualUrl = new URL(page.url()).href;
+        const expectedUrl = new URL(baseURL).href;
+        await expect(actualUrl).toBe(expectedUrl);
+    });
+});
+```
+
 ### Accessibility (a11y) Testing
 Accessibility tests ensure that components comply with Web Content Accessibility Guidelines (WCAG) to provide an inclusive experience for all users. These tests check for issues such as missing ARIA attributes, incorrect semantic markup, and other potential accessibility barriers.
 
