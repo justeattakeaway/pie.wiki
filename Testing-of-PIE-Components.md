@@ -64,7 +64,7 @@ test.describe('PieChip - Accessibility tests', () => {
 ```
 
 >[!NOTE]
->Our accessibility tests leverage a custom fixture built on top of the @playwright/test library. This fixture, defined in the [playwright-fixtures.ts](https://github.com/justeattakeaway/pie/blob/main/packages/components/pie-webc-testing/src/playwright/playwright-fixtures.ts) file, extends the base test functionality by providing a makeAxeBuilder function for use in accessibility test specs.
+>Our accessibility tests leverage a custom fixture built on top of the @playwright/test library. This fixture, defined in the [playwright-fixtures.ts](https://github.com/justeattakeaway/pie/blob/main/packages/components/pie-webc-testing/src/playwright/playwright-fixtures.ts) file, extends the base test functionality by providing a makeAxeBuilder function for use in accessibility test specs as well a specifying the WCAG rules we test against.
 
 ### Visual Testing
 Visual tests ensure PIE components maintain visual consistency across different screen sizes and variations. These tests help detect unintended visual changes that could affect the user interface's appearance and usability.
