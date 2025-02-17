@@ -51,7 +51,7 @@ System tests aim to test components / functionality in a fully integrated system
 
 This level of testing is important as it allows us to test full pages worth of functionality if required as well as test the functionality of components and their interactions between each other. 
 
-We use system tests in areas such as Pie Docs for testing pages within our documentation site but we also use system testing within [Pie Aperture](https://github.com/justeattakeaway/pie/wiki/pie-aperture) for testing component integration such as form pages that contain Pie components.
+We use system tests in areas such as Pie Docs for testing pages within our documentation site but we also use system testing within [PIE Aperture](https://github.com/justeattakeaway/pie/wiki/pie-aperture) for testing component integration such as form pages that contain Pie components.
 
 Below is an example of a system test for the 404 page on the Pie Docs site.
 
