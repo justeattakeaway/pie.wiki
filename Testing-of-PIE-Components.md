@@ -6,6 +6,9 @@ The PIE components are tested using a combination of component, accessibility, a
 
 **Storybook**: A sandbox environment for developing, documenting and testing UI components in isolation. Within the context of testing, we use this tool for running our component, visual and accessibility tests on isolated versions of our components.
 
+>[!NOTE]
+>Any stories used for testing purposes should live in the `pie-storybook/stories/testing` directory so that they're not shown on the production Storybook deployment.
+
 **Playwright**: A Node.js library to automate Chromium, Firefox, and WebKit with a single API. It is used for writing and running tests for the PIE components.
 
 **Percy**: A visual testing tool that captures screenshots and compares them to baseline images to detect visual changes.
@@ -90,8 +93,33 @@ variants.forEach((variant) => test(`should render all prop variations for Varian
 }));
 ```
 
-#### Rendering Component Variations in Storybook
-We use the createVariantStory function to generate stories that render all combinations of component properties. This function is particularly useful for visual testing as it systematically displays each variation of a component, ensuring comprehensive visual coverage.
+## Running tests locally
+
+All of our tests run using a test version of Storybook for rendering components. 
+
+Before running any test, you want to run the below command in a new terminal instance to start the Storybook test web server instance.
+
+```
+yarn dev:testing
+```
+
+Once you have done this, you can then run tests using the related commands.
+You can use the built in `--filter` command to choose which component you want to run.
+For example, `--filter=pie-chip`.
+
+For component, system and accessibility tests.
+```
+yarn test:browsers --filter=pie-your-component
+```
+
+For visual tests.
+```
+yarn test:visual --filter=pie-your-component
+```
+
+## Useful Info
+### Rendering Component Variations in Storybook
+We use the [createVariantStory](https://github.com/justeattakeaway/pie/blob/8384b7ce5c1858552df4070712d2bd9d79f30644/apps/pie-storybook/utilities/index.ts#L87) function to generate stories that render all combinations of component properties. This function is particularly useful for visual testing as it systematically displays each variation of a component, ensuring comprehensive visual coverage.
 
 For example, in the pie-chip.test.stories.ts file, the createVariantStory function is used to create stories for different variants of the Pie Chip component:
 
@@ -126,30 +154,53 @@ export const GhostPropVariations = createVariantStory<Omit<ChipProps, 'aria'>>(T
 export const OutlinePropVariations = createVariantStory<Omit<ChipProps, 'aria'>>(Template, outlinePropOptions);
 ```
 
->[!NOTE]
->Any stories used for testing purposes should live in the `pie-storybook/stories/testing` directory so that they're not shown on the production Storybook deployment.
 
+#### Setting Backgrounds
+For some component variations, you may need to specify a background so the component is rendered in a way that matches its intended design.
+To do this, you can pass the `bgColor` property.
 
-## Running tests locally
+You can see the effect this has in the Storybook example [here](https://webc-testing.pie.design/?path=/story/button--outline-inverse-variations&globals=backgrounds.value:transparent) 
 
-All of our tests run using a test version of Storybook for rendering components. 
-
-Before running any test, you want to run the below command in a new terminal instance to start the Storybook test web server instance.
-
-```
-yarn dev:testing
-```
-
-Once you have done this, you can then run tests using the related commands.
-You can use the built in `--filter` command to choose which component you want to run.
-For example, `--filter=pie-chip`.
-
-For component, system and accessibility tests.
-```
-yarn test:browsers --filter=pie-your-component
+```js
+export const GhostVariations = createVariantStory<IconButtonProps>(Template, ghostVariantPropsMatrix, { bgColor: 'background-subtle' });
+export const GhostSecondaryVariations = createVariantStory<IconButtonProps>(Template, ghostSecondaryVariantPropsMatrix, { bgColor: 'background-subtle' });
+export const InverseVariations = createVariantStory<IconButtonProps>(Template, inverseVariantPropsMatrix, { bgColor: 'dark (container-dark)' });
+export const GhostInverseVariations = createVariantStory<IconButtonProps>(Template, ghostInverseVariantPropsMatrix, { bgColor: 'dark (container-dark)' });
 ```
 
-For visual tests.
+#### Testing Writing Direction 
+For some components, you may need to verify the component renders correctly for different writing directions. To do this, you can leverage the Storybook **Writing Direction** control within your visual test.
+
+```js
+import { test } from '@playwright/test';
+import percySnapshot from '@percy/playwright';
+import { BasePage } from '@justeattakeaway/pie-webc-testing/src/helpers/page-object/base-page.ts';
+import { radio } from '../helpers/page-object/selectors.ts';
+
+const readingDirections = ['ltr', 'rtl'];
+
+readingDirections.forEach((dir) => {
+    test(`should render all prop variations for the direction: ${dir}`, async ({ page }) => {
+    // Arrange
+        const radioVariations = new BasePage(page, 'radio--variations');
+        await radioVariations.load({}, { writingDirection: dir });
+        await page.waitForSelector(radio.selectors.container.dataTestId);
+
+        // Assert
+        await percySnapshot(page, `PIE Radio Variations: ${dir}`, { widths: [1280] });
+    });
+});
 ```
-yarn test:visual --filter=pie-your-component
+
+#### Altering layout
+You may notice that for more complex components with a large number of prop variations, stories that leverage createVariantStory get quite difficult to manage. You can leverage the `multiColumn` property to control how these stories are rendered in Storybook.
+
+[multiColumn: false example](https://webc-testing.pie.design/?path=/story/divider--inverse-prop-variations)
+
+[multiColumn: true example](https://webc-testing.pie.design/?path=/story/toast--warning-variations)
+
+```js
+export const NeutralVariations = createVariantStory<ToastProps>(Template, neutralPropsMatrix, { ...variantPropDisplayOptions, multiColumn: true });
+export const InfoVariations = createVariantStory<ToastProps>(Template, infoPropsMatrix, { ...variantPropDisplayOptions, multiColumn: true });
 ```
+
