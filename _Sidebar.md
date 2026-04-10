@@ -11,8 +11,6 @@
 * [Component Bundling](./Component-bundling)
 
 ### Contribution and Development
-* [Contributing Guide](./Contributing-Guide)
-* [Code of Conduct](https://github.com/justeattakeaway/pie/blob/main/CODE_OF_CONDUCT.md)
 * [Creating Docs site pages](./Creating-docsite-pages)
 * [Component design conventions](./Component-design-conventions)
 * [CSS Naming conventions](./PIE-CSS-Naming-Scheme)
