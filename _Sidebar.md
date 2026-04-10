@@ -10,7 +10,6 @@
 * [Component Bundling](./Component-bundling)
 
 ### Contribution and Development
-* [Creating Docs site pages](./Creating-docsite-pages)
 * [Component design conventions](./Component-design-conventions)
 * [CSS Naming conventions](./PIE-CSS-Naming-Scheme)
 * [Shared Configuration](./PIE-Shared-Configuration)
