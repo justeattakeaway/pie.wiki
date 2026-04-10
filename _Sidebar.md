@@ -3,7 +3,6 @@
 ### General Information
 * [PIE Design System Documentation Site](https://pie.design)
 * [PIE Design Tokens](https://github.com/justeat/pie-design-tokens)
-* [Readme](https://github.com/justeattakeaway/pie/blob/main/README.md)
 * [Changelog](https://github.com/justeattakeaway/pie/blob/main/CHANGELOG.md)
 
 ### Web Component Usage
