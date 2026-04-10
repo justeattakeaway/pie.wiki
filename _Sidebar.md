@@ -13,7 +13,6 @@
 * [Creating Docs site pages](./Creating-docsite-pages)
 * [Component design conventions](./Component-design-conventions)
 * [CSS Naming conventions](./PIE-CSS-Naming-Scheme)
-* [PIE Aperture](./pie-aperture)
 * [SSR Testing](./SSR-Testing)
 * [Shared Configuration](./PIE-Shared-Configuration)
 * [Workflow Tooling](./Workflow-Tooling)
