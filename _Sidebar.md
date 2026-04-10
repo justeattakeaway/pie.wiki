@@ -16,5 +16,4 @@
 * [PIE Aperture](./pie-aperture)
 * [SSR Testing](./SSR-Testing)
 * [Shared Configuration](./PIE-Shared-Configuration)
-* [Patterns for branch names, commit messages and pull request titles](./Patterns-for-branch-names,-commit-messages-and-pull-request-titles)
 * [Workflow Tooling](./Workflow-Tooling)
