@@ -1,1 +1,0 @@
-Please visit our [Contribution guide on Storybook](https://webc.pie.design/?path=/docs/contribution-overview--docs)!
