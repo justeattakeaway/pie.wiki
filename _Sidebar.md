@@ -10,6 +10,5 @@
 
 ### Contribution and Development
 * [Component design conventions](./Component-design-conventions)
-* [CSS Naming conventions](./PIE-CSS-Naming-Scheme)
 * [Shared Configuration](./PIE-Shared-Configuration)
 * [Workflow Tooling](./Workflow-Tooling)
