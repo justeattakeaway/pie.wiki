@@ -6,5 +6,4 @@
 * [Changelog](https://github.com/justeattakeaway/pie/blob/main/CHANGELOG.md)
 
 ### Contribution and Development
-* [Shared Configuration](./PIE-Shared-Configuration)
 * [Workflow Tooling](./Workflow-Tooling)
