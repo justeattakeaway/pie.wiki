@@ -5,9 +5,6 @@
 * [PIE Design Tokens](https://github.com/justeat/pie-design-tokens)
 * [Changelog](https://github.com/justeattakeaway/pie/blob/main/CHANGELOG.md)
 
-### Web Component Usage
-* [Component Bundling](./Component-bundling)
-
 ### Contribution and Development
 * [Component design conventions](./Component-design-conventions)
 * [Shared Configuration](./PIE-Shared-Configuration)
