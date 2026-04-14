@@ -6,7 +6,6 @@
 * [Changelog](https://github.com/justeattakeaway/pie/blob/main/CHANGELOG.md)
 
 ### Web Component Usage
-* [Form Controls Usage](./Form-Controls#pie-forms-usage)
 * [Component Bundling](./Component-bundling)
 
 ### Contribution and Development
