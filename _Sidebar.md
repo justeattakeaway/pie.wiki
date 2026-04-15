@@ -4,6 +4,3 @@
 * [PIE Design System Documentation Site](https://pie.design)
 * [PIE Design Tokens](https://github.com/justeat/pie-design-tokens)
 * [Changelog](https://github.com/justeattakeaway/pie/blob/main/CHANGELOG.md)
-
-### Contribution and Development
-* [Workflow Tooling](./Workflow-Tooling)
